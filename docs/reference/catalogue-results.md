@@ -32,13 +32,16 @@ separately from assembly decisions.
 | `burst_fedd`, `quiescent_fedd`, `burst_scenario` | Active and inactive Eddington ratios and the active-rate scenario label. |
 | `required_duty_cycle_point`, `fixed_burst_scenario_feasible_point` | Required active-time fraction and whether it is at most 1. A fraction above 1 cannot be reached under the stated two-state history. |
 | `reported_current_fedd`, `current_to_required_fedd_ratio` | Published instantaneous Eddington ratio and its ratio to the required lifetime average. The instantaneous value does not establish the accretion history. |
-| `*_p5`, `*_p16`, `*_p50`, `*_p84`, `*_p95` | Percentiles of the adopted mass-error draws. `point` or `central` uses the adopted central mass. |
+| `*_p5`, `*_p16`, `*_p50`, `*_p84`, `*_p95` | Percentiles of the result across mass draws. `point` or `central` uses the adopted central mass. |
 | `prob_*_gt_1`, `fraction_mass_draws_within_eddington_cap` | Fractions of mass draws exceeding 1 or satisfying the stated growth cap. Values lie in [0, 1] and depend on the fixed growth assumptions. |
-| `reported_mass_errors_sampled`, `n_samples`, `n_mass_draws`, `random_seed` | Whether mass errors were sampled, number of draws, and random seed. Missing errors leave sampled intervals and probabilities blank. |
+| `reported_mass_errors_sampled`, `n_samples`, `n_mass_draws`, `random_seed` | Whether reported mass errors were sampled, the configured draw count, and the random seed. |
 | `seed_model`, `spin_case`, `merger_case`, `f_edd_avg` | Seed interval, efficiency prescription, merger multiplier, and fixed mean rate for a compatibility check. See the [models](model-menu.md). |
 | `compatible`, `status` | Whether the required seed lies in the selected interval. Interpret the boolean only when `status=calculated`; `missing_numeric_mbh` denotes an unavailable calculation. |
 | `scenario`, `mass_offset_dex`, `central_status` | Growth-assumption label, imposed log-mass shift, and result: `within_zero_to_one`, `requires_mean_above_one`, or `seed_exceeds_target`. The last status cannot be interpreted as successful growth at zero rate. |
 | `z_seed`, `z_accretion`, `epsilon`, `merger_boost`, `fedd_cap`, `growth_time_gyr` | Growth starting redshift, radiative efficiency, mass multiplier from mergers, mean Eddington-ratio cap, and available time in Gyr. |
+
+When `reported_mass_errors_sampled=False`, the duty-cycle percentile columns
+repeat the central estimate and the probability field is blank.
 
 All rates, fractions, efficiencies, and redshifts are dimensionless. Log-mass
 shifts and errors are in dex. Blank numeric values are missing, not zero.

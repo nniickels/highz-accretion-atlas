@@ -112,12 +112,17 @@ figures. The Ap&SS paper uses different highlighted targets in two figures:
 .venv/bin/python -m src.internal.apss_figures --destination /tmp/highz-paper-figures
 ```
 
-This writes `growth_tracks.pdf` and `growth_boundaries.pdf`. To compare against
-existing local Ap&SS figure PDFs, use `--verify --destination paper/apss/figures`.
-That comparison requires files outside a fresh checkout.
+This writes `growth_tracks.pdf` and `growth_boundaries.pdf`. Verify them against
+the copies in the tracked general manuscript ZIP:
 
-The general draft’s source bundle is `paper/early_giants_overleaf.zip`. Check
-its integrity and the retained general PDF with:
+```bash
+reference_dir="$(mktemp -d)"
+unzip -j paper/early_giants_overleaf.zip figures/growth_tracks.pdf \
+  figures/growth_boundaries.pdf -d "$reference_dir"
+.venv/bin/python -m src.internal.apss_figures --verify --destination "$reference_dir"
+```
+
+Check the general manuscript ZIP and its PDF with:
 
 ```bash
 .venv/bin/python -m src.internal.package_overleaf --verify
