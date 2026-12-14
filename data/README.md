@@ -130,11 +130,31 @@ import pandas as pd
 
 objects = pd.read_csv("data/processed/v3/v3_accreting_objects.csv")
 selection = pd.read_csv("results/v3/selected_samples/tables/publication_object_selection.csv")
-joined = objects.merge(selection[["physical_object_id", "publication_primary_flag"]],
+joined = objects.merge(selection[["physical_object_id", "publication_primary_flag",
+                                    "publication_exploratory_flag"]],
                        on="physical_object_id", validate="one_to_one")
 primary = joined.loc[joined["publication_primary_flag"].eq(True)]
-print(primary[["physical_object_id", "redshift", "log_mbh_msun_std"]].head())
+expanded = joined.loc[joined["publication_exploratory_flag"].eq(True)]
+print(len(primary), len(expanded))  # 223 238
+
+history = pd.read_csv("results/v3/tables/v3_object_accretion_history.csv")
+expanded_history = history.merge(expanded[["physical_object_id"]],
+                                 on="physical_object_id", validate="many_to_one")
+print(len(expanded_history))  # 714: three active-rate scenarios per object
+
+target = "HZA-CAPERS-LRD-Z9"
+print(expanded_history.loc[expanded_history["physical_object_id"].eq(target),
+                          ["burst_fedd", "required_duty_cycle_point",
+                           "fixed_burst_scenario_feasible_point"]])
+
+coverage = pd.read_csv("results/v3/tables/v3_all_object_visual_coverage.csv")
+print(coverage.loc[coverage["physical_object_id"].eq(target),
+                   ["product_kind", "product_status", "path"]].to_string(index=False))
 ```
+
+Map paths are relative to the repository root. Some point to v1 or v2 because
+unchanged maps are shared across versions. `product_status=numerical_growth_product`
+identifies available maps; other rows give a reason in `status_reason`.
 
 This uses the reviewed [publication mask](publication/README.md#sample-selection).
 For a different analysis, choose and document the appropriate evidence, identity

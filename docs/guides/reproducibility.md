@@ -88,7 +88,7 @@ The [identity verifier](../source-notes/redshift-identity-audit.md#executable-ch
 reports three unresolved groups. Its optional `--require-resolved` check currently
 fails; the publication samples exclude the affected records.
 
-## Poster and manuscript checks
+## Poster checks
 
 Current portrait and landscape PPTX/PDF pairs are in `posters/`. Scientific
 inputs are pinned in `data/poster_inputs.json`; export hashes and slide/asset
@@ -97,19 +97,32 @@ fingerprints are in `data/poster_exports.json`.
 ```bash
 .venv/bin/python -m src.internal.verify_poster_exports
 .venv/bin/python -m src.internal.poster_figures --output-dir /tmp/highz-poster-figures
-.venv/bin/python -m src.internal.package_overleaf --verify
 ```
 
 Poster checks cover file integrity, page size, text-character coverage, fonts,
 and regenerated scientific plots. They do not replace visual inspection of
 layout. PDF exports are made separately from the analysis notebooks.
-The manuscript command checks the general draft PDF/source-ZIP integrity and
-section order without LaTeX or local authoring sources. It does not compile or
-verify the Ap&SS manuscript.
 
-The Ap&SS draft highlights different targets in its growth tracks and efficiency
-boundaries. Generate those figure variants with
-`.venv/bin/python -m src.internal.apss_figures`. The remaining figures use the
-canonical publication outputs. The tracked Ap&SS source is incomplete: figure,
-table, and class dependencies are local submission files. The general draft's
-source bundle is `paper/early_giants_overleaf.zip`.
+## Paper figures and manuscript
+
+The notebook workflow reproduces the numerical analysis and canonical PNG
+figures. The Ap&SS paper uses different highlighted targets in two figures:
+
+```bash
+.venv/bin/python -m src.internal.apss_figures --destination /tmp/highz-paper-figures
+```
+
+This writes `growth_tracks.pdf` and `growth_boundaries.pdf`. To compare against
+existing local Ap&SS figure PDFs, use `--verify --destination paper/apss/figures`.
+That comparison requires files outside a fresh checkout.
+
+The general draft’s source bundle is `paper/early_giants_overleaf.zip`. Check
+its integrity and the retained general PDF with:
+
+```bash
+.venv/bin/python -m src.internal.package_overleaf --verify
+```
+
+This checks stored files; it does not compile LaTeX. The tracked Ap&SS source
+lacks figure, table, and class dependencies needed for compilation. Numerical
+and figure reproduction do not require those local manuscript files.

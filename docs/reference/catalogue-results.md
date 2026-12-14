@@ -1,10 +1,14 @@
 # Catalogue result tables
 
-These four tables in `results/v3/tables/` use the existing v3 measurements,
-growth models, and publication sample rules.
+These tables in `results/v3/tables/` contain the paper’s growth products and
+additional catalogue summaries. Join tables using `physical_object_id`.
 
 | Table | Contents |
 | --- | --- |
+| [v3_required_fedd_by_seed_mass.csv](../../results/v3/tables/v3_required_fedd_by_seed_mass.csv) | Required average Eddington ratio for three seed masses. |
+| [v3_required_mseed_by_growth_assumption.csv](../../results/v3/tables/v3_required_mseed_by_growth_assumption.csv) | Required log seed mass at average Eddington ratios 0.3 and 1. |
+| [v3_object_accretion_history.csv](../../results/v3/tables/v3_object_accretion_history.csv) | Required duty cycles at active Eddington ratios 1, 2, and 3, with no accretion between active phases. |
+| [v3_all_object_compatibility.csv](../../results/v3/tables/v3_all_object_compatibility.csv) | Growth compatibility for four seed intervals under 18 growth settings. |
 | [v3_object_results.csv](../../results/v3/tables/v3_object_results.csv) | One row per object: mass, errors, method, sample flags, reference growth requirements, and source notes. |
 | [v3_growth_assumption_comparison.csv](../../results/v3/tables/v3_growth_assumption_comparison.csv) | Required rates for each usable mass under ten sets of assumptions. |
 | [v3_field_availability.csv](../../results/v3/tables/v3_field_availability.csv) | Available and missing fields, counted by source and object class. |
@@ -16,11 +20,44 @@ objects; excluded identities remain flagged in the tables.
 The summary also records scientific identity status and its open issue group,
 separately from assembly decisions.
 
+## Columns and interpretation
+
+| Field | Meaning |
+| --- | --- |
+| `physical_object_id`, `measurement_id` | Object join key and adopted measurement key. See the [data fields](../../data/README.md#columns-units-and-missing-values) for source metadata. |
+| `publication_primary_flag`, `publication_exploratory_flag`, `excluded_identity_flag` | Primary membership, expanded membership (including primary), and exclusion for unresolved identity. Tables without these fields require the [publication mask](../../results/v3/selected_samples/tables/publication_object_selection.csv). |
+| `seed_mass_family`, `fedd_assumption` | Seed mass in solar masses (`1e2`, `1e4`, `1e5`) or average Eddington ratio (`0p3` = 0.3; `1` = 1). |
+| `required_fedd`, `required_fedd_seed1e2` | Required lifetime-average luminosity-based Eddington ratio; dimensionless. `seed1e2` specifies a 100-solar-mass seed. |
+| `required_log_mseed`, `log10_minimum_seed_central` | Base-10 logarithm of required or minimum seed mass in solar masses. |
+| `burst_fedd`, `quiescent_fedd`, `burst_scenario` | Active and inactive Eddington ratios and the active-rate scenario label. |
+| `required_duty_cycle_point`, `fixed_burst_scenario_feasible_point` | Required active-time fraction and whether it is at most 1. A fraction above 1 cannot be reached under the stated two-state history. |
+| `reported_current_fedd`, `current_to_required_fedd_ratio` | Published instantaneous Eddington ratio and its ratio to the required lifetime average. The instantaneous value does not establish the accretion history. |
+| `*_p5`, `*_p16`, `*_p50`, `*_p84`, `*_p95` | Percentiles of the adopted mass-error draws. `point` or `central` uses the adopted central mass. |
+| `prob_*_gt_1`, `fraction_mass_draws_within_eddington_cap` | Fractions of mass draws exceeding 1 or satisfying the stated growth cap. Values lie in [0, 1] and depend on the fixed growth assumptions. |
+| `reported_mass_errors_sampled`, `n_samples`, `n_mass_draws`, `random_seed` | Whether mass errors were sampled, number of draws, and random seed. Missing errors leave sampled intervals and probabilities blank. |
+| `seed_model`, `spin_case`, `merger_case`, `f_edd_avg` | Seed interval, efficiency prescription, merger multiplier, and fixed mean rate for a compatibility check. See the [models](model-menu.md). |
+| `compatible`, `status` | Whether the required seed lies in the selected interval. Interpret the boolean only when `status=calculated`; `missing_numeric_mbh` denotes an unavailable calculation. |
+| `scenario`, `mass_offset_dex`, `central_status` | Growth-assumption label, imposed log-mass shift, and result: `within_zero_to_one`, `requires_mean_above_one`, or `seed_exceeds_target`. The last status cannot be interpreted as successful growth at zero rate. |
+| `z_seed`, `z_accretion`, `epsilon`, `merger_boost`, `fedd_cap`, `growth_time_gyr` | Growth starting redshift, radiative efficiency, mass multiplier from mergers, mean Eddington-ratio cap, and available time in Gyr. |
+
+All rates, fractions, efficiencies, and redshifts are dimensionless. Log-mass
+shifts and errors are in dex. Blank numeric values are missing, not zero.
+Navigation ranks and follow-up scores use chosen weights; they are not
+probabilities or the paper’s ordering by required rate. See the
+[ranking policy](science-policy.md#samples-identities-and-ranks) and
+[browsing score](../guides/catalogue-navigation-score.md).
+
 ## Assumptions
 
 [catalogue_growth_comparisons.json](../../data/scenarios/catalogue_growth_comparisons.json)
 records the settings. The reference is a 100-solar-mass seed, starting redshift
 30, efficiency 0.1, and no merger boost.
+
+The rate, seed-mass, and duty-cycle tables fix starting redshift 30, efficiency
+0.1, and no mergers. Duty cycles use a 100-solar-mass seed.
+Compatibility checks instead vary the spin-dependent efficiency prescription,
+merger multiplier, fixed mean rate, and seed interval. See the
+[model guide](model-menu.md).
 
 The comparison changes one assumption at a time: seed masses of 10³, 10⁴,
 or 10⁵ solar masses; starting redshift 20; non-spinning efficiency 0.05719;

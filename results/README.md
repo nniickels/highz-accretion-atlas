@@ -24,11 +24,21 @@ provisional because of [unresolved identities](../docs/source-notes/redshift-ide
 
 | v3 table | Contents |
 | --- | --- |
+| [Required accretion rates](v3/tables/v3_required_fedd_by_seed_mass.csv) | Three seed masses per usable object; 714 rows in the expanded sample. |
+| [Required seed masses](v3/tables/v3_required_mseed_by_growth_assumption.csv) | Two average accretion rates per usable object; 476 expanded-sample rows. |
+| [Duty cycles](v3/tables/v3_object_accretion_history.csv) | Three active accretion rates per usable object; 714 expanded-sample rows. |
+| [Growth compatibility](v3/tables/v3_all_object_compatibility.csv) | 72 checks per object; 17,136 expanded-sample rows. Check `status` before interpreting `compatible`. |
 | [Object results](v3/tables/v3_object_results.csv) | Masses, errors, methods, sample flags, and growth requirements for all 343 objects. |
 | [Assumption comparisons](v3/tables/v3_growth_assumption_comparison.csv) | Required rates under ten sets of assumptions for 241 usable masses. |
 | [Field availability](v3/tables/v3_field_availability.csv) | Available and missing fields by source and object class. |
 | [Minimum seed masses](v3/tables/v3_minimum_seed_mass.csv) | Starting-time, efficiency, rate-limit, and mass-shift tests for all 241 usable masses. |
 | [Follow-up priorities](v3/tables/v3_followup_priority.csv) | Heuristic recommendations and ranks; unresolved identities require review and have no numerical follow-up score or rank. |
+
+The required-rate, required-seed, duty-cycle, and compatibility tables contain
+19,040 expanded-sample rows. They also retain other catalogue records; join the [publication mask](v3/selected_samples/tables/publication_object_selection.csv)
+on `physical_object_id` to select the 238 expanded objects. The
+[data example](../data/README.md#example-select-the-manuscript-sample) shows the
+join and how to find an object's maps.
 
 See [settings and column definitions](../docs/reference/catalogue-results.md).
 The [ranking policy](../docs/reference/science-policy.md#samples-identities-and-ranks)
