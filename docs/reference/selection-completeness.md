@@ -13,7 +13,7 @@ or luminosity functions may be discussed only within the source-local scope
 named in the registry. Validation rejects pooled weights until a suitable
 inclusion model is supplied.
 
-The strongest current source-local constraints are:
+## Published selection and completeness information
 
 - Scholtz: 42 candidates from a 209-galaxy JADES parent over z=2-10; the catalogue
   retains the audited z>=4 subset.

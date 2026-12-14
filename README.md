@@ -1,9 +1,9 @@
 # High-Redshift Black Holes: Catalogue and Growth Constraints
 
-A standardized, assumption-tracked catalogue of JWST-identified high-redshift
-($z \ge 4$) black holes and black-hole candidates, with analyses of their growth
-requirements under different seed masses, growth onset times, and radiative
-efficiencies.
+A catalogue of literature measurements (from journal articles and preprints)
+for black holes and candidates at $z \ge 4$ identified using JWST data. It
+calculates growth requirements for different seed masses, starting times, and
+radiative efficiencies.
 
 **Draft manuscripts:** [Work in progress](paper/).
 
@@ -17,7 +17,7 @@ efficiencies.
 | Compact object results, sample flags, and growth requirements | [v3 object results CSV](results/v3/tables/v3_object_results.csv) |
 | Full adopted measurements and coordinates, including provisional objects | [Object catalogue CSV](data/processed/v3/v3_accreting_objects.csv) |
 | All v3 measurements, including alternatives | [Measurement catalogue CSV](data/processed/v3/v3_accreting_measurements.csv) |
-| Required growth rates at adopted central masses | [v3 object ranking CSV](results/v3/tables/v3_object_point_ranking.csv) |
+| Growth requirements at adopted central masses, ordered by browsing score | [v3 object ranking CSV](results/v3/tables/v3_object_point_ranking.csv) |
 | Growth requirements with reported mass errors | [v3 uncertainty ranking CSV](results/v3/tables/v3_object_uncertainty_ranking.csv) |
 | Highest-ranked primary-sample objects and mass-estimator caveats | [Target comparison CSV](results/v3/selected_samples/tables/target_robustness.csv) |
 | Primary and expanded sample figures | [Scientific figures](results/v3/selected_samples/figures/) |
@@ -26,10 +26,10 @@ See [data guidance](data/README.md) for identifiers, units, and catalogue limits
 and [sample results](results/v3/selected_samples/README.md) for sample definitions
 and sensitivity tests.
 
-Start with the compact results table. Select `publication_primary_flag=True`
-for the reviewed primary sample or `publication_exploratory_flag=True` for the
-expanded sample; both exclude unresolved identities. All 343 archival records
-remain available in the full tables.
+The compact results table includes 343 object records. To reproduce the
+paper’s primary ranking, filter to `publication_primary_flag=True` and sort
+`required_fedd_seed1e2` from highest to lowest. The expanded sample uses
+`publication_exploratory_flag=True`. Both samples exclude unresolved identities.
 
 ## Repository guide
 

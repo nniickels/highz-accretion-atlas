@@ -40,7 +40,10 @@ The separately retained MACS0416 context crossmatch checks all four MACS0416 row
 
 For MACS0416-Y1, the source record retains host astrometry from Tamura v2 (04:16:09.415, -24:05:35.54) and z=8.312 from Takechi v1. The host is 379.30 arcsec from ID-8760 with delta-z=0.167. Their positions and redshifts support distinct systems; Y1's broad-line measurement belongs to Y1.
 
-Figure 3 marks ID-8760's immediate foreground neighbour but supplies no catalogue ID, coordinate pair or redshift. Its individual identity remains **unresolved**; no forced alias, host merge or neighbour admission is justified. The nearby photometric ID-8764 is ~54.6 arcsec away and zphot=8.46, not an identification of that neighbour. Lack of a precise neighbour identity does not supply an alternative BH mass. The no-mass candidate can be retained with an explicit contamination caveat; the unresolved-neighbour caveat remains explicit in the catalogue.
+Figure 3 shows a foreground neighbour next to ID-8760 without an identifier,
+coordinates, or redshift. The source does not link it to ID-8764, which lies
+about 54.6 arcsec away at photometric redshift 8.46. ID-8760 remains a v3
+candidate with possible foreground contamination.
 
 ## Canonical mapping and registry information
 
@@ -62,4 +65,6 @@ Produced source-specific files:
 
 Source versions, URLs, retrieval dates, and archive hashes are in the shared provenance registry. Reference copies are not bundled.
 
-Anchors were transcribed from the TeX table/prose independently of the HTML-to-CSV screen. Checks compare ID sets, candidate values, missing mass and false inference flags, 34 no-close-match outcomes. The source-specific anchors and one-row adapter are registered in the canonical build and verification workflow. The unnamed foreground contaminant remains unidentified. The pinned source publishes no black-hole mass.
+Independent checks use values from the TeX source to verify the IDs, candidate
+values, missing mass, and eligibility flags. None of the 34 positional
+comparisons found a match within 2 arcsec.

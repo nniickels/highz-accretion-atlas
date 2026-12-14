@@ -19,12 +19,11 @@ photon-trapping rule assumes `f=1+ln(mdot)`, with accretion rate normalized by
 `L_Edd/(epsilon_spin*c^2)`. It does not model spin evolution, feedback, or gas
 supply. Growth tracks retain their stated constant efficiencies.
 
-Requirements depend strongly on these choices. Holding the reference assumptions
-fixed, changing efficiency from 0.1 to `1-sqrt(8/9)=0.05719` multiplies required
-rates by 0.54594 and leaves no central-mass requirements above unity in the
-expanded sample. This is parameter sensitivity, not a spin measurement or proof
-that the required fuel was available. Average rates also do not rule out brief
-super-Eddington episodes.
+With the other reference assumptions fixed, changing efficiency from 0.1 to
+`1-sqrt(8/9)=0.05719` multiplies required rates by 0.54594. Every central-mass
+requirement in the expanded sample falls below unity. This is parameter
+sensitivity, not a spin measurement or proof that the required fuel was
+available. Average rates also do not rule out brief super-Eddington episodes.
 
 Fixed-history compatibility requires the calculated starting mass to fall within
 the tested seed-mass range. If the required mass is below that range, even its

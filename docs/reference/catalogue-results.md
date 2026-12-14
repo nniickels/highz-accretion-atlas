@@ -88,11 +88,13 @@ both right ascension and declination.
 
 ## Generate and verify
 
-Notebook 01 generates these tables with the other science results. After
-[setup](../../README.md#getting-started), the equivalent commands are:
+Notebook 01 generates the science tables. Notebook 03 generates the
+compatibility table and object maps. To rebuild these v3 tables from a complete
+checkout after [setup](../../README.md#getting-started), run the following.
 
 ```bash
 .venv/bin/python -m src.internal.generate_science v3
+.venv/bin/python -m src.internal.generate_atlas v3
 .venv/bin/python -m src.internal.verify_versions
 ```
 

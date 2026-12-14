@@ -8,7 +8,7 @@ authors:
 repository-code: "https://github.com/nniickels/highz-accretion-atlas"
 url: "https://github.com/nniickels/highz-accretion-atlas"
 license: MIT
-abstract: "A provenance-aware catalogue and class-aware growth-pressure atlas for reported high-redshift accreting black holes."
+abstract: "Literature measurements (from journal articles and preprints) and growth requirements for black holes and candidates at redshift 4 and above identified using JWST data."
 keywords:
   - black holes
   - high redshift
