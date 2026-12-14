@@ -64,10 +64,8 @@ redshift-type labels: 1,042 field comparisons. Twenty-seven rows lack coordinate
 and three identity groups remain unresolved. Redshift uncertainties and spectral
 reliability are not fully checked.
 
-Luminosities, Eddington ratios, host masses, magnifications, line measurements,
-limits, and evidence classifications have partial independent coverage. Checks
-of selected rows from a source do not validate its entire sample. Review any
-additional field before using it for a new scientific claim.
+Independent checks cover selected luminosities, Eddington ratios, host masses,
+magnifications, line measurements, limits, and evidence classifications.
 
 These checks do not establish mass-estimator validity, correlations between
 errors, survey completeness, or unbiased sample selection. Numerical agreement

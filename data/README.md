@@ -210,6 +210,6 @@ See [setup](../README.md#getting-started) before running the workflows.
 
 ## Reporting data errors
 
-Report a suspected error with the object or measurement ID, affected field,
-source DOI and version, table or passage, and published value. Distinguish
-measurements, limits, and missing values.
+Email suspected catalogue errors to [Nicole Jiang](mailto:nicolejitong.jiang@mail.utoronto.ca).
+Include the object or measurement ID, affected field, source DOI and version,
+table or passage, and published value.

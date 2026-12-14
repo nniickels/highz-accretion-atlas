@@ -44,8 +44,8 @@ itself establish primary growth or manuscript membership.
 Candidate, disputed, conditional, and mass-free records remain in the catalogue
 and caveat products. Assembly identity status does not certify independently
 established astrophysical uniqueness: the [identity audit](../source-notes/redshift-identity-audit.md)
-can impose stricter exclusions. Use the [publication selection](../../data/publication/README.md#sample-selection)
-for manuscript analyses, rather than substituting a single catalogue flag.
+can impose stricter exclusions. The [publication selection](../../data/publication/README.md#sample-selection)
+defines the primary and expanded samples used in the Ap&SS paper.
 Global ranks are navigation aids. Scientific comparisons must respect compatible
 classes, methods, and source [selection functions](selection-completeness.md).
 
