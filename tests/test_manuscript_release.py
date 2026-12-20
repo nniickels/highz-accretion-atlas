@@ -41,6 +41,26 @@ class ManuscriptReleaseTests(unittest.TestCase):
             self.assertLess(result['references_page'], result['appendix_page'])
 
 
+    def test_both_drafts_match_evidence_and_mass_comparisons(self):
+        tables = ROOT/'results/v3/selected_samples/tables'
+        with (tables/'evidence_sensitivity.csv').open() as stream:
+            samples = {row['sample']: row for row in csv.DictReader(stream)
+                       if float(row['mass_offset_dex']) == 0}
+        with (tables/'alternative_virial_masses.csv').open() as stream:
+            rubies = next(row for row in csv.DictReader(stream)
+                          if row['method'] == 'Kocevski_Hbeta_uncorrected'
+                          and float(row['mass_offset_dex']) == -.5)
+        primary, added = samples['primary'], samples['include_ceers1019']
+        with ZipFile(ROOT/'paper'/ZIP_NAME) as archive:
+            drafts = [archive.read('main.tex').decode(), (ROOT/'paper/apss/main.tex').read_text()]
+        for text in drafts:
+            prose = ' '.join(text.split())
+            self.assertIn(f"{primary['n_objects']} primary objects", prose)
+            self.assertIn(f"{primary['n_reported_errors']} primary objects with reported mass errors", prose)
+            self.assertIn(f"{added['above_unity']} of {added['n_objects']} at the adopted masses and "
+                          f"{added['probability_ge_095']} of {added['n_reported_errors']} with reported errors", prose)
+            self.assertIn(f"P={float(rubies['probability_gt_1']):.3f}", prose)
+
     def test_both_drafts_match_current_growth_scenarios(self):
         with (ROOT/'results/v3/selected_samples/tables/identity_exclusion_sensitivity.csv').open() as stream:
             scenarios = {row['scenario']: row for row in csv.DictReader(stream)
