@@ -1,14 +1,11 @@
 # Redshift and identity audit
 
-Identity decisions reviewed 7 September 2026; coverage and sample summaries
-updated for the 17 October 2026 catalogue edition.
+The 20 December 2026 checks include the [Hα additions](halpha-extraction-notes.md).
 
-**Numerical source checks pass; three scientific identity groups remain open.**
-Two supported duplicates are reconciled through the hash-pinned registry
-`data/assembly/reconciled_identity_pairs.json`. All 355 source measurements and
-source-native values remain; the catalogue now has 343 object records, 342 host
-records, 241 numerical objects, and 102 records without eligible masses.
-The count remains provisional until the three cases below are resolved.
+The catalogue retains 365 measurements for 353 provisional objects in 352
+host systems. Of these objects, 251 have usable masses and 102 do not.
+The [identity registry](../../data/assembly/reconciled_identity_pairs.json)
+resolves two duplicates. Three groups remain unresolved.
 
 ## Resolved duplicates
 
@@ -25,12 +22,12 @@ growth sample or its headline requirements.
 
 ## Scope and evidence
 
-- Checked all **355 admitted redshifts** against the recorded source versions.
-- Checked all **328 available coordinate pairs**. The 27 rows without coordinates
+- Checked all **365 admitted redshifts** against the recorded source versions.
+- Checked all **338 available coordinate pairs**. The 27 rows without coordinates
   (25 Mazzolari objects, GHZ2 and MoM-BH*-1) remain explicitly missing; a sky search
   cannot establish their identity completeness.
 - Checked the spectroscopic/photometric labels for all **31 mixed-sample rows**
-  from SMILES and MEOW. The fixture contains **1,042 source-field expectations**,
+  from SMILES and MEOW. The fixture contains **1,072 source-field expectations**,
   with source cells/excerpts, locators, URLs and archive/member hashes.
 - Verified propagation through v1/v2/v3 measurements, preferred objects, aliases
   and measurement/object/host links. Cross-version aliases are retained by design.
@@ -105,31 +102,24 @@ Primary references: [Mascia Table 2 and GS-3073 discussion](https://arxiv.org/ht
 [ZS7 spectroscopic reanalysis, Table 1](https://api.repository.cam.ac.uk/server/api/core/bitstreams/152489de-fd1d-4de4-b0bf-82027721d6ec/content).
 Individual pair evidence is linked through the fixture's measurement source records.
 
-## Evidence still needed (reviewed 7 September 2026)
+## Evidence still needed
 
-- **Baccus/JADES 8083:** the retained Baccus v1 source table explicitly gives
-  GDS_1210_9515 at z=4.6477 and log(MBH/Msun)=5.59; Scholtz explicitly identifies
-  8083 as a previously known type-1 target, but these do not settle the conflicting
-  source redshifts or preferred mass. A program/target crosswalk and the
-  associated spectra are needed to decide whether these are the same source
-  and which measurement is preferred.
-- **99671 / 10013704 and 16745 / 208643:** the source sample treats these as
-  separate NIRSpec targets in programs 1210/3215. Target IDs, line diagnostics,
+- **Baccus/JADES 8083.** [Maiolino et al., Table 1](https://ricerca.sns.it/retrieve/5197b6d9-dd15-4fa2-bd4c-85c9aec490f0/aa47640-23.pdf#page=6)
+  give z=4.6482 for 8083, within 0.024 arcsec of GDS_1210_9515 at z=4.6477.
+  This supports a common target. The [Baccus table comparison](../../results/v3/tables/v3_baccus_revision_comparison.csv)
+  shows that the published version omits this entry. Reconciling the JADES and Scholtz redshifts
+  and choosing a mass still require the target identifiers and spectra.
+- **99671 / 10013704 and 16745 / 208643.** [Scholtz et al.](https://api.repository.cam.ac.uk/server/api/core/bitstreams/7d5f5d95-94f3-4ceb-925f-18abfe17f938/content#page=21) list
+  separate targets in programs 1210/3215. Target IDs, line diagnostics,
   angular proximity and similar redshifts alone do not settle distinct hosts
   versus components or repeated apertures. NIRCam segmentation/cutouts and
   NIRSpec shutter footprints are needed to distinguish those possibilities.
 
-Available source-table and source-text checks did not supply that decisive
-imaging/spectral evidence, so the cases remain unresolved. The ordinary
-`identity_resolution_status`
-field records the existing assembly decision; this audit is the stricter check
-of independently established astrophysical uniqueness.
-
-Catalogue rows now expose this distinction through `scientific_identity_status`
-and `scientific_identity_issue_group`. Open groups are `unresolved`; other rows
-are `no_open_issue_recorded`, which does not certify uniqueness. These fields
-propagate across measurements, adopted objects, and measurement/object links.
-
+`identity_resolution_status` records the catalogue assembly decision.
+`scientific_identity_status` records the independent review. Open groups
+are `unresolved`. Elsewhere, `no_open_issue_recorded` means that no conflict
+has been identified. Each linked measurement carries the group identifier
+`scientific_identity_issue_group`.
 
 ## Publication selection
 
@@ -137,8 +127,5 @@ The manuscript excludes the records in all three open groups. The mass-bearing
 exclusions are GDS_1210_9515, GS-8083 and GS-10013704; the other affected records
 already lack eligible masses. Their source measurements remain in the catalogue.
 
-The [publication selection guide](../../data/publication/README.md#sample-selection)
-owns the evidence policy, sample counts and identity-exclusion sensitivity.
-`python -m src.internal.publication_selection` verifies the exclusions and
-reproduces their sensitivity table. This does not resolve the identities or
-replace the strict full-catalogue gate.
+See [sample selection](../../data/publication/README.md#sample-selection)
+for the exclusion rules and their effect on the results.

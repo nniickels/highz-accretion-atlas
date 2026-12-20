@@ -16,6 +16,7 @@ v2-dataset-catalogue,HZA-CEERS-2782,HZS-CEERS-2782,inherited_provisional_one_to_
 v2-dataset-catalogue,HZA-CEERS-397,HZS-CEERS-397,inherited_provisional_one_to_one_no_verified_multinucleus_link,not_published
 v2-dataset-catalogue,HZA-CEERS-672,HZS-CEERS-672,inherited_provisional_one_to_one_no_verified_multinucleus_link,not_published
 v2-dataset-catalogue,HZA-CEERS-746,HZS-CEERS-746,inherited_provisional_one_to_one_no_verified_multinucleus_link,not_published
+v2-dataset-catalogue,HZA-COS-66964,HZS-COS-66964,source_verified_single_object_host,object_specific
 v2-dataset-catalogue,HZA-DC-417567,HZS-DC-417567,source_verified_single_object_host,object_specific
 v2-dataset-catalogue,HZA-DC-519281,HZS-DC-519281,source_verified_single_object_host,object_specific
 v2-dataset-catalogue,HZA-DC-536534,HZS-DC-536534,source_verified_single_object_host,object_specific
@@ -46,6 +47,15 @@ v2-dataset-catalogue,HZA-GLIMPSE-46938,HZS-GLIMPSE-46938,source_verified_single_
 v2-dataset-catalogue,HZA-GLIMPSE-55241,HZS-GLIMPSE-55241,source_verified_single_object_host,object_specific
 v2-dataset-catalogue,HZA-GLIMPSE-5536,HZS-GLIMPSE-5536,source_verified_single_object_host,object_specific
 v2-dataset-catalogue,HZA-GLIMPSE-7404,HZS-GLIMPSE-7404,source_verified_single_object_host,object_specific
+v2-dataset-catalogue,HZA-GN-1008411,HZS-GN-1008411,source_verified_single_object_host,object_specific
+v2-dataset-catalogue,HZA-GN-1008671,HZS-GN-1008671,source_verified_single_object_host,object_specific
+v2-dataset-catalogue,HZA-GN-1029154,HZS-GN-1029154,source_verified_single_object_host,object_specific
+v2-dataset-catalogue,HZA-GN-1033320,HZS-GN-1033320,source_verified_single_object_host,object_specific
+v2-dataset-catalogue,HZA-GN-1034620,HZS-GN-1034620,source_verified_single_object_host,object_specific
+v2-dataset-catalogue,HZA-GN-1085355,HZS-GN-1085355,source_verified_single_object_host,object_specific
+v2-dataset-catalogue,HZA-GN-1086784,HZS-GN-1086784,source_verified_single_object_host,object_specific
+v2-dataset-catalogue,HZA-GN-1086855,HZS-GN-1086855,source_verified_single_object_host,object_specific
+v2-dataset-catalogue,HZA-GN-1090549,HZS-GN-1090549,source_verified_single_object_host,object_specific
 v2-dataset-catalogue,HZA-GN-1093,HZS-GN-1093,inherited_provisional_one_to_one_no_verified_multinucleus_link,object_specific
 v2-dataset-catalogue,HZA-GN-11836,HZS-GN-11836,inherited_provisional_one_to_one_no_verified_multinucleus_link,object_specific
 v2-dataset-catalogue,HZA-GN-20621,HZS-GN-20621,inherited_provisional_one_to_one_no_verified_multinucleus_link,object_specific
@@ -77,6 +87,7 @@ v2-dataset-catalogue,HZA-GS-210600,HZS-GS-210600,inherited_provisional_one_to_on
 v2-dataset-catalogue,HZA-GS-30148179,HZS-GS-30148179,inherited_provisional_one_to_one_no_verified_multinucleus_link,object_specific
 v2-dataset-catalogue,HZA-GS-38562,HZS-GS-38562,inherited_provisional_one_to_one_no_verified_multinucleus_link,object_specific
 v2-dataset-catalogue,HZA-GS-8083,HZS-GS-8083,inherited_provisional_one_to_one_no_verified_multinucleus_link,object_specific
+v2-dataset-catalogue,HZA-GS-9209,HZS-GS-9209,source_verified_single_object_host,object_specific
 v2-dataset-catalogue,HZA-GTO-1213-3848,HZS-GTO-1213-3848,source_verified_single_object_host,not_published
 v2-dataset-catalogue,HZA-GTO-1215-1472,HZS-GTO-1215-1472,source_verified_single_object_host,not_published
 v2-dataset-catalogue,HZA-GTO-1215-4446,HZS-GTO-1215-4446,source_verified_single_object_host,not_published

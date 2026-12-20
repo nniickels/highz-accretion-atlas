@@ -1,10 +1,11 @@
-"""Reviewed October 2026 admissions; source-native inputs remain immutable."""
+"""Assemble reviewed Balmer measurements and source observables."""
 
 from __future__ import annotations
 import re
 import numpy as np
 import pandas as pd
 from src.models import cosmic_time_gyr
+from src.internal.halpha_additions import halpha_records, log_interval, sexagesimal
 from src.internal.compatibility.v7_admission import (
     validate_v7_admission,
     validate_v7_observables,
@@ -86,23 +87,6 @@ METADATA = {
         caveats="no_published_mbh;weak_hbeta_peak;foreground_neighbour_identity_unresolved;compactness_contaminated;no_broad_narrow_decomposition",
     ),
 }
-
-
-def log_interval(mass, minus, plus):
-    """Convert a linear central value and its endpoint distances to dex."""
-    if not 0 < minus < mass or plus <= 0:
-        raise ValueError("Mass interval must have positive lower endpoint and errors")
-    return (
-        np.log10(mass),
-        np.log10(mass / (mass - minus)),
-        np.log10((mass + plus) / mass),
-    )
-
-
-def sexagesimal(value, *, ra=False):
-    first, minutes, seconds = map(float, value.split(":"))
-    sign = -1 if value.startswith("-") else 1
-    return sign * (abs(first) + minutes / 60 + seconds / 3600) * (15 if ra else 1)
 
 
 def source_records(inputs):
@@ -245,8 +229,8 @@ def source_records(inputs):
 
 def build_additions(inputs, columns):
     rows = []
-    for r in source_records(inputs):
-        meta = METADATA[r["source_key"]]
+    for r in source_records(inputs) + list(halpha_records(inputs)):
+        meta = r.get("meta") or METADATA[r["source_key"]]
         mass, minus, plus = r["mass"]
         has = np.isfinite(mass)
         ident = re.sub(r"[^A-Z0-9]+", "-", r["object_id"].upper()).strip("-")
@@ -284,7 +268,7 @@ def build_additions(inputs, columns):
             source_doi=meta["doi"],
             source_archive_url=meta["archive"],
             source_archive_sha256=meta["sha"],
-            extraction_date="2026-10-17",
+            extraction_date=meta.get("date", "2026-10-17"),
             extraction_date_status="recorded",
             selection_criteria="JWST source identification and source-local accretion screen; see extraction notes",
             source_caveat_tags=meta["caveats"],
@@ -399,6 +383,7 @@ def build_additions(inputs, columns):
         if r["source_key"] == "taylor25_capers_lrd_z9":
             row["log_mstar_upper_limit_msun"] = 9.0
             row["host_property_scope"] = "object_specific"
+        row.update(r.get("extra", {}))
         rows.append(row)
     result = pd.DataFrame(rows, columns=columns)
     for field in (
@@ -444,7 +429,17 @@ def build_observables(inputs):
             )
         )
 
-    for r in source_records(inputs):
+    records = source_records(inputs) + list(halpha_records(inputs))
+    for r in records:
+        if "extra" in r:
+            location = r["meta"]["locator"]
+            add(r, "log_mbh", r["mass"], "log10(Msun)", location)
+            add(r, "halpha_fwhm", r["width"], "km/s", location, uncertainty="source_reported_interval")
+            if r["source_key"] == "akins25_cos66964":
+                a = inputs["akins25_cos66964_expansion"].iloc[0]
+                add(r, "redshift", (a.redshift, a.z_minus, a.z_plus), "dimensionless", location)
+                add(r, "edd_ratio", (a.edd_ratio, a.edd_minus, a.edd_plus), "dimensionless", location)
+            continue
         add(r, "log_mbh", r["mass"], "log10(Msun)")
         add(r, "hbeta_fwhm", r["width"], "km/s", uncertainty="source_reported_interval")
         add(
@@ -513,7 +508,7 @@ def build_observables(inputs):
                     )
     result = pd.DataFrame(rows)
     validate_v7_observables(
-        result, [r["measurement_id"] for r in source_records(inputs)]
+        result, [r["measurement_id"] for r in records]
     )
     return result
 

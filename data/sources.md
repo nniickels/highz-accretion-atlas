@@ -13,6 +13,7 @@ extraction, adopted values, identities, and source-specific caveats.
 
 | Source | Catalogue use | Details |
 | --- | --- | --- |
+| Carnall, Akins and J. Zhang | GS-9209, COS-66964 and nine GOODS-N broad Hα emitters. | [Source notes](../docs/source-notes/halpha-extraction-notes.md) |
 | Taylor CEERS/RUBIES | Broad-line measurements; CEERS-2782 and RUBIES-EGS-50052 are one object. | [Source notes](../docs/source-notes/taylor24-ceers-rubies-extraction-notes.md) |
 | Matthee EIGER/FRESCO | Broad-Halpha measurements; GOODS-S-13971 matches JADES GS-204851. | [Source notes](../docs/source-notes/matthee23-eiger-fresco-extraction-notes.md) |
 | Lin ASPIRE | Compact broad-Halpha emitters. | [Source notes](../docs/source-notes/lin24-aspire-extraction-notes.md) |
@@ -39,7 +40,7 @@ extraction, adopted values, identities, and source-specific caveats.
 - **Values extracted:** z, MBH, Lbol, lambda_Edd, Mstar
 - **Extraction location:** Table 2 (AGN properties: coordinates, z, MBH, Lbol, lambda_Edd), Table 5 (host properties: Mstar)
 - **Method notes:** MBH from single-epoch virial estimators: Reines & Volonteri (2015) H-alpha for the main sample, with a source-stated 0.3 dex calibration uncertainty; Vestergaard & Peterson (2006) H-beta for the four high-redshift tentative candidates, for which this source does not state a numeric calibration systematic. Eddington ratios are source-derived from the same bolometric luminosities and virial masses. Host Mstar follows the paper's adopted spectral-decomposition choice: BEAGLE by default, with CIGALE used when BEAGLE is unavailable or the host is significantly extended. CIGALE is adopted for GS-200679, GS-20030333, and GS-164055. The reviewed method mapping is maintained separately in `data/mass_method_registry.csv` and does not alter frozen catalogue values.
-- **Detection evidence:** `GS-20057765`, `GS-20030333`, `GS-164055`, and `GN-4685` are the paper's tentative broad-H-beta emitters. Their individual broad-H-beta detections are not formally significant; the four-object stack supports the broad component. The catalogue records this as `stack_supported_tentative_hbeta` and does not treat these rows as individually confirmed detections.
+- **Detection evidence:** `GS-20057765`, `GS-20030333`, `GS-164055`, and `GN-4685` are the paper's tentative broad-H-beta emitters. Their individual broad-H-beta detections are not formally significant; the four-object stack supports the broad component. These four objects and GS-200679 enter only the expanded sample. For GS-200679, the spectra cannot rule out an outflow as the source of broad Hα.
 - **Source consistency warning:** For GN-11836, Table 2 reports `log_mbh=6.06`, `log_lbol=44.11`, and `lambda_Edd=0.11`. The mass and luminosity imply `lambda_Edd` approximately 0.89, a -0.91 dex residual for the tabulated ratio. The catalogue preserves all three published values verbatim, flags the inconsistency structurally, and requires source clarification before choosing which value to revise.
 - **Columns standardized beyond paper tables:** `redshift_kind=spec` (NIRSpec spectroscopy), method fields encode the paper methodology (`single-epoch-virial-halpha` or `single-epoch-virial-hbeta`, BEAGLE or CIGALE host decomposition, Balmer-line bolometric correction), `agn_contam_flag=1` for this Type-1 AGN sample, and `lensing_mu` left blank because no magnification correction is reported for these sources.
 - **Ingestion notes:** Numeric values copied directly; asymmetric uncertainties split into *_err_plus and *_err_minus
@@ -56,14 +57,15 @@ extraction, adopted values, identities, and source-specific caveats.
   masses are retained.
 - **[source_key: kocevski25_lrd_blagn] Kocevski et al. (2025), RUBIES:** six
   unique `z >= 4` JWST broad-line LRDs with numerical dust-corrected virial
-  masses are admitted after coordinate/redshift overlap removal against the
-  existing Taylor ingestion.
+  masses remain after excluding matches to the Taylor sample.
+  [Table 5](https://arxiv.org/html/2404.03576v3) gives the extinction and uncorrected masses.
 - **[source_key: skyfire26_ceers_blagn] Skyfire (2026), CEERS:** 22 unique
   `z >= 4` JWST/NIRSpec broad-Halpha objects with numerical masses are admitted
   from Table 3. The v1 preprint status and scheduled review remain explicit.
-- **[source_key: larson23_ceers1019] Larson et al. (2023):** CEERS 1019 is
-  admitted from its JWST/NIRSpec broad-Hbeta identification and published
-  single-epoch mass.
+- **[source_key: larson23_ceers1019] Larson et al. (2023):** CEERS-1019 enters
+  the expanded sample only. Larson et al. report broad Hβ at 2.5σ.
+  [Marques-Chaves et al.](https://arxiv.org/pdf/2307.04234#page=5) find
+  2.2σ and allow a stellar explanation.
 - **[source_key: killi24_j0647_lrd_blagn] Killi et al. (2024):** J0647-1045
   LRD is admitted from its JWST/NIRSpec broad-Halpha identification and published
   virial mass. Killi et al. (2024), Section 2.1, apply no magnification correction:

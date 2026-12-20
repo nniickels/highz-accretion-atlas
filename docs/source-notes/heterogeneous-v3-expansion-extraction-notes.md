@@ -188,7 +188,10 @@ evidence.
 [Accepted ApJ version](https://arxiv.org/abs/2506.04350v2);
 [author data/code](https://github.com/Zijian-astro/NL-LRD-2025-Data).
 
-### 8. Chavez Ortiz et al. (2025): GHZ2
+### 8. Chavez Ortiz et al. (2026), GHZ2
+
+The [journal article](https://doi.org/10.3847/1538-4357/ae96a4) appeared
+after the cutoff. The catalogue uses arXiv:2511.03035v2.
 
 **Admission role: exploratory candidate at z = 12.34.** Joint JWST spectral and
 photometric modelling identifies a possible AGN contribution, adding a new

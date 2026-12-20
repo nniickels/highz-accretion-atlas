@@ -74,9 +74,11 @@ def _pressure_score(fedd_seed1e2: pd.Series, log_mseed_fedd0p3: pd.Series, redsh
     return np.clip(100.0 * np.maximum(light, heavy) + timing, 0.0, 100.0)
 
 
-def _add_ranks(frame: pd.DataFrame, *, score: str, prefix: str) -> pd.DataFrame:
+def _add_ranks(
+    frame: pd.DataFrame, *, score: str, prefix: str, rate_tiebreak: str = "required_fedd_seed1e2",
+) -> pd.DataFrame:
     result = frame.copy()
-    tie_fields = [score, "required_fedd_seed1e2", "redshift", "ranking_id"]
+    tie_fields = [score, rate_tiebreak, "redshift", "ranking_id"]
     ascending = [False, False, False, True]
 
     def assign(column: str, fields: list[str]) -> None:
@@ -253,10 +255,12 @@ def build_uncertainty_ranking(
     result.loc[point_only, "uncertainty_pressure_tier"] = (
         "point_estimate_only_no_reported_mass_error"
     )
-    # Ranking helper expects this deterministic tie-break field.
-    result["required_fedd_seed1e2"] = result["required_fedd_seed1e2_p50"]
+    result["required_fedd_seed1e2"] = _required_fedd(
+        result["log_mbh_msun_std"], result["redshift"], 2.0,
+    )
     result = _add_ranks(
         result, score="uncertainty_pressure_score_0_100", prefix="rank_uncertainty",
+        rate_tiebreak="required_fedd_seed1e2_p50",
     )
     rank_columns = [column for column in result if column.startswith("rank_uncertainty")]
     result.loc[point_only, rank_columns] = pd.NA

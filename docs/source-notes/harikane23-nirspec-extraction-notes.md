@@ -14,6 +14,17 @@ permitted broad component with FWHM greater than 1000 km/s and S/N greater than
 5, narrow forbidden lines, and an outflow-component veto. Every retained row
 has the source's reported Delta AIC greater than 20.
 
+## GLASS lensing corrections
+
+For GLASS-160133 and GLASS-150029, v2 and v3 adopt the demagnified values
+from [Kokubo & Harikane (2025), Table 2](https://iopscience.iop.org/article/10.3847/1538-4357/ae119e/pdf#page=6).
+Magnifications of 1.680 and 1.676 give broad Hα luminosities of 6.7 and
+4.7 × 10⁴¹ erg/s and virial masses of 1.7 and 2.7 × 10⁶ solar masses,
+respectively. The table gives no mass errors. The original bolometric
+luminosities and Eddington ratios remain in the raw file only.
+Host masses retain the original photometric assumptions, so the catalogue
+omits the black-hole-to-stellar-mass ratio.
+
 ## Preserved measurements
 
 The raw file preserves Tables 1--3 coordinates, redshift, MUV, metallicity,
@@ -21,9 +32,8 @@ reddening, broad-Halpha S/N, Delta AIC, extinction-corrected broad-Halpha
 luminosity, broad/narrow ratio, broad FWHM, black-hole mass, bolometric
 luminosity, Eddington ratio, and host stellar mass information with asymmetric
 errors. Linear mass and luminosity values are retained alongside deterministic
-log transforms. Four host values are upper limits; they remain in
-`log_mstar_upper_limit_msun` and leave the canonical measured-Mstar
-field.
+log transforms. Four host values are upper limits. These appear in
+`log_mstar_upper_limit_msun` with the measured stellar mass left blank.
 
 The paper states that the stellar-mass systematic from the fixed SED-fitting
 prior is typically about `0.2 dex`, smaller than the reported statistical

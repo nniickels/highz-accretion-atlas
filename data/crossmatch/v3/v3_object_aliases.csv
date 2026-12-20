@@ -322,7 +322,6 @@ v3-dataset-catalogue,HZA-MOM-BH-1,HZS-MOM-BH-1,MoMBHstar1_naidu26,MoM-BH*-1,naid
 v3-dataset-catalogue,HZA-NX21958,HZS-NX21958,NX21958_zhuang25,NX21958,zhuang25_nexus_wfss,268.426066,65.26783,4.044,source_object_id
 v3-dataset-catalogue,HZA-NX5732,HZS-NX5732,NX5732_zhuang25,NX5732,zhuang25_nexus_wfss,268.541898,65.138808,4.423,source_object_id
 v3-dataset-catalogue,HZA-NX21246,HZS-NX21246,NX21246_zhuang25,NX21246,zhuang25_nexus_wfss,268.511349,65.270607,4.465,source_object_id
-v3-dataset-catalogue,HZA-NX15499,HZS-NX15499,NX15499_zhuang25,NX15499,zhuang25_nexus_wfss,268.486881,65.187833,4.513,source_object_id
 v3-dataset-catalogue,HZA-NX23770,HZS-NX23770,NX23770_zhuang25,NX23770,zhuang25_nexus_wfss,268.542071,65.260276,4.516,source_object_id
 v3-dataset-catalogue,HZA-NX23192,HZS-NX23192,NX23192_zhuang25,NX23192,zhuang25_nexus_wfss,268.522548,65.262645,4.522,source_object_id
 v3-dataset-catalogue,HZA-NX26913,HZS-NX26913,NX26913_zhuang25,NX26913,zhuang25_nexus_wfss,268.666877,65.243642,4.595,source_object_id
@@ -354,3 +353,14 @@ v3-dataset-catalogue,HZA-CANUCS-LRD-Z8-6,HZS-CANUCS-LRD-Z8-6,CANUCS5112687_tripo
 v3-dataset-catalogue,HZA-J1007-AGN,HZS-J1007-AGN,J1007AGN_schindler25_observed,J1007_AGN,schindler25_j1007,151.978226,21.283994,7.2583,source_object_id
 v3-dataset-catalogue,HZA-MACS0416-Y1,HZS-MACS0416-Y1,MACS0416Y1_takechi26,MACS0416-Y1,takechi26_macs0416_y1,64.03922916666667,-24.093205555555553,8.312,source_object_id
 v3-dataset-catalogue,HZA-SAPPHIRES-ID-8760,HZS-SAPPHIRES-ID-8760,SAPPHIRES8760_fudamoto25,SAPPHIRES-ID-8760,fudamoto25_sapphires_z847,63.9573331,-24.1674685,8.479,source_object_id
+v3-dataset-catalogue,HZA-GS-9209,HZS-GS-9209,GS-9209_carnall23,GS-9209,carnall23_gs9209,53.10816666666667,-27.825122222222223,4.6582,source_object_id
+v3-dataset-catalogue,HZA-COS-66964,HZS-COS-66964,COS-66964_akins25,COS-66964,akins25_cos66964,150.12582416666666,2.389711388888889,7.0371,source_object_id
+v3-dataset-catalogue,HZA-GN-1029154,HZS-GN-1029154,GN-1029154_zhang26,GN-1029154,zhang26_goods_n,189.159025,62.260221,4.17,source_object_id
+v3-dataset-catalogue,HZA-GN-1086784,HZS-GN-1086784,GN-1086784_zhang26,GN-1086784,zhang26_goods_n,189.305706,62.236946,4.4,source_object_id
+v3-dataset-catalogue,HZA-GN-1008411,HZS-GN-1008411,GN-1008411_zhang26,GN-1008411,zhang26_goods_n,189.211089,62.250271,4.41,source_object_id
+v3-dataset-catalogue,HZA-GN-1086855,HZS-GN-1086855,GN-1086855_zhang26,GN-1086855,zhang26_goods_n,189.286512,62.238138,4.41,source_object_id
+v3-dataset-catalogue,HZA-GN-1008671,HZS-GN-1008671,GN-1008671_zhang26,GN-1008671,zhang26_goods_n,189.161845,62.251054,4.41,source_object_id
+v3-dataset-catalogue,HZA-GN-1033320,HZS-GN-1033320,GN-1033320_zhang26,GN-1033320,zhang26_goods_n,189.125779,62.287404,4.48,source_object_id
+v3-dataset-catalogue,HZA-GN-1085355,HZS-GN-1085355,GN-1085355_zhang26,GN-1085355,zhang26_goods_n,189.094365,62.198974,4.88,source_object_id
+v3-dataset-catalogue,HZA-GN-1034620,HZS-GN-1034620,GN-1034620_zhang26,GN-1034620,zhang26_goods_n,189.159764,62.295924,5.19,source_object_id
+v3-dataset-catalogue,HZA-GN-1090549,HZS-GN-1090549,GN-1090549_zhang26,GN-1090549,zhang26_goods_n,189.235941,62.285544,5.2,source_object_id

@@ -14,6 +14,7 @@ from src.internal.release_verification import (
     verify_artifact_manifest,
 )
 from src.internal.verify_manual_extractions import load_and_verify_audit
+from src.mass_systematics import load_mass_method_registry, validate_catalogue_method_coverage
 from src.selection_completeness import load_selection_registry
 from src.source_provenance import (
     load_source_provenance_registry,
@@ -29,8 +30,10 @@ SELECTION_PATH = ROOT / "data/selection_function_registry.csv"
 AUDIT_PATH = ROOT / "data/manual_extraction_audit.csv"
 ARTIFACTS = {
     "data/assembly/reconciled_identity_pairs.json",
+    "data/assembly/halpha_matches.csv",
     "data/source_provenance_registry.csv",
     "data/selection_function_registry.csv",
+    "data/mass_method_registry.csv",
     "data/manual_extraction_audit.csv",
     "data/validation/primary_source_checks.json",
     "data/validation/primary_family_anchors.json",
@@ -65,7 +68,7 @@ def manifest_metadata(
 ) -> dict[str, object]:
     """Return the release metadata derived from the validated registries."""
     return {
-        "release": "source-provenance-2026-10-17",
+        "release": "source-provenance-2026-12-20",
         "scope": "provenance, extraction, and selection records for the JWST-identified catalogue",
         "registry_rows": len(registry),
         "catalogue_source_keys": registry["source_key"].nunique(),
@@ -113,6 +116,8 @@ def main() -> None:
     audit = load_and_verify_audit(AUDIT_PATH)
     catalogue = pd.read_csv(CATALOGUE_PATH, low_memory=False)
     validate_catalogue_source_coverage(registry, catalogue)
+    methods = load_mass_method_registry(ROOT / "data/mass_method_registry.csv")
+    validate_catalogue_method_coverage(catalogue.dropna(subset=["log_mbh_msun_std"]), methods)
     if args.write:
         MANIFEST_PATH.write_text(
             json.dumps(build_manifest(registry, selection, audit), indent=2) + "\n"

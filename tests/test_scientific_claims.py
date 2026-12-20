@@ -31,7 +31,7 @@ class V3ScientificClaimTests(unittest.TestCase):
         v1 = pd.read_csv(ROOT / "data/processed/v1/v1_accreting_objects.csv")
         v2 = pd.read_csv(ROOT / "data/processed/v2/v2_accreting_objects.csv")
         v3 = pd.read_csv(ROOT / "data/processed/v3/v3_accreting_objects.csv")
-        self.assertEqual(len(set(v2["physical_object_id"]) - set(v1["physical_object_id"])), 192)
+        self.assertEqual(len(set(v2["physical_object_id"]) - set(v1["physical_object_id"])), 203)
         new_source_keys = {
             "greene24_uncover_blagn", "kocevski25_lrd_blagn",
             "skyfire26_ceers_blagn", "larson23_ceers1019",
@@ -86,7 +86,7 @@ class V3ScientificClaimTests(unittest.TestCase):
             ROOT / "data/processed/v3/v3_accreting_objects.csv", low_memory=False,
         )
         expected = {
-            "zhuang25_nexus_wfss": 15,
+            "zhuang25_nexus_wfss": 14,
             "lin25_cosmos3d_blagn": 13,
             "napolitano25_seven_wonders": 2,
         }
@@ -95,13 +95,13 @@ class V3ScientificClaimTests(unittest.TestCase):
         self.assertEqual(
             added.groupby("source_key")["log_mbh_msun_std"].count().to_dict(),
             {
-                "zhuang25_nexus_wfss": 12,
+                "zhuang25_nexus_wfss": 11,
                 "lin25_cosmos3d_blagn": 13,
                 "napolitano25_seven_wonders": 0,
             },
         )
-        self.assertEqual((len(measurements), len(objects)), (355, 343))
-        self.assertEqual(int(objects["growth_ranking_eligible_flag"].astype(bool).sum()), 241)
+        self.assertEqual((len(measurements), len(objects)), (365, 353))
+        self.assertEqual(int(objects["growth_ranking_eligible_flag"].astype(bool).sum()), 251)
         nx = measurements[measurements["physical_object_id"].eq("HZA-NEXUS-OBS3-5105-10835")]
         self.assertEqual(len(nx), 2)
         self.assertEqual(int(nx["preferred_measurement_flag"].astype(bool).sum()), 1)
@@ -198,15 +198,36 @@ class V3ScientificClaimTests(unittest.TestCase):
         self.assertEqual(point_first["object_id"], "CAPERS-LRD-z9")
         self.assertEqual(uncertainty_first["object_id"], "CAPERS-LRD-z9")
 
+    def test_adopted_measurements_and_evidence(self):
+        rows = pd.read_csv(ROOT / "data/processed/v3/v3_accreting_measurements.csv").set_index("object_id")
+        self.assertNotIn("NX15499", rows.index)
+        self.assertEqual(rows.loc["NX12143", "evidence_status"], "secure")
+        self.assertFalse(rows.loc["NX12143", "growth_ranking_eligible_flag"])
+        self.assertEqual(rows.loc["NX26913", "halpha_broad_fwhm_err_plus"], 217.8)
+        self.assertEqual(rows.loc["CEERS-1019", "evidence_status"], "candidate")
+        self.assertFalse(rows.loc["CEERS-1019", "primary_growth_ranking_flag"])
+        glass = rows.loc[["GLASS-160133", "GLASS-150029"]]
+        self.assertEqual(glass.lensing_mu.tolist(), [1.680, 1.676])
+        self.assertTrue(glass.lensing_mass_correction_status.eq("applied").all())
+        self.assertEqual(glass.mbh_msun.tolist(), [1.7e6, 2.7e6])
+        self.assertEqual((glass.halpha_lum_broad_erg_s / 1e41).round(2).tolist(), [6.7, 4.7])
+        for field in ("edd_ratio_std", "log_lbol_erg_s_std", "log_mbh_err_plus_std",
+                      "log_mbh_mstar_ratio", "log_mbh_mstar_ratio_err"):
+            self.assertTrue(glass[field].isna().all(), field)
+        jades = rows.loc[rows.source_key.eq("juodzbalis25_jades_blagn")]
+        self.assertEqual(jades.broad_line_species.value_counts().to_dict(), {"Halpha": 19, "Hbeta": 4})
+        self.assertTrue(jades.selection_channels.eq("broad_" + jades.broad_line_species.str.lower()).all())
+        self.assertTrue(jades.selection_channel.eq(jades.selection_channels).all())
+
     def test_no_error_masses_are_not_presented_as_posteriors(self) -> None:
         uncertainty = pd.read_csv(TABLES / "v3_object_uncertainty_ranking.csv")
         point_only = uncertainty["mbh_uncertainty_mode"].eq(
             "point_estimate_no_reported_mbh_error"
         )
-        self.assertEqual(int(point_only.sum()), 12)
+        self.assertEqual(int(point_only.sum()), 13)
         self.assertEqual(
             set(uncertainty.loc[point_only, "source_key"]),
-            {"zhuang25_nexus_wfss"},
+            {"zhuang25_nexus_wfss", "harikane23_nirspec_blagn"},
         )
         self.assertFalse(
             uncertainty.loc[point_only, "reported_mass_errors_sampled"].astype(bool).any()
@@ -226,13 +247,13 @@ class V3ScientificClaimTests(unittest.TestCase):
         caveats = pd.read_csv(TABLES / "v3_source_caveat_summary.csv")
         coverage = pd.read_csv(TABLES / "v3_all_object_visual_coverage.csv")
 
-        self.assertEqual(int(measurement["primary_growth_ranking_flag"].sum()), 237)
-        self.assertEqual(int(objects["primary_growth_ranking_flag"].sum()), 230)
+        self.assertEqual(int(measurement["primary_growth_ranking_flag"].sum()), 246)
+        self.assertEqual(int(objects["primary_growth_ranking_flag"].sum()), 239)
         self.assertEqual(len(alternates), 7)
-        self.assertEqual((len(followup), len(caveats), len(coverage)), (343, 37, 686))
+        self.assertEqual((len(followup), len(caveats), len(coverage)), (353, 40, 706))
         self.assertEqual(
             coverage.groupby("product_kind").size().to_dict(),
-            {"fedd_mass_map": 343, "seedredshift_mass_map": 343},
+            {"fedd_mass_map": 353, "seedredshift_mass_map": 353},
         )
 
     def test_jades_8083_identity_merge_retains_one_preferred_measurement(self) -> None:

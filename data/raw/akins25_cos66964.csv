@@ -1,0 +1,2 @@
+object_id,ra,dec,redshift,z_minus,z_plus,fwhm,width_minus,width_plus,mbh_1e7,mbh_minus,mbh_plus,log_lbol,lbol_minus,lbol_plus,edd_ratio,edd_minus,edd_plus,mstar_1e8,mstar_minus,mstar_plus
+COS-66964,10:00:30.1978,+02:23:22.961,7.0371,0.0005,0.0006,2010,120,130,1.9,0.7,1.6,44.8,0.5,0.6,0.3,0.2,0.5,3.1,1.0,1.6

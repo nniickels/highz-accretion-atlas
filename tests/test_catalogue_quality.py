@@ -68,8 +68,41 @@ class CatalogueQualityTests(unittest.TestCase):
                     if field.endswith('_flag') and field not in {'quality_flag', 'edd_ratio_consistency_flag'}:
                         self.assertTrue(str(frame[field].dtype) in {'bool', 'boolean'}, field)
 
+    def test_halpha_sources_and_logarithmic_endpoints(self):
+        families = {"carnall23_gs9209": 1, "akins25_cos66964": 1, "zhang26_goods_n": 9}
+        for version in ("v2", "v3"):
+            rows = self.versions[version]["measurements"]
+            added = rows[rows.source_key.isin(families)].set_index("object_id")
+            self.assertEqual(added.source_key.value_counts().to_dict(), families)
+            self.assertTrue(added.physical_object_id.is_unique)
+            self.assertTrue(added.primary_growth_ranking_flag.all())
+            self.assertTrue(added.broad_line_species.eq("Halpha").all())
+            goods = added[added.source_key.eq("zhang26_goods_n")]
+            self.assertTrue(goods.evidence_status.eq("probable").all())
+            self.assertEqual(added.loc["GS-9209", "log_mbh_msun_std"], 8.7)
+            cos = added.loc["COS-66964"]
+            mass = cos.log_mbh_msun_std
+            np.testing.assert_allclose(
+                10 ** np.array([mass - cos.log_mbh_err_minus_std, mass,
+                                mass + cos.log_mbh_err_plus_std]),
+                [1.2e7, 1.9e7, 3.5e7],
+            )
+
+    def test_external_halpha_matches_do_not_add_measurements(self):
+        v3 = self.versions["v3"]
+        audit = v3["external_literature_identity_audit"].set_index("literature_alias")
+        goods = audit.loc[audit.index.str.startswith("GN-")]
+        self.assertEqual(len(goods), 8)
+        self.assertTrue(goods.identity_disposition.eq("same_physical_object").all())
+        dla = audit.loc["A2744-z7DLA"]
+        self.assertEqual(dla.object_id, "uncover_2561_11254")
+        self.assertEqual(dla.identity_disposition, "probable_match")
+        rows = v3["measurements"].set_index("measurement_id")
+        self.assertFalse(rows.loc[dla.measurement_id, "growth_ranking_eligible_flag"])
+        self.assertFalse(rows.object_id.isin([*goods.index, "A2744-z7DLA"]).any())
+
     def test_all_evaluable_measurements_and_objects_are_assessed(self):
-        for name, count in [('measurements', 102), ('objects', 97)]:
+        for name, count in [('measurements', 101), ('objects', 96)]:
             frame = self.versions['v3'][name]
             valid = (frame.log_mbh_msun_std.notna() & frame.log_lbol_erg_s_std.notna()
                      & frame.edd_ratio_std.gt(0))
@@ -119,7 +152,7 @@ class CatalogueQualityTests(unittest.TestCase):
         self.assertEqual(set(membership.loc[membership.excluded_identity_flag, 'physical_object_id']),
                          set(status.loc[status.eq('unresolved')].index))
         self.assertEqual((int(membership.publication_primary_flag.sum()),
-                          int(membership.publication_exploratory_flag.sum())), (223, 238))
+                          int(membership.publication_exploratory_flag.sum())), (231, 248))
         broken = products['objects'].copy()
         broken.loc[broken.scientific_identity_status.eq('unresolved'), 'scientific_identity_status'] = 'no_open_issue_recorded'
         with self.assertRaisesRegex(AssertionError, 'scientific identity status'):

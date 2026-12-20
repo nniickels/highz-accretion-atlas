@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class IndependentValidationTests(unittest.TestCase):
     def test_primary_source_table_values(self):
-        self.assertEqual(verify_primary_source_values(), 2079)
+        self.assertEqual(verify_primary_source_values(), 2134)
 
     def test_missing_source_family_anchor_is_rejected(self):
         loads = json.loads
@@ -102,11 +102,11 @@ class IndependentValidationTests(unittest.TestCase):
                                                 ('p16', 'required_fedd_seed1e2_p16')]:
             np.testing.assert_allclose(targets[actual_column], expected[expected_column], rtol=1e-12)
 
-    def test_nexus_missing_errors_are_explicit_point_estimates(self):
+    def test_missing_errors_are_explicit_point_estimates(self):
         frame = pd.read_csv(ROOT / 'results/v3/tables/v3_object_uncertainty_ranking.csv')
         point_only = frame.loc[frame.mbh_uncertainty_mode.eq('point_estimate_no_reported_mbh_error')]
-        self.assertEqual(len(point_only), 12)
-        self.assertEqual(set(point_only.source_key), {'zhuang25_nexus_wfss'})
+        self.assertEqual(len(point_only), 13)
+        self.assertEqual(set(point_only.source_key), {'zhuang25_nexus_wfss', 'harikane23_nirspec_blagn'})
         self.assertTrue(point_only.log_mbh_err_plus_std.isna().all())
         self.assertTrue(point_only.prob_required_fedd_seed1e2_gt_1.isna().all())
         self.assertTrue(point_only.rank_uncertainty_global_navigation.isna().all())

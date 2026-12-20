@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-10-17",
+  "review_date": "2026-12-20",
   "scope": "All admitted numerical mass measurements and both quoted errors; missing errors are checked as missing. This does not certify other catalogue observables or reconstruct source posteriors.",
   "checks": [
     {
@@ -1220,18 +1220,19 @@
     {
       "measurement_id": "GLASS150029_harikane23",
       "source_key": "harikane23_nirspec_blagn",
-      "source_url": "https://arxiv.org/e-print/2303.11946v3",
-      "source_archive_sha256": "02c2951b4594234f8cc015fc811f1ed438d35997249138af4d756d02d44ca4b4",
-      "source_member": "ms_jwst_blagn_v1.tex",
-      "evidence": "GLASS\\_150029 & $8.2^{+0.7}_{-0.5}\\times10^{41}$& $0.22^{+0.02}_{-0.01}$& $1429^{+10}_{-67}$& $3.7^{+0.2}_{-0.3}\\times10^{6}$& $9.1^{+13.8}_{-7.1}\\times10^{44}$& $1.89^{+3.31}_{-1.49}$\\\\",
+      "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae119e/pdf",
+      "source_archive_sha256": "466589f67fbd1e9f3df1df062562e04f78f20c82ddf19d9db4e58a6c143535d1",
+      "source_member": "apjae119e.pdf",
+      "evidence": "0.27 in units of 10^7 solar masses",
       "expected": {
-        "log_mbh_msun_std": 6.56820172,
-        "log_mbh_err_plus_std": 0.02286288,
-        "log_mbh_err_minus_std": 0.03672281
+        "log_mbh_msun_std": 6.431363764158987,
+        "log_mbh_err_plus_std": null,
+        "log_mbh_err_minus_std": null
       },
-      "note": "Linear mass and bounds converted independently with log10; rounded to eight decimal places.",
+      "note": "Kokubo & Harikane (2025), corrected mass with no published errors.",
       "source_member_sha256": "f8f50d7afa8b5f96a4a4d9d841a92f6c64fb5d21060fc2e273f01eaf95b96241",
-      "locator": "Quoted source row / mass column in ms_jwst_blagn_v1.tex"
+      "locator": "Table 2, GLASS150029",
+      "provenance_id": "kokubo25_glass"
     },
     {
       "measurement_id": "CEERS01236_harikane23",
@@ -1284,18 +1285,19 @@
     {
       "measurement_id": "GLASS160133_harikane23",
       "source_key": "harikane23_nirspec_blagn",
-      "source_url": "https://arxiv.org/e-print/2303.11946v3",
-      "source_archive_sha256": "02c2951b4594234f8cc015fc811f1ed438d35997249138af4d756d02d44ca4b4",
-      "source_member": "ms_jwst_blagn_v1.tex",
-      "evidence": "GLASS\\_160133 & $1.2^{+0.1}_{-0.1}\\times10^{42}$& $0.26^{+0.02}_{-0.01}$& $1028^{+19}_{-13}$& $2.3^{+0.1}_{-0.1}\\times10^{6}$& $1.1^{+6.1}_{-0.9}\\times10^{45}$& $3.68^{+21.21}_{-2.84}$\\\\",
+      "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae119e/pdf",
+      "source_archive_sha256": "466589f67fbd1e9f3df1df062562e04f78f20c82ddf19d9db4e58a6c143535d1",
+      "source_member": "apjae119e.pdf",
+      "evidence": "0.17 in units of 10^7 solar masses",
       "expected": {
-        "log_mbh_msun_std": 6.36172784,
-        "log_mbh_err_plus_std": 0.01848341,
-        "log_mbh_err_minus_std": 0.01930516
+        "log_mbh_msun_std": 6.230448921378274,
+        "log_mbh_err_plus_std": null,
+        "log_mbh_err_minus_std": null
       },
-      "note": "Linear mass and bounds converted independently with log10; rounded to eight decimal places.",
+      "note": "Kokubo & Harikane (2025), corrected mass with no published errors.",
       "source_member_sha256": "f8f50d7afa8b5f96a4a4d9d841a92f6c64fb5d21060fc2e273f01eaf95b96241",
-      "locator": "Quoted source row / mass column in ms_jwst_blagn_v1.tex"
+      "locator": "Table 2, GLASS160133",
+      "provenance_id": "kokubo25_glass"
     },
     {
       "measurement_id": "GS20057765_juodzbalis25",
@@ -3615,182 +3617,167 @@
     {
       "measurement_id": "NX12349_zhuang25",
       "source_key": "zhuang25_nexus_wfss",
-      "source_url": "https://arxiv.org/e-print/2505.20393v1",
-      "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-      "source_member": "primary_source_checks.json",
-      "evidence": "Independently retrieved HTML table cells in primary_source_checks.json",
+      "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+      "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+      "source_member": "apjae3612.pdf",
+      "evidence": "Column 11: 7.56 dex. No individual errors.",
       "expected": {
         "log_mbh_msun_std": 7.56,
         "log_mbh_err_plus_std": null,
         "log_mbh_err_minus_std": null
       },
-      "note": "https://arxiv.org/html/2505.20393v1",
-      "locator": "Quoted source row / mass column in primary_source_checks.json"
+      "note": "Published Table 1",
+      "locator": "Table 1, NX12349"
     },
     {
       "measurement_id": "NX12300_zhuang25",
       "source_key": "zhuang25_nexus_wfss",
-      "source_url": "https://arxiv.org/e-print/2505.20393v1",
-      "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-      "source_member": "primary_source_checks.json",
-      "evidence": "Independently retrieved HTML table cells in primary_source_checks.json",
+      "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+      "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+      "source_member": "apjae3612.pdf",
+      "evidence": "Column 11: 6.59 dex. No individual errors.",
       "expected": {
         "log_mbh_msun_std": 6.59,
         "log_mbh_err_plus_std": null,
         "log_mbh_err_minus_std": null
       },
-      "note": "https://arxiv.org/html/2505.20393v1",
-      "locator": "Quoted source row / mass column in primary_source_checks.json"
+      "note": "Published Table 1",
+      "locator": "Table 1, NX12300"
     },
     {
       "measurement_id": "NX32030_zhuang25",
       "source_key": "zhuang25_nexus_wfss",
-      "source_url": "https://arxiv.org/e-print/2505.20393v1",
-      "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-      "source_member": "primary_source_checks.json",
-      "evidence": "Independently retrieved HTML table cells in primary_source_checks.json",
+      "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+      "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+      "source_member": "apjae3612.pdf",
+      "evidence": "Column 11: 6.28 dex. No individual errors.",
       "expected": {
         "log_mbh_msun_std": 6.28,
         "log_mbh_err_plus_std": null,
         "log_mbh_err_minus_std": null
       },
-      "note": "https://arxiv.org/html/2505.20393v1",
-      "locator": "Quoted source row / mass column in primary_source_checks.json"
+      "note": "Published Table 1",
+      "locator": "Table 1, NX32030"
     },
     {
       "measurement_id": "NX26545_zhuang25",
       "source_key": "zhuang25_nexus_wfss",
-      "source_url": "https://arxiv.org/e-print/2505.20393v1",
-      "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-      "source_member": "primary_source_checks.json",
-      "evidence": "Independently retrieved HTML table cells in primary_source_checks.json",
+      "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+      "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+      "source_member": "apjae3612.pdf",
+      "evidence": "Column 11: 6.94 dex. No individual errors.",
       "expected": {
         "log_mbh_msun_std": 6.94,
         "log_mbh_err_plus_std": null,
         "log_mbh_err_minus_std": null
       },
-      "note": "https://arxiv.org/html/2505.20393v1",
-      "locator": "Quoted source row / mass column in primary_source_checks.json"
+      "note": "Published Table 1",
+      "locator": "Table 1, NX26545"
     },
     {
       "measurement_id": "NX10835_zhuang25",
       "source_key": "zhuang25_nexus_wfss",
-      "source_url": "https://arxiv.org/e-print/2505.20393v1",
-      "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-      "source_member": "primary_source_checks.json",
-      "evidence": "Independently retrieved HTML table cells in primary_source_checks.json",
+      "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+      "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+      "source_member": "apjae3612.pdf",
+      "evidence": "Column 11: 7.78 dex. No individual errors.",
       "expected": {
         "log_mbh_msun_std": 7.78,
         "log_mbh_err_plus_std": null,
         "log_mbh_err_minus_std": null
       },
-      "note": "https://arxiv.org/html/2505.20393v1",
-      "locator": "Quoted source row / mass column in primary_source_checks.json"
+      "note": "Published Table 1",
+      "locator": "Table 1, NX10835"
     },
     {
       "measurement_id": "NX26913_zhuang25",
       "source_key": "zhuang25_nexus_wfss",
-      "source_url": "https://arxiv.org/e-print/2505.20393v1",
-      "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-      "source_member": "primary_source_checks.json",
-      "evidence": "Independently retrieved HTML table cells in primary_source_checks.json",
+      "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+      "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+      "source_member": "apjae3612.pdf",
+      "evidence": "Column 11: 8.80 dex. No individual errors.",
       "expected": {
         "log_mbh_msun_std": 8.8,
         "log_mbh_err_plus_std": null,
         "log_mbh_err_minus_std": null
       },
-      "note": "https://arxiv.org/html/2505.20393v1",
-      "locator": "Quoted source row / mass column in primary_source_checks.json"
+      "note": "Published Table 1",
+      "locator": "Table 1, NX26913"
     },
     {
       "measurement_id": "NX23192_zhuang25",
       "source_key": "zhuang25_nexus_wfss",
-      "source_url": "https://arxiv.org/e-print/2505.20393v1",
-      "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-      "source_member": "primary_source_checks.json",
-      "evidence": "Independently retrieved HTML table cells in primary_source_checks.json",
+      "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+      "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+      "source_member": "apjae3612.pdf",
+      "evidence": "Column 11: 8.37 dex. No individual errors.",
       "expected": {
         "log_mbh_msun_std": 8.37,
         "log_mbh_err_plus_std": null,
         "log_mbh_err_minus_std": null
       },
-      "note": "https://arxiv.org/html/2505.20393v1",
-      "locator": "Quoted source row / mass column in primary_source_checks.json"
+      "note": "Published Table 1",
+      "locator": "Table 1, NX23192"
     },
     {
       "measurement_id": "NX23770_zhuang25",
       "source_key": "zhuang25_nexus_wfss",
-      "source_url": "https://arxiv.org/e-print/2505.20393v1",
-      "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-      "source_member": "primary_source_checks.json",
-      "evidence": "Independently retrieved HTML table cells in primary_source_checks.json",
+      "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+      "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+      "source_member": "apjae3612.pdf",
+      "evidence": "Column 11: 7.44 dex. No individual errors.",
       "expected": {
         "log_mbh_msun_std": 7.44,
         "log_mbh_err_plus_std": null,
         "log_mbh_err_minus_std": null
       },
-      "note": "https://arxiv.org/html/2505.20393v1",
-      "locator": "Quoted source row / mass column in primary_source_checks.json"
-    },
-    {
-      "measurement_id": "NX15499_zhuang25",
-      "source_key": "zhuang25_nexus_wfss",
-      "source_url": "https://arxiv.org/e-print/2505.20393v1",
-      "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-      "source_member": "primary_source_checks.json",
-      "evidence": "Independently retrieved HTML table cells in primary_source_checks.json",
-      "expected": {
-        "log_mbh_msun_std": 7.13,
-        "log_mbh_err_plus_std": null,
-        "log_mbh_err_minus_std": null
-      },
-      "note": "https://arxiv.org/html/2505.20393v1",
-      "locator": "Quoted source row / mass column in primary_source_checks.json"
+      "note": "Published Table 1",
+      "locator": "Table 1, NX23770"
     },
     {
       "measurement_id": "NX21246_zhuang25",
       "source_key": "zhuang25_nexus_wfss",
-      "source_url": "https://arxiv.org/e-print/2505.20393v1",
-      "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-      "source_member": "primary_source_checks.json",
-      "evidence": "Independently retrieved HTML table cells in primary_source_checks.json",
+      "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+      "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+      "source_member": "apjae3612.pdf",
+      "evidence": "Column 11: 8.07 dex. No individual errors.",
       "expected": {
         "log_mbh_msun_std": 8.07,
         "log_mbh_err_plus_std": null,
         "log_mbh_err_minus_std": null
       },
-      "note": "https://arxiv.org/html/2505.20393v1",
-      "locator": "Quoted source row / mass column in primary_source_checks.json"
+      "note": "Published Table 1",
+      "locator": "Table 1, NX21246"
     },
     {
       "measurement_id": "NX5732_zhuang25",
       "source_key": "zhuang25_nexus_wfss",
-      "source_url": "https://arxiv.org/e-print/2505.20393v1",
-      "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-      "source_member": "primary_source_checks.json",
-      "evidence": "Independently retrieved HTML table cells in primary_source_checks.json",
+      "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+      "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+      "source_member": "apjae3612.pdf",
+      "evidence": "Column 11: 8.03 dex. No individual errors.",
       "expected": {
         "log_mbh_msun_std": 8.03,
         "log_mbh_err_plus_std": null,
         "log_mbh_err_minus_std": null
       },
-      "note": "https://arxiv.org/html/2505.20393v1",
-      "locator": "Quoted source row / mass column in primary_source_checks.json"
+      "note": "Published Table 1",
+      "locator": "Table 1, NX5732"
     },
     {
       "measurement_id": "NX21958_zhuang25",
       "source_key": "zhuang25_nexus_wfss",
-      "source_url": "https://arxiv.org/e-print/2505.20393v1",
-      "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-      "source_member": "primary_source_checks.json",
-      "evidence": "Independently retrieved HTML table cells in primary_source_checks.json",
+      "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+      "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+      "source_member": "apjae3612.pdf",
+      "evidence": "Column 11: 6.94 dex. No individual errors.",
       "expected": {
         "log_mbh_msun_std": 6.94,
         "log_mbh_err_plus_std": null,
         "log_mbh_err_minus_std": null
       },
-      "note": "https://arxiv.org/html/2505.20393v1",
-      "locator": "Quoted source row / mass column in primary_source_checks.json"
+      "note": "Published Table 1",
+      "locator": "Table 1, NX21958"
     },
     {
       "measurement_id": "J06471045_killi24",
@@ -3871,6 +3858,182 @@
         "log_mbh_err_plus_std": 0.4586378490256493
       },
       "note": "Independent source-native central/lower/upper interval; no added scatter or second magnification correction."
+    },
+    {
+      "source_url": "https://arxiv.org/pdf/2301.11413v2",
+      "source_archive_sha256": "b22f21e34220cba195ae49b94a11af750ae98bd10226c08d2edd120ec3298192",
+      "source_member": "2301.11413v2.pdf",
+      "source_member_sha256": "b22f21e34220cba195ae49b94a11af750ae98bd10226c08d2edd120ec3298192",
+      "locator": "pp. 2, 3 and 5, redshift, host mass and broad Halpha estimate",
+      "evidence": "GS-9209, z = 4.6582, log10(MBH/Msun) = 8.7 +/- 0.1",
+      "source_key": "carnall23_gs9209",
+      "measurement_id": "GS-9209_carnall23",
+      "expected": {
+        "log_mbh_msun_std": 8.7,
+        "log_mbh_err_minus_std": 0.1,
+        "log_mbh_err_plus_std": 0.1
+      },
+      "note": "Reported logarithmic mass and symmetric error."
+    },
+    {
+      "source_url": "https://arxiv.org/pdf/2410.00949v1",
+      "source_archive_sha256": "676b9f60ee080d48764a315620b11716d9e1d0cec0723acc4e4417123cf8a4c7",
+      "source_member": "2410.00949v1.pdf",
+      "source_member_sha256": "676b9f60ee080d48764a315620b11716d9e1d0cec0723acc4e4417123cf8a4c7",
+      "locator": "Table 2, Halpha estimates",
+      "evidence": "COS-66964, z = 7.0371, 1.9 (+1.6, -0.7) x 10^7 Msun",
+      "source_key": "akins25_cos66964",
+      "measurement_id": "COS-66964_akins25",
+      "expected": {
+        "log_mbh_msun_std": 7.278753600952829,
+        "log_mbh_err_minus_std": 0.19957235490520375,
+        "log_mbh_err_plus_std": 0.2653144433974468
+      },
+      "note": "Log differences from the reported endpoints."
+    },
+    {
+      "source_url": "https://arxiv.org/pdf/2505.02895v2",
+      "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "source_member": "2505.02895v2.pdf",
+      "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "locator": "Tables 1, 2 and 4, equations 5 and 6",
+      "evidence": "GN-1029154, z = 4.17, log10(MBH/Msun) = 7.38 +/- 0.1",
+      "source_key": "zhang26_goods_n",
+      "measurement_id": "GN-1029154_zhang26",
+      "expected": {
+        "log_mbh_msun_std": 7.38,
+        "log_mbh_err_minus_std": 0.1,
+        "log_mbh_err_plus_std": 0.1
+      },
+      "note": "Reported logarithmic mass and symmetric error."
+    },
+    {
+      "source_url": "https://arxiv.org/pdf/2505.02895v2",
+      "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "source_member": "2505.02895v2.pdf",
+      "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "locator": "Tables 1, 2 and 4, equations 5 and 6",
+      "evidence": "GN-1086784, z = 4.4, log10(MBH/Msun) = 7.71 +/- 0.15",
+      "source_key": "zhang26_goods_n",
+      "measurement_id": "GN-1086784_zhang26",
+      "expected": {
+        "log_mbh_msun_std": 7.71,
+        "log_mbh_err_minus_std": 0.15,
+        "log_mbh_err_plus_std": 0.15
+      },
+      "note": "Reported logarithmic mass and symmetric error."
+    },
+    {
+      "source_url": "https://arxiv.org/pdf/2505.02895v2",
+      "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "source_member": "2505.02895v2.pdf",
+      "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "locator": "Tables 1, 2 and 4, equations 5 and 6",
+      "evidence": "GN-1008411, z = 4.41, log10(MBH/Msun) = 7.72 +/- 0.21",
+      "source_key": "zhang26_goods_n",
+      "measurement_id": "GN-1008411_zhang26",
+      "expected": {
+        "log_mbh_msun_std": 7.72,
+        "log_mbh_err_minus_std": 0.21,
+        "log_mbh_err_plus_std": 0.21
+      },
+      "note": "Reported logarithmic mass and symmetric error."
+    },
+    {
+      "source_url": "https://arxiv.org/pdf/2505.02895v2",
+      "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "source_member": "2505.02895v2.pdf",
+      "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "locator": "Tables 1, 2 and 4, equations 5 and 6",
+      "evidence": "GN-1086855, z = 4.41, log10(MBH/Msun) = 7.28 +/- 0.14",
+      "source_key": "zhang26_goods_n",
+      "measurement_id": "GN-1086855_zhang26",
+      "expected": {
+        "log_mbh_msun_std": 7.28,
+        "log_mbh_err_minus_std": 0.14,
+        "log_mbh_err_plus_std": 0.14
+      },
+      "note": "Reported logarithmic mass and symmetric error."
+    },
+    {
+      "source_url": "https://arxiv.org/pdf/2505.02895v2",
+      "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "source_member": "2505.02895v2.pdf",
+      "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "locator": "Tables 1, 2 and 4, equations 5 and 6",
+      "evidence": "GN-1008671, z = 4.41, log10(MBH/Msun) = 7.59 +/- 0.04",
+      "source_key": "zhang26_goods_n",
+      "measurement_id": "GN-1008671_zhang26",
+      "expected": {
+        "log_mbh_msun_std": 7.59,
+        "log_mbh_err_minus_std": 0.04,
+        "log_mbh_err_plus_std": 0.04
+      },
+      "note": "Reported logarithmic mass and symmetric error."
+    },
+    {
+      "source_url": "https://arxiv.org/pdf/2505.02895v2",
+      "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "source_member": "2505.02895v2.pdf",
+      "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "locator": "Tables 1, 2 and 4, equations 5 and 6",
+      "evidence": "GN-1033320, z = 4.48, log10(MBH/Msun) = 7.22 +/- 0.19",
+      "source_key": "zhang26_goods_n",
+      "measurement_id": "GN-1033320_zhang26",
+      "expected": {
+        "log_mbh_msun_std": 7.22,
+        "log_mbh_err_minus_std": 0.19,
+        "log_mbh_err_plus_std": 0.19
+      },
+      "note": "Reported logarithmic mass and symmetric error."
+    },
+    {
+      "source_url": "https://arxiv.org/pdf/2505.02895v2",
+      "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "source_member": "2505.02895v2.pdf",
+      "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "locator": "Tables 1, 2 and 4, equations 5 and 6",
+      "evidence": "GN-1085355, z = 4.88, log10(MBH/Msun) = 7.29 +/- 0.08",
+      "source_key": "zhang26_goods_n",
+      "measurement_id": "GN-1085355_zhang26",
+      "expected": {
+        "log_mbh_msun_std": 7.29,
+        "log_mbh_err_minus_std": 0.08,
+        "log_mbh_err_plus_std": 0.08
+      },
+      "note": "Reported logarithmic mass and symmetric error."
+    },
+    {
+      "source_url": "https://arxiv.org/pdf/2505.02895v2",
+      "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "source_member": "2505.02895v2.pdf",
+      "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "locator": "Tables 1, 2 and 4, equations 5 and 6",
+      "evidence": "GN-1034620, z = 5.19, log10(MBH/Msun) = 6.99 +/- 0.06",
+      "source_key": "zhang26_goods_n",
+      "measurement_id": "GN-1034620_zhang26",
+      "expected": {
+        "log_mbh_msun_std": 6.99,
+        "log_mbh_err_minus_std": 0.06,
+        "log_mbh_err_plus_std": 0.06
+      },
+      "note": "Reported logarithmic mass and symmetric error."
+    },
+    {
+      "source_url": "https://arxiv.org/pdf/2505.02895v2",
+      "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "source_member": "2505.02895v2.pdf",
+      "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+      "locator": "Tables 1, 2 and 4, equations 5 and 6",
+      "evidence": "GN-1090549, z = 5.2, log10(MBH/Msun) = 7.19 +/- 0.16",
+      "source_key": "zhang26_goods_n",
+      "measurement_id": "GN-1090549_zhang26",
+      "expected": {
+        "log_mbh_msun_std": 7.19,
+        "log_mbh_err_minus_std": 0.16,
+        "log_mbh_err_plus_std": 0.16
+      },
+      "note": "Reported logarithmic mass and symmetric error."
     }
   ]
 }

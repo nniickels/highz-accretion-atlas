@@ -14,6 +14,7 @@ Dated source screens describe the catalogue used for that review, while the
 
 ## Source-specific extraction
 
+- [GS-9209, COS-66964 and GOODS-N](halpha-extraction-notes.md)
 - [Taylor CEERS/RUBIES](taylor24-ceers-rubies-extraction-notes.md)
 - [Matthee EIGER/FRESCO](matthee23-eiger-fresco-extraction-notes.md)
 - [Lin ASPIRE](lin24-aspire-extraction-notes.md)

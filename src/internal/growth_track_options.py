@@ -117,7 +117,7 @@ def render(root=ROOT, destination=None, *, highlight_offsets=None):
         fig.text(.08,.018,note+f'\nGrey circles: primary ({len(primary)}); purple triangles: expanded sample only ({len(extra)}).',fontsize=9,color='#444')
         fig.savefig(OUT/f'{name}.png', dpi=220, facecolor='white')
         plt.close(fig)
-    note='Data-guided display only: nearby means within 0.5 dex at observed z; not a fit or model probability. All 234 eligible objects shown.'
+    note=f'Nearby objects lie within 0.5 dex at the observed redshift. All {len(point)} expanded-sample objects are shown.'
     fig, axes=plt.subplots(1,3,figsize=(15,5.9),sharex=True,sharey=True)
     fig.subplots_adjust(left=.07,right=.98,bottom=.17,top=.70,wspace=.09)
     for ax,seed,color in zip(axes,SEEDS,COLORS):

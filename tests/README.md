@@ -1,6 +1,7 @@
 # Tests
 
-From the repository root after [setup](../README.md#getting-started):
+The full suite requires [`requirements/notebook.txt`](../requirements/notebook.txt).
+After [setup](../README.md#getting-started), run this command from the repository root.
 
 ```bash
 PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m unittest discover -s tests

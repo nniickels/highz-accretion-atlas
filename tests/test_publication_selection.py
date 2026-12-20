@@ -14,8 +14,8 @@ class PublicationSelectionTests(unittest.TestCase):
         detail = outputs['publication_baccus_revision_comparison']
         excluded = outputs['publication_object_selection'].query('excluded_identity_flag')
         self.assertFalse(set(detail.physical_object_id) & set(excluded.physical_object_id))
-        for sample, sizes, counts in [('primary', [223,223,219], [11,9,8]),
-                                      ('exploratory', [238,238,234], [17,13,11])]:
+        for sample, sizes, counts in [('primary', [231,231,227], [10,8,7]),
+                                      ('exploratory', [248,248,244], [17,13,11])]:
             rows = summary.loc[summary['sample'].eq(sample)]
             self.assertEqual(rows.numerical_objects.tolist(), sizes)
             self.assertTrue(rows.matched_baccus_objects.eq(44).all())
@@ -34,8 +34,8 @@ class PublicationSelectionTests(unittest.TestCase):
         result = verify_publication_selection()
         self.assertEqual(result['scientific_identity_status'], 'open')
         self.assertEqual(result['excluded_object_records'], 6)
-        self.assertEqual(result['publication_primary_objects'], 223)
-        self.assertEqual(result['publication_exploratory_objects'], 238)
+        self.assertEqual(result['publication_primary_objects'], 231)
+        self.assertEqual(result['publication_exploratory_objects'], 248)
         outputs = build_publication_outputs()
         s = outputs['identity_exclusion_sensitivity']
         before = s.loc[s.scope.eq('catalogue')].set_index(['sample','scenario'])
@@ -49,7 +49,7 @@ class PublicationSelectionTests(unittest.TestCase):
 
     def test_tentative_jades_are_exploratory_only_and_other_membership_is_unchanged(self):
         selection = build_publication_outputs()['publication_object_selection']
-        names = {'GS-20057765', 'GS-20030333', 'GS-164055', 'GN-4685'}
+        names = {'GS-20057765', 'GS-20030333', 'GS-164055', 'GN-4685', 'GS-200679'}
         tentative = selection.loc[selection.exploratory_only_evidence_flag]
         self.assertEqual(set(tentative.object_id), names)
         self.assertFalse(tentative.publication_primary_flag.any())
@@ -87,11 +87,11 @@ class PublicationSelectionTests(unittest.TestCase):
         from src.internal.publication_figures import load_plot_inputs
         selection, primary, point, errors, compatibility, sensitivity = load_plot_inputs()
         excluded = set(selection.loc[selection.excluded_identity_flag, 'physical_object_id'])
-        self.assertEqual((len(primary), len(point)), (223, 238))
+        self.assertEqual((len(primary), len(point)), (231, 248))
         for frame in (point, errors, compatibility, sensitivity):
             self.assertFalse(set(frame.physical_object_id) & excluded)
         point_only = errors.mbh_uncertainty_mode.eq('point_estimate_no_reported_mbh_error')
-        self.assertEqual(int(point_only.sum()), 12)
+        self.assertEqual(int(point_only.sum()), 13)
         self.assertTrue(set(errors.loc[point_only, 'physical_object_id']) <= primary)
         self.assertTrue(errors.loc[point_only, 'prob_required_fedd_seed1e2_gt_1'].isna().all())
         self.assertEqual(set(compatibility.physical_object_id), set(point.physical_object_id))
@@ -107,11 +107,11 @@ class PublicationSelectionTests(unittest.TestCase):
         np.testing.assert_allclose(baseline.loc[sampled, 'p16'], original.loc[sampled, 'required_fedd_seed1e2_p16'], rtol=1e-12)
         np.testing.assert_array_equal(baseline.loc[sampled, 'probability_gt_1'], original.loc[sampled, 'prob_required_fedd_seed1e2_gt_1'])
         missing = detail.loc[~detail.reported_mass_errors_sampled]
-        self.assertEqual(len(missing), 12 * 5)
+        self.assertEqual(len(missing), 13 * 5)
         self.assertTrue(missing[['p16', 'probability_gt_1']].isna().all().all())
         self.assertTrue(missing.n_samples.eq(0).all())
         summary = outputs['mass_offset_sensitivity'].query('mass_offset_dex == 0').set_index('sample')
-        self.assertEqual(summary.loc['primary', ['above_unity','p16_above_unity','probability_ge_095']].tolist(), [11,9,8])
+        self.assertEqual(summary.loc['primary', ['above_unity','p16_above_unity','probability_ge_095']].tolist(), [10,8,7])
         self.assertEqual(summary.loc['exploratory', ['above_unity','p16_above_unity','probability_ge_095']].tolist(), [17,13,11])
 
     def test_mass_offsets_follow_analytic_response_and_monotonic_thresholds(self):

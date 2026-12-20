@@ -25,7 +25,7 @@ the retained paths and missing-mass reasons.
 Processed boolean flags use `True`, `False`, or missing. This corrects earlier
 little-red-dot counts that treated false text values as true; membership,
 masses, redshifts, and manuscript growth results are unchanged. Under the
-[follow-up policy](../reference/science-policy.md#samples-identities-and-ranks),
+[follow-up policy](../reference/science-policy.md#follow-up-priorities),
 unresolved identities have blank follow-up scores and ranks.
 
 v4 has separate settings, outputs, and verification under `results/v4/`.

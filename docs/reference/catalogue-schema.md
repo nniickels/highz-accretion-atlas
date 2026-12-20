@@ -18,9 +18,18 @@ Canonical rows separately record:
 
 Classes include broad-line AGN and narrow-line, high-ionization, photometric,
 and X-ray candidates. Lensing and LRD phenotype are independent of object class.
+Evidence grades refer to accretion. `secure` denotes a well-supported
+individual identification, `probable` a favoured but uncertain
+interpretation, `candidate` a plausible identification with limited support or
+a competing explanation, and `disputed` a challenged identification.
+The row gives the reason in `evidence_status_basis`. `quality_flag` describes
+the source measurement and can differ from the evidence grade.
+
 Mass-comparability groups distinguish Balmer and UV single-epoch virial masses,
 direct methods, proxies or assumed-Eddington estimates, and missing numeric masses.
-Limits and conditional estimates are not promoted to measured canonical masses.
+Upper limits and indirect mass ranges are excluded from growth calculations.
+Eight objects have `conditional_mass_flag=True` because the origin of their
+broad lines is uncertain. Their virial masses enter the expanded sample only.
 
 ## Preferred measurements and object aggregation
 
@@ -34,20 +43,11 @@ Alternate measurements remain visible without adding independent objects.
 
 ## Growth eligibility and publication selection
 
-`growth_ranking_eligible_flag` requires a supported numeric mass and redshift,
-a reproducible method, and accepted assembly identity and lensing treatment.
-`primary_growth_ranking_flag` additionally requires sufficiently credible
-(`secure` or `probable`) evidence and a suitable comparison method.
-`primary_mass_comparison_flag` describes method comparability; it does not by
-itself establish primary growth or manuscript membership.
-
-Candidate, disputed, conditional, and mass-free records remain in the catalogue
-and caveat products. Assembly identity status does not certify independently
-established astrophysical uniqueness: the [identity audit](../source-notes/redshift-identity-audit.md)
-can impose stricter exclusions. The [publication selection](../../data/publication/README.md#sample-selection)
-defines the primary and expanded samples used in the Ap&SS paper.
-Global ranks are navigation aids. Scientific comparisons must respect compatible
-classes, methods, and source [selection functions](selection-completeness.md).
+The [sample definitions](../../data/publication/README.md#sample-selection)
+list the eligibility flags and the paper’s additional exclusions.
+`primary_mass_comparison_flag` describes method comparability alone.
+Independent [identity checks](../source-notes/redshift-identity-audit.md)
+can flag records that passed catalogue assembly.
 
 `scientific_identity_status` records that independent audit separately from
 assembly status. It is `unresolved` for open groups and `no_open_issue_recorded`

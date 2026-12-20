@@ -83,8 +83,8 @@ class PosterRebuildTests(unittest.TestCase):
         from src.internal.poster_figures import poster_input_path
         selection = pd.read_csv(poster_input_path('results/v3/selected_samples/tables/publication_object_selection.csv'))
         edition = json.loads((ROOT/'data/poster_inputs.json').read_text())
-        self.assertEqual(edition['edition_revision'],'a1bef516db5c76a92b6848eb12bccabdeb5804b9')
-        measurement_count=edition['edition_measurements']
+        self.assertNotIn('input_paths', edition)
+        measurement_count = len(pd.read_csv(ROOT/'data/processed/v3/v3_accreting_measurements.csv'))
         uncertainty = pd.read_csv(poster_input_path('results/v3/tables/v3_object_uncertainty_ranking.csv'))
         error_ids = set(uncertainty.loc[uncertainty.reported_mass_errors_sampled, 'physical_object_id'])
         primary_errors = int((selection.publication_primary_flag & selection.physical_object_id.isin(error_ids)).sum())
@@ -116,9 +116,10 @@ class PosterRebuildTests(unittest.TestCase):
             pictures = [n.find('.//'+P+'cNvPr').get('id') for n in slide.iter(P+'pic')]
             self.assertNotIn('3', pictures, 'The overview replaces the efficiency plot with the workflow')
 
-    def test_poster_claims_match_current_scenario_results(self):
+    def test_poster_claims_match_edition_scenario_results(self):
         import pandas as pd
-        scenarios = pd.read_csv(ROOT/'results/v3/selected_samples/tables/identity_exclusion_sensitivity.csv')
+        scenarios = pd.read_csv(render_figures.poster_input_path(
+            'results/v3/selected_samples/tables/identity_exclusion_sensitivity.csv'))
         primary = scenarios[(scenarios.scope == 'publication') & (scenarios['sample'] == 'primary')].set_index('scenario')
         expanded = scenarios[(scenarios.scope == 'publication') & (scenarios['sample'] == 'exploratory')].set_index('scenario')
         count = int(primary.loc['reference', 'n_objects'])
@@ -130,6 +131,10 @@ class PosterRebuildTests(unittest.TestCase):
             claims = ''.join(n.text or '' for n in shapes['2'].iter(A+'t'))
             self.assertIn(f"Reference model: {int(primary.loc['reference', 'above_unity'])}/{count}", claims)
             self.assertIn(f"including {int(primary.loc['reference', 'probability_ge_095'])} in", claims)
+            alternatives = pd.read_csv(ROOT/'results/v3/selected_samples/tables/alternative_virial_masses.csv')
+            shifted = alternatives.loc[alternatives.object_id.eq('RUBIES-EGS-55604')
+                                       & alternatives.mass_offset_dex.eq(-.5)]
+            self.assertIn(f"either alternative mass for RUBIES-EGS-55604 leaves {shifted.primary_ge_095.min()}", claims)
             self.assertIn(f"seeds leave {int(primary.loc['seed_1e3', 'above_unity'])}/{count}", claims)
             self.assertIn(f"At z = 20, {int(primary.loc['seed_z20', 'above_unity'])}/{count}", claims)
             self.assertIn(f"all {int(expanded.loc['nonspinning', 'n_objects'])} central", claims)

@@ -90,9 +90,8 @@ fails; the publication samples exclude the affected records.
 
 ## Poster checks
 
-Current portrait and landscape PPTX/PDF pairs are in `posters/`. Scientific
-inputs are pinned in `data/poster_inputs.json`; export hashes and slide/asset
-fingerprints are in `data/poster_exports.json`.
+The [posters](../../posters/) use the current primary and expanded samples.
+[Poster inputs](../../data/poster_inputs.json) identify the source tables. [Export hashes](../../data/poster_exports.json) cover both layouts.
 
 ```bash
 .venv/bin/python -m src.internal.verify_poster_exports

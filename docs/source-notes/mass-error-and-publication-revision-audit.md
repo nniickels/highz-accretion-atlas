@@ -1,11 +1,8 @@
 # Numerical mass and publication-version audit
 
-Independent checks cover all 248 numerical mass measurements and both error
-bounds: 744 fields. All 37 source families have anchors, with 2,079 comparisons
-in total; some checks overlap. See [validation coverage](../../data/validation/README.md).
-
-The September audit identified the Killi conversion correction below. The
-October additions are included in the current coverage and results reported here.
+Independent checks cover 774 fields across 258 numerical mass measurements,
+including both error bounds. The [validation tables](../../data/validation/README.md)
+record 2,134 comparisons across 40 source families. Some checks overlap.
 
 ## Killi J0647-1045
 
@@ -58,12 +55,12 @@ rebuilt by `verify_versions`:
 
 All three scenarios have 17 central/median requirements above unity, 13 at p16,
 19 at p84, and 11 with P(f_Edd>1)>=0.95. The baseline and unmatched-retained
-scenarios contain 241 numerical objects; omitting unmatched rows leaves 236.
+scenarios contain 251 numerical objects; omitting unmatched rows leaves 246.
 Their top five are CAPERS-LRD-z9, UNCOVER-20466, CANUCS-LRD-z8.6, GN-z11,
 and GS-20057765. Individual lower-ranked values and ranks can change.
 
-The conservative publication baseline contains 223 primary and 238 expanded
-objects. Central/p16/probability threshold counts are 11/9/8 and 17/13/11,
+The conservative publication baseline contains 231 primary and 248 expanded
+objects. Central/p16/probability threshold counts are 10/8/7 and 17/13/11,
 respectively. The
 [publication comparison](../../results/v3/selected_samples/tables/publication_baccus_revision_summary.csv)
 applies the evidence and identity exclusions to each substitution scenario.

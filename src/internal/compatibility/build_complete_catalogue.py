@@ -24,6 +24,10 @@ from src.internal.october2026_additions import append_expansion
 
 ROOT = Path(__file__).resolve().parents[3]
 INPUTS = {
+    "carnall23_gs9209_expansion": ROOT / "data/raw/carnall23_gs9209.csv",
+    "akins25_cos66964_expansion": ROOT / "data/raw/akins25_cos66964.csv",
+    "zhang26_goods_n_expansion": ROOT / "data/raw/zhang26_goods_n.csv",
+    "halpha_registry_expansion": ROOT / "data/source_provenance_registry.csv",
     "capers_expansion": ROOT / "data/raw/capers_lrd_z9_v4_properties.csv",
     "capers_alternatives": ROOT / "data/raw/capers_lrd_z9_v4_mass_alternatives.csv",
     "canucs_expansion": ROOT / "data/raw/tripodi25_canucs_lrd_z86.csv",

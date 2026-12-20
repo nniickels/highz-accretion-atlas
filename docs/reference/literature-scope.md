@@ -1,36 +1,50 @@
 # Literature scope and cutoff
 
-The current v1/v2/v3 source-family membership reflects the literature review
-completed on **2026-09-03**. The cutoff records the review date for the current
-catalogue state; it does not imply that v3 is an exhaustive census of every
-high-redshift accreting black-hole report published before that date.
+The literature cutoff for v1–v3 is **3 September 2026**. Coverage is
+incomplete. [GS-9209, COS-66964 and nine GOODS-N emitters](../source-notes/halpha-extraction-notes.md)
+enter v2 and v3 from studies available by the cutoff.
 
 ## Inclusion criteria
 
-A source enters a dataset only when the repository contains:
+The catalogue covers black holes and candidates at $z \geq 4$. JWST data
+must have first revealed evidence of accretion or been essential to linking
+a detection at another wavelength to the high-redshift galaxy. Legacy
+ground-selected quasars are outside this scope.
 
-- a stable primary-source or archive record;
-- source-native tabular measurements suitable for deterministic extraction;
-- explicit evidence, mass-method, uncertainty, lensing, and missingness rules;
-- identity and host-system review where cross-source overlap is possible; and
-- independent checks of included records and published values.
+Measurements qualify if a journal article or preprint explicitly reports
+them in a table, abstract or body text. Each value must be traceable to a
+specific object and passage or table entry in a stable source version.
 
-v1 contains the original JADES BLAGN source family. v2 adds comparable JWST
-broad-line source families with canonical masses. v3 adds JWST-identified
-heterogeneous X-ray, narrow-line, high-ionization, infrared, photometric, and
-broad-line-candidate source datasets. Ground-selected legacy quasar samples are
-outside the catalogue boundary. The authoritative included-source list is
-`data/source_provenance_registry.csv`.
+New source families must add at least one object. For known objects we retain
+alternative estimates as comparisons unless a source corrects an identification
+or supplies a missing correction, such as a lensing magnification. The adopted
+values must be available by the cutoff. Later publication details can change
+without changing the measurement version.
+
+Admission requires a record of the evidence for accretion, any mass
+estimator, reported uncertainties, lensing corrections, missing values
+and unit conversions.
+[Independent checks](../../data/validation/README.md) cover redshifts,
+available coordinates, numerical black-hole masses and their error bounds.
+[Identity and host checks](../source-notes/redshift-identity-audit.md)
+address possible overlaps between studies.
+
+The [source registry](../../data/source_provenance_registry.csv) lists the
+included studies by source family. See the [version guide](../guides/versioning.md)
+for catalogue membership and the [sample criteria](../../data/publication/README.md#sample-selection)
+for growth calculations and manuscript samples.
 
 ## Considered but not admitted by the cutoff
 
 | Source | Status in v3 | Reason |
 | --- | --- | --- |
+| [Zhou et al., A2744-z7DLA](https://arxiv.org/html/2601.11125v1) | no additional object or adopted mass | The position and redshift match `uncover_2561_11254` within 0.15 arcsec and 0.007. Table 1 gives a magnification of 2.26, but the text around Eq. 1 does not specify whether the mass includes this correction. |
 | Juodzbalis et al. (2026), *A direct black-hole mass measurement in a little red dot at high redshift*, DOI `10.1038/s41586-026-10579-4` | external comparison only | The source is A2744-QSO1, already represented in v2/v3. Its pinned v2 archive reports a preferred direct MOKA3D mass of log(MBH/Msun)=7.7+/-0.3 plus an inclination-free lower-limit result. This method differs from the catalogue's adopted virial estimate. |
+| [Jones et al., UNCOVER-20466](https://arxiv.org/html/2509.20455v2) | external comparison only | Table 3 gives three alternative virial estimates for the same object. The [mass-shift test](../../results/v3/selected_samples/tables/alternative_virial_masses.csv) holds redshift fixed. |
 | Jin et al., J0226 JWST BLAGN sample | screened, no new membership | All four physical objects are represented by admitted Baccus rows, so adding the dataset would not contribute a new candidate. |
 | Baccus GLIMPSE, MACS0416, and MACS1149 cluster-field rows without published magnifications | source-local exclusions | Thirteen otherwise-new Baccus objects lack source-published lensing corrections. Three GLIMPSE objects enter independently through Fei with explicit corrections; the remaining ten are not admitted as comparable mass points. |
 
-## Additional included families
+## Families added on 17 October 2026
 
 | Admitted family | Placement | Reason |
 | --- | --- | --- |
@@ -40,8 +54,8 @@ outside the catalogue boundary. The authoritative included-source list is
 | Takechi MACS0416-Y1, arXiv:2605.14922v1 | v2 and v3 | New candidate with lens-corrected Balmer mass; expanded-only inference |
 | Fudamoto SAPPHIRES ID-8760, arXiv:2503.15597v1 | v3 only | New tentative LRD/AGN without a published numerical BH mass |
 
-All adopted versions predate the cutoff. Each family above contributes one
-physical object. Morishita arXiv:2508.01372v2 provides additional CANUCS evidence:
+Each family above contributes one physical object.
+Morishita arXiv:2508.01372v2 provides additional CANUCS evidence:
 it removes the v1 mass calculation and reuses Tripodi's mass, so it supplies no
 independent mass measurement. The source notes record exclusions, model
 alternatives, and missing values. SAPPHIRES's unidentified foreground contaminant
@@ -60,5 +74,7 @@ It neither adds an object nor replaces the canonical virial measurement. Its
 interval crosses the reference growth threshold, showing the sensitivity of
 the result to the mass estimator.
 
-The Baccus published-value sensitivity similarly tests measurement revisions
-without admitting new rows or changing classification and selection policies.
+The Baccus revision test substitutes 44 exact ID matches. A
+[separate comparison](../../results/v3/selected_samples/tables/alternative_virial_masses.csv)
+tests the published Hα mass for `RUBIES_4233_55604` against the dust-corrected
+and uncorrected Hβ masses for the same object, RUBIES-EGS-55604.

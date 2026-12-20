@@ -16,7 +16,7 @@ results/<version>/
     └── seedredshift_mass_maps/  starting redshift versus seed mass
 ```
 
-v1 and v2 have growth calculations for 23 and 215 objects. v3 has 241 objects
+v1 and v2 have growth calculations for 23 and 226 objects. v3 has 251 objects
 with usable masses and 102 without. The visual-coverage table links each usable
 mass to both maps and records why other objects have no calculation. Unchanged
 accretion/seed maps are stored once, in their earliest version. The v3 count remains
@@ -24,26 +24,26 @@ provisional because of [unresolved identities](../docs/source-notes/redshift-ide
 
 | v3 table | Contents |
 | --- | --- |
-| [Required accretion rates](v3/tables/v3_required_fedd_by_seed_mass.csv) | Three seed masses per usable object; 714 rows in the expanded sample. |
-| [Required seed masses](v3/tables/v3_required_mseed_by_growth_assumption.csv) | Two average accretion rates per usable object; 476 expanded-sample rows. |
-| [Duty cycles](v3/tables/v3_object_accretion_history.csv) | Three active accretion rates per usable object; 714 expanded-sample rows. |
-| [Growth compatibility](v3/tables/v3_all_object_compatibility.csv) | 72 checks per object; 17,136 expanded-sample rows. Check `status` before interpreting `compatible`. |
-| [Object results](v3/tables/v3_object_results.csv) | Masses, errors, methods, sample flags, and growth requirements for all 343 objects. |
-| [Assumption comparisons](v3/tables/v3_growth_assumption_comparison.csv) | Required rates under ten sets of assumptions for 241 usable masses. |
+| [Required accretion rates](v3/tables/v3_required_fedd_by_seed_mass.csv) | Three seed masses per usable object; 744 rows in the expanded sample. |
+| [Required seed masses](v3/tables/v3_required_mseed_by_growth_assumption.csv) | Two average accretion rates per usable object; 496 expanded-sample rows. |
+| [Duty cycles](v3/tables/v3_object_accretion_history.csv) | Three active accretion rates per usable object; 744 expanded-sample rows. |
+| [Growth compatibility](v3/tables/v3_all_object_compatibility.csv) | 72 checks per object; 17,856 expanded-sample rows. Check `status` before interpreting `compatible`. |
+| [Object results](v3/tables/v3_object_results.csv) | Masses, errors, methods, sample flags, and growth requirements for all 353 objects. |
+| [Assumption comparisons](v3/tables/v3_growth_assumption_comparison.csv) | Required rates under ten sets of assumptions for 251 usable masses. |
 | [Field availability](v3/tables/v3_field_availability.csv) | Available and missing fields by source and object class. |
-| [Minimum seed masses](v3/tables/v3_minimum_seed_mass.csv) | Starting-time, efficiency, rate-limit, and mass-shift tests for all 241 usable masses. |
+| [Minimum seed masses](v3/tables/v3_minimum_seed_mass.csv) | Starting-time, efficiency, rate-limit, and mass-shift tests for all 251 usable masses. |
 | [Follow-up priorities](v3/tables/v3_followup_priority.csv) | Heuristic recommendations and ranks; unresolved identities require review and have no numerical follow-up score or rank. |
 
 The required-rate, required-seed, duty-cycle, and compatibility tables contain
-19,040 expanded-sample rows. They also retain other catalogue records; join the [publication mask](v3/selected_samples/tables/publication_object_selection.csv)
-on `physical_object_id` to select the 238 expanded objects. The
+19,840 expanded-sample rows. They also retain other catalogue records; join the [publication mask](v3/selected_samples/tables/publication_object_selection.csv)
+on `physical_object_id` to select the 248 expanded objects. The
 [data example](../data/README.md#example-select-the-manuscript-sample) shows the
 join and how to find an object's maps.
 
 See [settings and column definitions](../docs/reference/catalogue-results.md).
-The [ranking policy](../docs/reference/science-policy.md#samples-identities-and-ranks)
-defines the follow-up categories. Calibration sensitivity is reported in the
-[three-object test](v3/selected_samples/tables/calibration_sensitivity.csv).
+The [follow-up policy](../docs/reference/science-policy.md#follow-up-priorities)
+defines the categories and scores. See [sensitivity tests](v3/selected_samples/README.md#sensitivity-results)
+for counts by emission line, detection evidence and calibration treatment.
 
 ## v3 figures
 
@@ -68,8 +68,8 @@ without the crowded 72-track variants.
 
 ## Selected samples and v4
 
-- [Primary and expanded samples](v3/selected_samples/README.md): the 223-object primary and
-  238-object expanded samples.
+- [Primary and expanded samples](v3/selected_samples/README.md): the 231-object primary and
+  248-object expanded samples.
 - [v4 growth tests](v4/README.md): minimum seed masses, starting-time tests,
   and required accretion rates for four v3 objects. Cosmic ages include radiation.
 
@@ -78,7 +78,9 @@ without the crowded 72-track variants.
 
 ## Scientific edition comparison
 
-[Edition comparison](catalogue_edition_comparison.csv) records the effect of
-the 17 October 2026 additions.
+[Edition comparison](catalogue_edition_comparison.csv) compares the current sample
+with `8428747`. Changes include [eleven Hα additions](../docs/source-notes/halpha-extraction-notes.md),
+the revised NEXUS redshift cut, two GLASS lensing corrections and the
+reclassification of CEERS-1019.
 [Alternative mass estimates](v3/tables/v3_admission_source_model_sensitivity.csv)
 compare CAPERS dust assumptions and J1007 masses with and without dust correction.

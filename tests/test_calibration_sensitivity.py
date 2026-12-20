@@ -54,8 +54,8 @@ class CalibrationSensitivityTests(unittest.TestCase):
         self.assertEqual(j1007.added_sigma_dex, .43)
         self.assertTrue(.900 < j1007.probability_with_calibration < .902)
         self.assertTrue(np.isnan(j1007.combined_sigma_dex))
-        self.assertEqual(int(outputs['target_robustness'].probability_gt_1.ge(.95).sum()), 8)
-        self.assertEqual(int(outputs['publication_object_selection'].publication_primary_flag.sum()), 223)
+        self.assertEqual(int(outputs['target_robustness'].probability_gt_1.ge(.95).sum()), 7)
+        self.assertEqual(int(outputs['publication_object_selection'].publication_primary_flag.sum()), 231)
 
 
 if __name__ == '__main__':

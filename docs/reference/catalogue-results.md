@@ -14,11 +14,8 @@ additional catalogue summaries. Join tables using `physical_object_id`.
 | [v3_field_availability.csv](../../results/v3/tables/v3_field_availability.csv) | Available and missing fields, counted by source and object class. |
 | [v3_minimum_seed_mass.csv](../../results/v3/tables/v3_minimum_seed_mass.csv) | Minimum seeds across starting times, efficiencies, rate limits, and mass shifts. |
 
-The object summary includes all 343 records. Growth comparisons use the 241
-usable masses. Publication flags identify the 223 primary and 238 expanded
-objects; excluded identities remain flagged in the tables.
-The summary also records scientific identity status and its open issue group,
-separately from assembly decisions.
+The object summary covers all catalogue records. See [sample definitions](../../data/publication/README.md#sample-selection)
+for growth eligibility, paper membership and the browsing rank.
 
 ## Columns and interpretation
 
@@ -40,8 +37,14 @@ separately from assembly decisions.
 | `scenario`, `mass_offset_dex`, `central_status` | Growth-assumption label, imposed log-mass shift, and result: `within_zero_to_one`, `requires_mean_above_one`, or `seed_exceeds_target`. The last status cannot be interpreted as successful growth at zero rate. |
 | `z_seed`, `z_accretion`, `epsilon`, `merger_boost`, `fedd_cap`, `growth_time_gyr` | Growth starting redshift, radiative efficiency, mass multiplier from mergers, mean Eddington-ratio cap, and available time in Gyr. |
 
-When `reported_mass_errors_sampled=False`, the duty-cycle percentile columns
-repeat the central estimate and the probability field is blank.
+In both point and uncertainty rankings, `required_fedd_seed1e2` uses the
+adopted central mass. Ties in the uncertainty score favour higher sampled
+medians (`required_fedd_seed1e2_p50`), then higher redshifts, then ascending
+`ranking_id`.
+
+When `reported_mass_errors_sampled=False`, the uncertainty rankings and
+duty-cycle tables repeat the central estimate in the percentile columns.
+Probabilities and uncertainty ranks are blank.
 
 All rates, fractions, efficiencies, and redshifts are dimensionless. Log-mass
 shifts and errors are in dex. Blank numeric values are missing, not zero.

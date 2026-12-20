@@ -16,11 +16,11 @@ from src.internal.compatibility.v7_core_catalogue import _build_host_systems, _b
 SOURCE_METADATA = {
     "zhuang25_nexus_wfss": {
         "survey": "NEXUS-Wide EDR", "field": "North Ecliptic Pole",
-        "version": "arXiv:2505.20393v1 submitted to ApJ",
-        "url": "https://arxiv.org/abs/2505.20393v1",
-        "doi": "10.48550/arXiv.2505.20393",
-        "archive": "https://arxiv.org/e-print/2505.20393v1",
-        "sha": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
+        "version": "ApJ 999, 31 (2026)",
+        "url": "https://doi.org/10.3847/1538-4357/ae3612",
+        "doi": "10.3847/1538-4357/ae3612",
+        "archive": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+        "sha": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
     },
     "lin25_cosmos3d_blagn": {
         "survey": "COSMOS-3D", "field": "COSMOS",
@@ -98,7 +98,7 @@ def build_additions(
             "source_key": source_key, "source_table": record["source_table"],
             "source_paper_version": meta["version"], "source_url": meta["url"],
             "source_doi": meta["doi"], "source_archive_url": meta["archive"],
-            "source_archive_sha256": meta["sha"], "extraction_date": "2026-09-03",
+            "source_archive_sha256": meta["sha"], "extraction_date": "2026-12-20" if is_nexus else "2026-09-03",
             "extraction_date_status": "recorded", "selection_criteria": record["selection_criteria"],
             "source_caveat_tags": record["source_caveat_tags"],
             "notes": record.get("notes", ""), "quality_flag": record["evidence_status"],
@@ -169,6 +169,7 @@ def build_additions(
 def build_observables(raw: pd.DataFrame) -> pd.DataFrame:
     """Preserve source-native values, uncertainties, and limits in long form."""
     specs = (
+        ("line_flux_snr_within_broad_fwhm", "line_flux_snr_within_broad_fwhm", "dimensionless"),
         ("log_mbh", "log_mbh_msun", "log10(Msun)"),
         ("broad_line_fwhm", "broad_fwhm_km_s", "km/s"),
         ("log_broad_line_luminosity", "log_line_luminosity", "log10(erg/s)"),
@@ -178,6 +179,7 @@ def build_observables(raw: pd.DataFrame) -> pd.DataFrame:
         ("lensing_mu", "lensing_mu", "dimensionless"),
     )
     errors = {
+        "line_flux_snr_within_broad_fwhm": (None, None),
         "log_mbh_msun": ("log_mbh_err_plus", "log_mbh_err_minus"),
         "broad_fwhm_km_s": ("broad_fwhm_err_plus", "broad_fwhm_err_minus"),
         "log_line_luminosity": ("log_line_luminosity_err_plus", "log_line_luminosity_err_minus"),
@@ -251,7 +253,7 @@ def append_v3_completion(complete: dict[str, pd.DataFrame], raw: pd.DataFrame) -
     audit = pd.concat([audit, pd.DataFrame([{
         "catalogue_release": "complete-catalogue", "measurement_id": nx["measurement_id"],
         "object_id": nx["object_id"], "literature_alias": NX10835_PRIOR_OBJECT_ID,
-        "literature_reference": "Zhuang et al. 2025 Table 1; Mascia et al. 2026 Table 2",
+        "literature_reference": "Zhuang et al. 2026 Table 1; Mascia et al. 2026 Table 2",
         "atlas_prior_candidate_count": 1, "identity_disposition": "same_physical_object",
         "review_basis": f"published alias plus {separation_arcsec:.3f} arcsec separation and delta-z=0.001",
         "review_date": "2026-09-03",

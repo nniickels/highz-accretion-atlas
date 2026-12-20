@@ -1,0 +1,11 @@
+sample,mass_offset_dex,n_objects,n_reported_errors,above_unity,probability_ge_095,n_scatter_test,tested_reported_ge_095,tested_with_scatter_ge_095
+primary,-0.5,231,218,6,5,162,1,1
+primary,0.0,231,218,10,7,162,3,1
+include_gs200679,-0.5,232,219,6,5,162,1,1
+include_gs200679,0.0,232,219,10,7,162,3,1
+include_ceers1019,-0.5,232,219,7,5,162,1,1
+include_ceers1019,0.0,232,219,11,8,162,3,1
+secure,-0.5,214,201,6,5,154,1,1
+secure,0.0,214,201,10,7,154,3,1
+expanded,-0.5,248,235,10,6,171,1,1
+expanded,0.0,248,235,17,11,171,4,1

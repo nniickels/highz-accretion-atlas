@@ -17,16 +17,15 @@ from src.internal.reproduction import assert_csv_reproduction
 
 
 def poster_input_path(name):
-    """Resolve the reviewed poster edition, using explicit path mappings when present."""
-    manifest=json.loads((ROOT/'data/poster_inputs.json').read_text())
-    return ROOT/manifest.get('input_paths',{}).get(name,name)
+    return ROOT/name
 
 
 def verify_inputs(*, baseline_root=None):
     manifest=json.loads((ROOT/'data/poster_inputs.json').read_text())
     baseline_root = baseline_root or os.environ.get('HIGHZ_BASELINE_ROOT')
     for name, expected in manifest['sha256'].items():
-        actual=hashlib.sha256((ROOT/name).read_bytes()).hexdigest()
+        path = poster_input_path(name)
+        actual = hashlib.sha256(path.read_bytes()).hexdigest()
         if actual == expected:
             continue
         if Path(name).suffix != '.csv' or not baseline_root:
@@ -39,7 +38,7 @@ def verify_inputs(*, baseline_root=None):
             raise ValueError(f'Poster CSV baseline does not match pinned input: {name}')
         # Same comparison contract as the scientific workflow. No hash refresh,
         # new tolerance, skipped input, or comparison of a workspace with itself.
-        assert_csv_reproduction(original, pd.read_csv(ROOT/name))
+        assert_csv_reproduction(original, pd.read_csv(path))
 
 
 def main():

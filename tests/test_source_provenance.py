@@ -28,8 +28,8 @@ class SourceProvenanceTests(unittest.TestCase):
         cls.registry = load_source_provenance_registry(REGISTRY_PATH)
 
     def test_registry_contract_and_current_catalogue_coverage(self) -> None:
-        self.assertEqual(len(self.registry), 45)
-        self.assertEqual(self.registry["source_key"].nunique(), 37)
+        self.assertEqual(len(self.registry), 50)
+        self.assertEqual(self.registry["source_key"].nunique(), 40)
         catalogue = pd.read_csv(CATALOGUE_PATH, low_memory=False)
         validate_catalogue_source_coverage(self.registry, catalogue)
 
@@ -53,14 +53,14 @@ class SourceProvenanceTests(unittest.TestCase):
         preprints = self.registry[self.registry["publication_status"] == "preprint"]
         self.assertEqual(set(preprints["provenance_id"]), {
             "davis26_primary", "hutchison25_coordinates", "skyfire26_primary",
-            "meow26_primary", "chavezortiz26_primary", "mascia26_primary",
-            "zhuang25_primary", "takechi26_macs0416_y1_primary", "fudamoto25_sapphires_z847_primary",
+            "meow26_primary", "mascia26_primary",
+            "takechi26_macs0416_y1_primary", "fudamoto25_sapphires_z847_primary",
         })
         expected_due = {
-            "davis26_primary": "2026-12-03", "hutchison25_coordinates": "2026-12-03",
-            "skyfire26_primary": "2026-12-03",
-            "meow26_primary": "2026-12-03", "chavezortiz26_primary": "2026-12-03",
-            "mascia26_primary": "2026-12-03", "zhuang25_primary": "2026-12-03",
+            "davis26_primary": "2027-03-20", "hutchison25_coordinates": "2027-03-20",
+            "skyfire26_primary": "2027-03-20",
+            "meow26_primary": "2027-03-20",
+            "mascia26_primary": "2027-03-20",
             "takechi26_macs0416_y1_primary": "2027-01-17", "fudamoto25_sapphires_z847_primary": "2027-01-17",
         }
         self.assertEqual(preprints.set_index("provenance_id")["status_review_due"].to_dict(), expected_due)
@@ -91,7 +91,7 @@ class SourceProvenanceTests(unittest.TestCase):
 
     def test_manual_extraction_and_selection_registries(self) -> None:
         audit = load_and_verify_audit()
-        self.assertEqual(len(audit), 39)
+        self.assertEqual(len(audit), 42)
         selection = load_selection_registry(ROOT / "data/selection_function_registry.csv")
         self.assertEqual(set(selection["source_key"]), set(self.registry["source_key"]))
 
@@ -109,7 +109,8 @@ class SourceProvenanceTests(unittest.TestCase):
 
     def test_revised_ghz2_source_is_pinned_to_v2(self) -> None:
         row = self.registry.set_index("provenance_id").loc["chavezortiz26_primary"]
-        self.assertEqual(row["source_paper_version"], "arXiv:2511.03035v2")
+        self.assertEqual(row["source_doi"], "10.3847/1538-4357/ae96a4")
+        self.assertIn("arXiv:2511.03035v2", row["source_paper_version"])
         self.assertEqual(row["source_archive_url"], "https://arxiv.org/e-print/2511.03035v2")
         self.assertEqual(
             row["source_archive_sha256"],

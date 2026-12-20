@@ -1,7 +1,7 @@
 """Compare stored scientific editions at identical reference growth assumptions.
 
 Run with --baseline-root pointing to an unchanged export of the earlier
-revision. This descriptive comparison is separate from artifact reproduction.
+revision (8428747). This descriptive comparison is separate from artifact reproduction.
 """
 
 import argparse
@@ -99,7 +99,7 @@ def compare(baseline, current=ROOT):
                 metric=key,
                 before=a,
                 after=b,
-                baseline_revision="fc0c5501ad2271865b1c040307cad8dd8ca5721a",
+                baseline_revision="8428747174630106dd482c5da981ae6ffb247d85",
                 reference_assumptions="100 Msun seed; z_seed=30; epsilon=0.1 unless nonspinning; no mergers",
             )
         )

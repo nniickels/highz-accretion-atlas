@@ -54,6 +54,10 @@ including virial black-hole masses. All ten are new after the catalogue identity
 screen. Eight are secure and two, GLIMPSE-38548 and GLIMPSE-7404, retain the
 source's tentative status as `candidate` evidence.
 
+[Table 2, column 7](https://arxiv.org/html/2509.20452v3) excludes estimator
+systematics. The catalogue retains those errors. The separate calibration
+test applies the 0.3 dex scatter described after equation 1.
+
 Three Fei objects also appear among the Baccus cluster-field rows screened out
 above: GLIMPSE-5536, GLIMPSE-11026, and GLIMPSE-46938. They enter through Fei,
 where the required lensing correction is explicit, and are not duplicated as

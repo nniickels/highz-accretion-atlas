@@ -86,12 +86,19 @@ def verify_complete_mass_values() -> int:
     if len(ids) != len(set(ids)) or set(ids) != set(catalogue.index):
         raise AssertionError("Complete mass audit must cover each numerical measurement exactly once")
     fields = {"log_mbh_msun_std", "log_mbh_err_plus_std", "log_mbh_err_minus_std"}
-    registry = pd.read_csv(ROOT / "data/source_provenance_registry.csv").query('source_role == "primary_measurement"').set_index("source_key")
+    registry = pd.read_csv(ROOT / "data/source_provenance_registry.csv")
+    primary = registry.loc[registry.source_role.eq("primary_measurement")].set_index("source_key")
+    revised = registry.loc[registry.source_role.eq("reanalysis")].set_index("provenance_id")
     for check in checks:
         row = catalogue.loc[check["measurement_id"]]
         if check["source_key"] != row.source_key or set(check["expected"]) != fields:
             raise AssertionError("Complete mass audit has wrong source or incomplete error fields")
-        if check["source_archive_sha256"] != registry.loc[row.source_key, "source_archive_sha256"]:
+        source = primary.loc[row.source_key]
+        if "provenance_id" in check:
+            source = revised.loc[check["provenance_id"]]
+            if source.source_key != row.source_key:
+                raise AssertionError("Mass correction belongs to another source family")
+        if check["source_archive_sha256"] != source.source_archive_sha256:
             raise AssertionError("Complete mass audit source version differs from registry")
         for field, expected in check["expected"].items():
             actual = row[field]

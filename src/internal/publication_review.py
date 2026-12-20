@@ -66,8 +66,56 @@ def build_review_outputs(root, selection, offsets):
             source_url=obj.source_url if label=='catalogue_virial' else direct['source_url'],
             locator='Adopted catalogue row '+obj.measurement_id if label=='catalogue_virial' else direct['locator'],
             scope='Separate comparison; no replacement in primary counts'))
+    scenarios = _virial_scenarios(root, inputs['alternative_virial'], by_name, offsets)
     from src.internal.calibration_sensitivity import build_calibration_sensitivity
     return {'calibration_sensitivity': build_calibration_sensitivity(tail),
+            'alternative_virial_masses':pd.DataFrame(scenarios),
             'target_robustness':tail, 'source_inventory':sources,
             'matched_literature_comparison':pd.DataFrame(matched),
             'external_direct_mass_comparison':pd.DataFrame(external)}
+
+
+def _virial_scenarios(root, alternative, by_name, offsets):
+    """Substitute one measurement at a time, keeping the other primary objects fixed."""
+    from src.internal.assess_baccus_revision import read_published_table
+    from src.internal.calibration_sensitivity import asymmetric_probability_above_threshold
+
+    scenarios = []
+    primary = offsets.loc[offsets.publication_primary_flag]
+
+    def evaluate(name, method, z, mass, plus, minus, url, locator):
+        for offset in (0., -.5):
+            shifted = mass + offset
+            margin = float(models.required_seed_mass_for_growth(shifted, 1, .1, 30, z)) - 2
+            probability = asymmetric_probability_above_threshold(margin, plus, minus, 0.)
+            group = primary.loc[primary.mass_offset_dex.eq(offset)]
+            if group.object_id.eq(name).sum() != 1:
+                raise ValueError(f'Expected one primary measurement for {name}')
+            others = group.loc[group.object_id.ne(name)]
+            scenarios.append(dict(
+                object_id=name, redshift=z, method=method, log_mass=mass,
+                sigma_dex=plus if plus == minus else None, err_plus_dex=plus, err_minus_dex=minus,
+                mass_offset_dex=offset,
+                required_fedd=float(models.required_fedd_for_seed(2, shifted, .1, 30, z)),
+                probability_gt_1=probability,
+                primary_ge_095=int(others.probability_gt_1.ge(.95).sum()) + int(probability >= .95),
+                source_url=url, locator=locator))
+
+    # Jones et al. already include calibration scatter in the quoted errors.
+    obj = by_name.loc[alternative['object_id']]
+    sigma = alternative['sigma_dex']
+    for method, mass in alternative['estimates'].items():
+        evaluate(obj.name, method, obj.redshift, mass, sigma, sigma,
+                 alternative['source_url'], alternative['locator'])
+
+    name = 'RUBIES-EGS-55604'
+    source = pd.read_csv(root/'data/raw/kocevski25_lrd_blagn_table5_zge4_new.csv').set_index('object_id').loc[name]
+    for method, mass in [('Kocevski_Hbeta_dust_corrected', source.log_mbh_msun),
+                         ('Kocevski_Hbeta_uncorrected', source.log_mbh_no_dust)]:
+        evaluate(name, method, source.redshift, mass, source.log_mbh_err_plus, source.log_mbh_err_minus,
+                 'https://arxiv.org/html/2404.03576v3', 'Kocevski et al., Table 5, RUBIES-CEERS 55604')
+    published = read_published_table(root/'data/raw/baccus_published_table1.txt').loc['RUBIES_4233_55604']
+    evaluate(name, 'Baccus_Xu_Halpha', published.redshift, published.log_mbh_msun_std,
+             published.log_mbh_err_plus_std, published.log_mbh_err_minus_std,
+             'https://doi.org/10.3847/1538-4357/ae7de7', 'Baccus & Xu, Table 1, RUBIES_4233_55604')
+    return scenarios

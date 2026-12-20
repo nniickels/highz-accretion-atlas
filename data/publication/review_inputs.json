@@ -55,7 +55,7 @@
       "citation": "harikane2023",
       "mass_summary": "Balmer",
       "channel_summary": "NIRSpec broad lines",
-      "caveat_summary": "Local virial calibration"
+      "caveat_summary": "Two demagnified GLASS masses lack individual errors"
     },
     {
       "source_key": "juodzbalis25_jades_blagn",
@@ -87,7 +87,7 @@
       "citation": "larson2023",
       "mass_summary": "Balmer",
       "channel_summary": "Broad Hbeta",
-      "caveat_summary": "Broad-component significance"
+      "caveat_summary": "Tentative broad Hbeta, expanded sample only"
     },
     {
       "source_key": "lin24_aspire_blagn",
@@ -252,10 +252,10 @@
     {
       "source_key": "zhuang25_nexus_wfss",
       "label": "Zhuang / NEXUS",
-      "citation": "zhuang2025",
+      "citation": "zhuang2026",
       "mass_summary": "Balmer",
       "channel_summary": "NIRCam WFSS broad lines",
-      "caveat_summary": "Twelve masses lack errors"
+      "caveat_summary": "Eleven masses lack individual errors"
     },
     {
       "source_key": "taylor25_capers_lrd_z9",
@@ -296,6 +296,30 @@
       "mass_summary": "None",
       "channel_summary": "LRD and tentative Hbeta",
       "caveat_summary": "no_published_mbh; weak_hbeta_peak; foreground_neighbour_identity_unresolved; compactness_contaminated; no_broad_narrow_decomposition"
+    },
+    {
+      "source_key": "carnall23_gs9209",
+      "label": "Carnall / GS-9209",
+      "citation": "carnall23",
+      "mass_summary": "Balmer",
+      "channel_summary": "Broad Halpha",
+      "caveat_summary": "combined_halpha_flux; host_dispersion_not_adopted"
+    },
+    {
+      "source_key": "akins25_cos66964",
+      "label": "Akins / COS-66964",
+      "citation": "akins25",
+      "mass_summary": "Balmer",
+      "channel_summary": "Broad Halpha",
+      "caveat_summary": "dust_corrected_broad_halpha; weak_broad_hbeta"
+    },
+    {
+      "source_key": "zhang26_goods_n",
+      "label": "J. Zhang / GOODS-N",
+      "citation": "zhanggoods",
+      "mass_summary": "Balmer",
+      "channel_summary": "Broad Halpha",
+      "caveat_summary": "no_oiii_width_control; outflow_ambiguity"
     }
   ],
   "targets": {
@@ -310,10 +334,6 @@
     "RUBIES-EGS-55604": {
       "caveat": "Hbeta; dust-corrected mass; separate 0.5 dex calibration scale.",
       "proposed_observation": "Test dust correction and broad-line kinematics."
-    },
-    "CEERS-1019": {
-      "caveat": "Hbeta; broad component has comparatively low significance.",
-      "proposed_observation": "Confirm the broad component with deeper spectroscopy."
     },
     "GN-38509": {
       "caveat": "Halpha; quoted mass errors include 0.3 dex calibration scatter.",
@@ -382,5 +402,16 @@
     "locator": "p. 3 and Methods p. 11: MOKA3D point mass, inclination 52 +/- 2 degrees",
     "method": "MOKA3D dynamical point-mass model",
     "caveat": "Inclination and lens reconstruction dependent; not the inclination-free lower limit."
+  },
+  "alternative_virial": {
+    "object_id": "UNCOVER-20466",
+    "source_url": "https://arxiv.org/html/2509.20455v2",
+    "locator": "Jones et al., Table 3",
+    "sigma_dex": 0.4,
+    "estimates": {
+      "GH05_Hbeta": 7.45,
+      "VP06_Hbeta": 7.57,
+      "VP06_5100": 7.58
+    }
   }
 }

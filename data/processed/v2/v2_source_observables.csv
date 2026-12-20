@@ -88,23 +88,35 @@ v2-dataset-catalogue,UNCOVER41225_greene24__lensing_mu,UNCOVER41225_greene24,UNC
 v2-dataset-catalogue,UNCOVER45924_greene24__log_mbh,UNCOVER45924_greene24,UNCOVER-45924,log_mbh,8.9,0.1,0.1,detection,log10(Msun),published_symmetric_1sigma,Tables 1 and 3
 v2-dataset-catalogue,UNCOVER45924_greene24__lensing_mu,UNCOVER45924_greene24,UNCOVER-45924,lensing_mu,1.59,,,detection,dimensionless,not_published,Tables 1 and 3
 v2-dataset-catalogue,RUBIESEGS61496_kocevski25__log_mbh,RUBIESEGS61496_kocevski25,RUBIES-EGS-61496,log_mbh,7.04,0.17,0.17,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
-v2-dataset-catalogue,RUBIESEGS61496_kocevski25__halpha_broad_fwhm,RUBIESEGS61496_kocevski25,RUBIES-EGS-61496,halpha_broad_fwhm,1800.0,,,detection,km/s,not_published,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESEGS61496_kocevski25__halpha_broad_fwhm,RUBIESEGS61496_kocevski25,RUBIES-EGS-61496,halpha_broad_fwhm,1800.0,300.0,300.0,detection,km/s,published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
 v2-dataset-catalogue,RUBIESEGS61496_kocevski25__log_mstar,RUBIESEGS61496_kocevski25,RUBIES-EGS-61496,log_mstar,8.53,0.33,0.33,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESEGS61496_kocevski25__av_mag,RUBIESEGS61496_kocevski25,RUBIES-EGS-61496,av_mag,1.8,,,detection,mag,not_published,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESEGS61496_kocevski25__log_mbh_no_dust,RUBIESEGS61496_kocevski25,RUBIES-EGS-61496,log_mbh_no_dust,6.72,0.17,0.17,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
 v2-dataset-catalogue,RUBIESEGS55604_kocevski25__log_mbh,RUBIESEGS55604_kocevski25,RUBIES-EGS-55604,log_mbh,9.31,0.1,0.1,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
-v2-dataset-catalogue,RUBIESEGS55604_kocevski25__hbeta_broad_fwhm,RUBIESEGS55604_kocevski25,RUBIES-EGS-55604,hbeta_broad_fwhm,4860.0,,,detection,km/s,not_published,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESEGS55604_kocevski25__hbeta_broad_fwhm,RUBIESEGS55604_kocevski25,RUBIES-EGS-55604,hbeta_broad_fwhm,4860.0,480.0,480.0,detection,km/s,published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
 v2-dataset-catalogue,RUBIESEGS55604_kocevski25__log_mstar,RUBIESEGS55604_kocevski25,RUBIES-EGS-55604,log_mstar,10.1,0.22,0.22,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESEGS55604_kocevski25__av_mag,RUBIESEGS55604_kocevski25,RUBIES-EGS-55604,av_mag,3.4,,,detection,mag,not_published,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESEGS55604_kocevski25__log_mbh_no_dust,RUBIESEGS55604_kocevski25,RUBIES-EGS-55604,log_mbh_no_dust,8.36,0.1,0.1,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
 v2-dataset-catalogue,RUBIESEGS927271_kocevski25__log_mbh,RUBIESEGS927271_kocevski25,RUBIES-EGS-927271,log_mbh,6.97,0.18,0.18,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
-v2-dataset-catalogue,RUBIESEGS927271_kocevski25__halpha_broad_fwhm,RUBIESEGS927271_kocevski25,RUBIES-EGS-927271,halpha_broad_fwhm,1410.0,,,detection,km/s,not_published,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESEGS927271_kocevski25__halpha_broad_fwhm,RUBIESEGS927271_kocevski25,RUBIES-EGS-927271,halpha_broad_fwhm,1410.0,200.0,200.0,detection,km/s,published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
 v2-dataset-catalogue,RUBIESEGS927271_kocevski25__log_mstar,RUBIESEGS927271_kocevski25,RUBIES-EGS-927271,log_mstar,8.85,0.37,0.37,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESEGS927271_kocevski25__av_mag,RUBIESEGS927271_kocevski25,RUBIES-EGS-927271,av_mag,2.9,,,detection,mag,not_published,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESEGS927271_kocevski25__log_mbh_no_dust,RUBIESEGS927271_kocevski25,RUBIES-EGS-927271,log_mbh_no_dust,6.45,0.18,0.18,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
 v2-dataset-catalogue,RUBIESUDS50716_kocevski25__log_mbh,RUBIESUDS50716_kocevski25,RUBIES-UDS-50716,log_mbh,7.52,0.11,0.11,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
-v2-dataset-catalogue,RUBIESUDS50716_kocevski25__halpha_broad_fwhm,RUBIESUDS50716_kocevski25,RUBIES-UDS-50716,halpha_broad_fwhm,2280.0,,,detection,km/s,not_published,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESUDS50716_kocevski25__halpha_broad_fwhm,RUBIESUDS50716_kocevski25,RUBIES-UDS-50716,halpha_broad_fwhm,2280.0,220.0,220.0,detection,km/s,published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
 v2-dataset-catalogue,RUBIESUDS50716_kocevski25__log_mstar,RUBIESUDS50716_kocevski25,RUBIES-UDS-50716,log_mstar,8.35,0.26,0.26,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESUDS50716_kocevski25__av_mag,RUBIESUDS50716_kocevski25,RUBIES-UDS-50716,av_mag,3.0,,,detection,mag,not_published,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESUDS50716_kocevski25__log_mbh_no_dust,RUBIESUDS50716_kocevski25,RUBIES-UDS-50716,log_mbh_no_dust,6.98,0.11,0.11,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
 v2-dataset-catalogue,RUBIESUDS59971_kocevski25__log_mbh,RUBIESUDS59971_kocevski25,RUBIES-UDS-59971,log_mbh,6.83,0.2,0.2,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
-v2-dataset-catalogue,RUBIESUDS59971_kocevski25__halpha_broad_fwhm,RUBIESUDS59971_kocevski25,RUBIES-UDS-59971,halpha_broad_fwhm,1540.0,,,detection,km/s,not_published,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESUDS59971_kocevski25__halpha_broad_fwhm,RUBIESUDS59971_kocevski25,RUBIES-UDS-59971,halpha_broad_fwhm,1540.0,280.0,280.0,detection,km/s,published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
 v2-dataset-catalogue,RUBIESUDS59971_kocevski25__log_mstar,RUBIESUDS59971_kocevski25,RUBIES-UDS-59971,log_mstar,8.31,0.27,0.27,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESUDS59971_kocevski25__av_mag,RUBIESUDS59971_kocevski25,RUBIES-UDS-59971,av_mag,2.2,,,detection,mag,not_published,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESUDS59971_kocevski25__log_mbh_no_dust,RUBIESUDS59971_kocevski25,RUBIES-UDS-59971,log_mbh_no_dust,6.44,0.2,0.2,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
 v2-dataset-catalogue,RUBIESUDS63166_kocevski25__log_mbh,RUBIESUDS63166_kocevski25,RUBIES-UDS-63166,log_mbh,7.82,0.17,0.17,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
-v2-dataset-catalogue,RUBIESUDS63166_kocevski25__halpha_broad_fwhm,RUBIESUDS63166_kocevski25,RUBIES-UDS-63166,halpha_broad_fwhm,2200.0,,,detection,km/s,not_published,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESUDS63166_kocevski25__halpha_broad_fwhm,RUBIESUDS63166_kocevski25,RUBIES-UDS-63166,halpha_broad_fwhm,2200.0,400.0,400.0,detection,km/s,published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
 v2-dataset-catalogue,RUBIESUDS63166_kocevski25__log_mstar,RUBIESUDS63166_kocevski25,RUBIES-UDS-63166,log_mstar,8.24,0.41,0.41,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESUDS63166_kocevski25__av_mag,RUBIESUDS63166_kocevski25,RUBIES-UDS-63166,av_mag,4.0,,,detection,mag,not_published,Table 5 canonical-mass z>=4 additions
+v2-dataset-catalogue,RUBIESUDS63166_kocevski25__log_mbh_no_dust,RUBIESUDS63166_kocevski25,RUBIES-UDS-63166,log_mbh_no_dust,7.09,0.17,0.17,detection,log10(Msun),published_symmetric_1sigma,Table 5 canonical-mass z>=4 additions
 v2-dataset-catalogue,SKYFIRE299_skyfire26__log_mbh,SKYFIRE299_skyfire26,SKYFIRE-299,log_mbh,7.31,0.03,0.03,detection,log10(Msun),published_symmetric_1sigma,Table 3 z>=4 rows with numerical black-hole masses
 v2-dataset-catalogue,SKYFIRE299_skyfire26__halpha_broad_fwhm,SKYFIRE299_skyfire26,SKYFIRE-299,halpha_broad_fwhm,1896.0,,,detection,km/s,not_published,Table 3 z>=4 rows with numerical black-hole masses
 v2-dataset-catalogue,SKYFIRE1090_skyfire26__log_mbh,SKYFIRE1090_skyfire26,SKYFIRE-1090,log_mbh,6.73,0.08,0.09,detection,log10(Msun),published_asymmetric,Table 3 z>=4 rows with numerical black-hole masses
@@ -360,60 +372,70 @@ v2-dataset-catalogue,GLIMPSE13131_fei26__halpha_broad_fwhm,GLIMPSE13131_fei26,GL
 v2-dataset-catalogue,GLIMPSE13131_fei26__log_mstar,GLIMPSE13131_fei26,GLIMPSE-13131,log_mstar,8.77,0.27,0.9,detection,log10(Msun),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE13131_fei26__log_lbol,GLIMPSE13131_fei26,GLIMPSE-13131,log_lbol,44.29,0.05,0.05,detection,log10(erg/s),published_symmetric_1sigma,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE13131_fei26__edd_ratio,GLIMPSE13131_fei26,GLIMPSE-13131,edd_ratio,1.8,0.22,0.21,detection,dimensionless,published_asymmetric,Tables 1 and 2
+v2-dataset-catalogue,GLIMPSE13131_fei26__halpha_broad_snr,GLIMPSE13131_fei26,GLIMPSE-13131,halpha_broad_snr,17.22,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE13131_fei26__lensing_mu,GLIMPSE13131_fei26,GLIMPSE-13131,lensing_mu,1.3,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE5536_fei26__log_mbh,GLIMPSE5536_fei26,GLIMPSE-5536,log_mbh,6.6,0.05,0.06,detection,log10(Msun),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE5536_fei26__halpha_broad_fwhm,GLIMPSE5536_fei26,GLIMPSE-5536,halpha_broad_fwhm,1352.3,75.9,77.2,detection,km/s,published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE5536_fei26__log_mstar,GLIMPSE5536_fei26,GLIMPSE-5536,log_mstar,9.74,0.03,0.03,detection,log10(Msun),published_symmetric_1sigma,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE5536_fei26__log_lbol,GLIMPSE5536_fei26,GLIMPSE-5536,log_lbol,44.46,0.02,0.02,detection,log10(erg/s),published_symmetric_1sigma,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE5536_fei26__edd_ratio,GLIMPSE5536_fei26,GLIMPSE-5536,edd_ratio,0.48,0.02,0.02,detection,dimensionless,published_symmetric_1sigma,Tables 1 and 2
+v2-dataset-catalogue,GLIMPSE5536_fei26__halpha_broad_snr,GLIMPSE5536_fei26,GLIMPSE-5536,halpha_broad_snr,27.41,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE5536_fei26__lensing_mu,GLIMPSE5536_fei26,GLIMPSE-5536,lensing_mu,1.2,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE11026_fei26__log_mbh,GLIMPSE11026_fei26,GLIMPSE-11026,log_mbh,6.81,0.04,0.04,detection,log10(Msun),published_symmetric_1sigma,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE11026_fei26__halpha_broad_fwhm,GLIMPSE11026_fei26,GLIMPSE-11026,halpha_broad_fwhm,1815.5,86.0,79.8,detection,km/s,published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE11026_fei26__log_mstar,GLIMPSE11026_fei26,GLIMPSE-11026,log_mstar,7.81,0.15,0.23,detection,log10(Msun),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE11026_fei26__log_lbol,GLIMPSE11026_fei26,GLIMPSE-11026,log_lbol,44.37,0.01,0.01,detection,log10(erg/s),published_symmetric_1sigma,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE11026_fei26__edd_ratio,GLIMPSE11026_fei26,GLIMPSE-11026,edd_ratio,0.24,0.01,0.01,detection,dimensionless,published_symmetric_1sigma,Tables 1 and 2
+v2-dataset-catalogue,GLIMPSE11026_fei26__halpha_broad_snr,GLIMPSE11026_fei26,GLIMPSE-11026,halpha_broad_snr,33.97,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE11026_fei26__lensing_mu,GLIMPSE11026_fei26,GLIMPSE-11026,lensing_mu,1.8,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE46938_fei26__log_mbh,GLIMPSE46938_fei26,GLIMPSE-46938,log_mbh,6.09,0.25,0.23,detection,log10(Msun),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE46938_fei26__halpha_broad_fwhm,GLIMPSE46938_fei26,GLIMPSE-46938,halpha_broad_fwhm,954.7,271.0,205.4,detection,km/s,published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE46938_fei26__log_mstar,GLIMPSE46938_fei26,GLIMPSE-46938,log_mstar,7.45,0.29,1.3,detection,log10(Msun),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE46938_fei26__log_lbol,GLIMPSE46938_fei26,GLIMPSE-46938,log_lbol,44.15,0.05,0.05,detection,log10(erg/s),published_symmetric_1sigma,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE46938_fei26__edd_ratio,GLIMPSE46938_fei26,GLIMPSE-46938,edd_ratio,0.77,0.09,0.08,detection,dimensionless,published_asymmetric,Tables 1 and 2
+v2-dataset-catalogue,GLIMPSE46938_fei26__halpha_broad_snr,GLIMPSE46938_fei26,GLIMPSE-46938,halpha_broad_snr,13.33,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE46938_fei26__lensing_mu,GLIMPSE46938_fei26,GLIMPSE-46938,lensing_mu,1.5,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE55241_fei26__log_mbh,GLIMPSE55241_fei26,GLIMPSE-55241,log_mbh,5.55,0.09,0.06,detection,log10(Msun),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE55241_fei26__halpha_broad_fwhm,GLIMPSE55241_fei26,GLIMPSE-55241,halpha_broad_fwhm,1452.0,135.0,86.0,detection,km/s,published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE55241_fei26__log_mstar,GLIMPSE55241_fei26,GLIMPSE-55241,log_mstar,6.6,0.08,0.1,detection,log10(Msun),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE55241_fei26__log_lbol,GLIMPSE55241_fei26,GLIMPSE-55241,log_lbol,42.71,0.04,0.05,detection,log10(erg/s),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE55241_fei26__edd_ratio,GLIMPSE55241_fei26,GLIMPSE-55241,edd_ratio,0.1,0.01,0.01,detection,dimensionless,published_symmetric_1sigma,Tables 1 and 2
+v2-dataset-catalogue,GLIMPSE55241_fei26__halpha_broad_snr,GLIMPSE55241_fei26,GLIMPSE-55241,halpha_broad_snr,9.27,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE55241_fei26__lensing_mu,GLIMPSE55241_fei26,GLIMPSE-55241,lensing_mu,23.6,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE12248_fei26__log_mbh,GLIMPSE12248_fei26,GLIMPSE-12248,log_mbh,6.24,0.11,0.11,detection,log10(Msun),published_symmetric_1sigma,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE12248_fei26__halpha_broad_fwhm,GLIMPSE12248_fei26,GLIMPSE-12248,halpha_broad_fwhm,1226.1,152.3,135.7,detection,km/s,published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE12248_fei26__log_mstar,GLIMPSE12248_fei26,GLIMPSE-12248,log_mstar,7.93,0.19,0.33,detection,log10(Msun),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE12248_fei26__log_lbol,GLIMPSE12248_fei26,GLIMPSE-12248,log_lbol,44.02,0.04,0.04,detection,log10(erg/s),published_symmetric_1sigma,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE12248_fei26__edd_ratio,GLIMPSE12248_fei26,GLIMPSE-12248,edd_ratio,0.4,0.04,0.04,detection,dimensionless,published_symmetric_1sigma,Tables 1 and 2
+v2-dataset-catalogue,GLIMPSE12248_fei26__halpha_broad_snr,GLIMPSE12248_fei26,GLIMPSE-12248,halpha_broad_snr,14.38,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE12248_fei26__lensing_mu,GLIMPSE12248_fei26,GLIMPSE-12248,lensing_mu,1.4,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE41299_fei26__log_mbh,GLIMPSE41299_fei26,GLIMPSE-41299,log_mbh,5.79,0.17,0.15,detection,log10(Msun),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE41299_fei26__halpha_broad_fwhm,GLIMPSE41299_fei26,GLIMPSE-41299,halpha_broad_fwhm,648.9,127.4,92.8,detection,km/s,published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE41299_fei26__log_mstar,GLIMPSE41299_fei26,GLIMPSE-41299,log_mstar,7.61,0.16,0.26,detection,log10(Msun),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE41299_fei26__log_lbol,GLIMPSE41299_fei26,GLIMPSE-41299,log_lbol,44.21,0.05,0.06,detection,log10(erg/s),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE41299_fei26__edd_ratio,GLIMPSE41299_fei26,GLIMPSE-41299,edd_ratio,1.77,0.22,0.21,detection,dimensionless,published_asymmetric,Tables 1 and 2
+v2-dataset-catalogue,GLIMPSE41299_fei26__halpha_broad_snr,GLIMPSE41299_fei26,GLIMPSE-41299,halpha_broad_snr,11.06,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE41299_fei26__lensing_mu,GLIMPSE41299_fei26,GLIMPSE-41299,lensing_mu,1.6,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE39803_fei26__log_mbh,GLIMPSE39803_fei26,GLIMPSE-39803,log_mbh,6.92,0.02,0.02,detection,log10(Msun),published_symmetric_1sigma,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE39803_fei26__halpha_broad_fwhm,GLIMPSE39803_fei26,GLIMPSE-39803,halpha_broad_fwhm,2369.4,53.9,66.8,detection,km/s,published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE39803_fei26__log_mstar,GLIMPSE39803_fei26,GLIMPSE-39803,log_mstar,7.71,0.25,0.66,detection,log10(Msun),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE39803_fei26__log_lbol,GLIMPSE39803_fei26,GLIMPSE-39803,log_lbol,44.17,0.02,0.02,detection,log10(erg/s),published_symmetric_1sigma,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE39803_fei26__edd_ratio,GLIMPSE39803_fei26,GLIMPSE-39803,edd_ratio,0.12,0.0,0.01,detection,dimensionless,published_asymmetric,Tables 1 and 2
+v2-dataset-catalogue,GLIMPSE39803_fei26__halpha_broad_snr,GLIMPSE39803_fei26,GLIMPSE-39803,halpha_broad_snr,84.93,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE39803_fei26__lensing_mu,GLIMPSE39803_fei26,GLIMPSE-39803,lensing_mu,4.0,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE38548_fei26__log_mbh,GLIMPSE38548_fei26,GLIMPSE-38548,log_mbh,6.32,0.26,0.41,detection,log10(Msun),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE38548_fei26__halpha_broad_fwhm,GLIMPSE38548_fei26,GLIMPSE-38548,halpha_broad_fwhm,1425.0,385.8,476.2,detection,km/s,published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE38548_fei26__log_mstar,GLIMPSE38548_fei26,GLIMPSE-38548,log_mstar,7.66,0.57,0.57,detection,log10(Msun),published_symmetric_1sigma,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE38548_fei26__log_lbol,GLIMPSE38548_fei26,GLIMPSE-38548,log_lbol,43.96,0.1,0.13,detection,log10(erg/s),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE38548_fei26__edd_ratio,GLIMPSE38548_fei26,GLIMPSE-38548,edd_ratio,0.29,0.07,0.07,detection,dimensionless,published_symmetric_1sigma,Tables 1 and 2
+v2-dataset-catalogue,GLIMPSE38548_fei26__halpha_broad_snr,GLIMPSE38548_fei26,GLIMPSE-38548,halpha_broad_snr,5.49,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE38548_fei26__lensing_mu,GLIMPSE38548_fei26,GLIMPSE-38548,lensing_mu,1.3,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE7404_fei26__log_mbh,GLIMPSE7404_fei26,GLIMPSE-7404,log_mbh,6.13,0.27,0.25,detection,log10(Msun),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE7404_fei26__halpha_broad_fwhm,GLIMPSE7404_fei26,GLIMPSE-7404,halpha_broad_fwhm,1482.1,478.3,357.6,detection,km/s,published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE7404_fei26__log_mstar,GLIMPSE7404_fei26,GLIMPSE-7404,log_mstar,8.24,0.19,0.34,detection,log10(Msun),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE7404_fei26__log_lbol,GLIMPSE7404_fei26,GLIMPSE-7404,log_lbol,43.6,0.09,0.11,detection,log10(erg/s),published_asymmetric,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE7404_fei26__edd_ratio,GLIMPSE7404_fei26,GLIMPSE-7404,edd_ratio,0.2,0.05,0.04,detection,dimensionless,published_asymmetric,Tables 1 and 2
+v2-dataset-catalogue,GLIMPSE7404_fei26__halpha_broad_snr,GLIMPSE7404_fei26,GLIMPSE-7404,halpha_broad_snr,4.88,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,GLIMPSE7404_fei26__lensing_mu,GLIMPSE7404_fei26,GLIMPSE-7404,lensing_mu,1.2,,,detection,dimensionless,not_published,Tables 1 and 2
 v2-dataset-catalogue,CAPERSLRDz9_taylor25__log_mbh,CAPERSLRDz9_taylor25,CAPERS-LRD-z9,log_mbh,7.58,0.15,0.15,detection,log10(Msun),line_flux_fwhm_and_empirical_coefficient_uncertainties,Table 1; Section IV.2
 v2-dataset-catalogue,CAPERSLRDz9_taylor25__hbeta_fwhm,CAPERSLRDz9_taylor25,CAPERS-LRD-z9,hbeta_fwhm,3521.0,502.0,502.0,detection,km/s,source_reported_interval,Table 1; Section IV.2
@@ -441,3 +463,27 @@ v2-dataset-catalogue,MACS0416Y1_takechi26__log_mbh,MACS0416Y1_takechi26,MACS0416
 v2-dataset-catalogue,MACS0416Y1_takechi26__hbeta_fwhm,MACS0416Y1_takechi26,MACS0416-Y1,hbeta_fwhm,1100.0,800.0,500.0,detection,km/s,source_reported_interval,"Sections II.2.2, III.3, IV.2.1; Figures 6-7"
 v2-dataset-catalogue,MACS0416Y1_takechi26__hbeta_flux_observed,MACS0416Y1_takechi26,MACS0416-Y1,hbeta_flux_observed,1.4299999999999998e-19,6.2e-20,5.999999999999999e-20,detection,erg/s/cm2,source_reported_interval,"Sections II.2.2, III.3, IV.2.1; Figures 6-7"
 v2-dataset-catalogue,MACS0416Y1_takechi26__lensing_mu,MACS0416Y1_takechi26,MACS0416-Y1,lensing_mu,1.6,0.01,0.02,detection,dimensionless,source_model_interval,"Sections II.2.2, III.3, IV.2.1; Figures 6-7"
+v2-dataset-catalogue,GS-9209_carnall23__log_mbh,GS-9209_carnall23,GS-9209,log_mbh,8.7,0.1,0.1,detection,log10(Msun),source_reported_interval,"pp. 2, 3 and 5, redshift, host mass and broad Halpha estimate"
+v2-dataset-catalogue,GS-9209_carnall23__halpha_fwhm,GS-9209_carnall23,GS-9209,halpha_fwhm,10300.0,700.0,700.0,detection,km/s,source_reported_interval,"pp. 2, 3 and 5, redshift, host mass and broad Halpha estimate"
+v2-dataset-catalogue,COS-66964_akins25__log_mbh,COS-66964_akins25,COS-66964,log_mbh,7.278753600952829,0.26531444339744664,0.1995723549052041,detection,log10(Msun),source_reported_interval,"Table 2, Halpha estimates"
+v2-dataset-catalogue,COS-66964_akins25__halpha_fwhm,COS-66964_akins25,COS-66964,halpha_fwhm,2010.0,130.0,120.0,detection,km/s,source_reported_interval,"Table 2, Halpha estimates"
+v2-dataset-catalogue,COS-66964_akins25__redshift,COS-66964_akins25,COS-66964,redshift,7.0371,0.0006,0.0005,detection,dimensionless,source_reported_interval,"Table 2, Halpha estimates"
+v2-dataset-catalogue,COS-66964_akins25__edd_ratio,COS-66964_akins25,COS-66964,edd_ratio,0.3,0.5,0.2,detection,dimensionless,source_reported_interval,"Table 2, Halpha estimates"
+v2-dataset-catalogue,GN-1029154_zhang26__log_mbh,GN-1029154_zhang26,GN-1029154,log_mbh,7.38,0.1,0.1,detection,log10(Msun),propagated_errors,"Tables 1, 2 and 4, equations 5 and 6"
+v2-dataset-catalogue,GN-1029154_zhang26__halpha_fwhm,GN-1029154_zhang26,GN-1029154,halpha_fwhm,2003.0,225.0,225.0,detection,km/s,source_reported_interval,"Tables 1, 2 and 4, equations 5 and 6"
+v2-dataset-catalogue,GN-1086784_zhang26__log_mbh,GN-1086784_zhang26,GN-1086784,log_mbh,7.71,0.15,0.15,detection,log10(Msun),propagated_errors,"Tables 1, 2 and 4, equations 5 and 6"
+v2-dataset-catalogue,GN-1086784_zhang26__halpha_fwhm,GN-1086784_zhang26,GN-1086784,halpha_fwhm,3179.0,504.0,504.0,detection,km/s,source_reported_interval,"Tables 1, 2 and 4, equations 5 and 6"
+v2-dataset-catalogue,GN-1008411_zhang26__log_mbh,GN-1008411_zhang26,GN-1008411,log_mbh,7.72,0.21,0.21,detection,log10(Msun),propagated_errors,"Tables 1, 2 and 4, equations 5 and 6"
+v2-dataset-catalogue,GN-1008411_zhang26__halpha_fwhm,GN-1008411_zhang26,GN-1008411,halpha_fwhm,3281.0,757.0,757.0,detection,km/s,source_reported_interval,"Tables 1, 2 and 4, equations 5 and 6"
+v2-dataset-catalogue,GN-1086855_zhang26__log_mbh,GN-1086855_zhang26,GN-1086855,log_mbh,7.28,0.14,0.14,detection,log10(Msun),propagated_errors,"Tables 1, 2 and 4, equations 5 and 6"
+v2-dataset-catalogue,GN-1086855_zhang26__halpha_fwhm,GN-1086855_zhang26,GN-1086855,halpha_fwhm,1724.0,271.0,271.0,detection,km/s,source_reported_interval,"Tables 1, 2 and 4, equations 5 and 6"
+v2-dataset-catalogue,GN-1008671_zhang26__log_mbh,GN-1008671_zhang26,GN-1008671,log_mbh,7.59,0.04,0.04,detection,log10(Msun),propagated_errors,"Tables 1, 2 and 4, equations 5 and 6"
+v2-dataset-catalogue,GN-1008671_zhang26__halpha_fwhm,GN-1008671_zhang26,GN-1008671,halpha_fwhm,2273.0,95.0,95.0,detection,km/s,source_reported_interval,"Tables 1, 2 and 4, equations 5 and 6"
+v2-dataset-catalogue,GN-1033320_zhang26__log_mbh,GN-1033320_zhang26,GN-1033320,log_mbh,7.22,0.19,0.19,detection,log10(Msun),propagated_errors,"Tables 1, 2 and 4, equations 5 and 6"
+v2-dataset-catalogue,GN-1033320_zhang26__halpha_fwhm,GN-1033320_zhang26,GN-1033320,halpha_fwhm,1951.0,398.0,398.0,detection,km/s,source_reported_interval,"Tables 1, 2 and 4, equations 5 and 6"
+v2-dataset-catalogue,GN-1085355_zhang26__log_mbh,GN-1085355_zhang26,GN-1085355,log_mbh,7.29,0.08,0.08,detection,log10(Msun),propagated_errors,"Tables 1, 2 and 4, equations 5 and 6"
+v2-dataset-catalogue,GN-1085355_zhang26__halpha_fwhm,GN-1085355_zhang26,GN-1085355,halpha_fwhm,1801.0,158.0,158.0,detection,km/s,source_reported_interval,"Tables 1, 2 and 4, equations 5 and 6"
+v2-dataset-catalogue,GN-1034620_zhang26__log_mbh,GN-1034620_zhang26,GN-1034620,log_mbh,6.99,0.06,0.06,detection,log10(Msun),propagated_errors,"Tables 1, 2 and 4, equations 5 and 6"
+v2-dataset-catalogue,GN-1034620_zhang26__halpha_fwhm,GN-1034620_zhang26,GN-1034620,halpha_fwhm,1077.0,71.0,71.0,detection,km/s,source_reported_interval,"Tables 1, 2 and 4, equations 5 and 6"
+v2-dataset-catalogue,GN-1090549_zhang26__log_mbh,GN-1090549_zhang26,GN-1090549,log_mbh,7.19,0.16,0.16,detection,log10(Msun),propagated_errors,"Tables 1, 2 and 4, equations 5 and 6"
+v2-dataset-catalogue,GN-1090549_zhang26__halpha_fwhm,GN-1090549_zhang26,GN-1090549,halpha_fwhm,1721.0,307.0,307.0,detection,km/s,source_reported_interval,"Tables 1, 2 and 4, equations 5 and 6"

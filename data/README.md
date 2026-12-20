@@ -6,11 +6,11 @@ used to check them. Calculated growth rates and figures are in [results/](../res
 ## Start here
 
 - [v3 object table](processed/v3/v3_accreting_objects.csv): one preferred
-  measurement per stored object, with 343 object records.
-- [v3 measurement table](processed/v3/v3_accreting_measurements.csv): all 355
+  measurement per stored object, with 353 object records.
+- [v3 measurement table](processed/v3/v3_accreting_measurements.csv): all 365
   literature measurements, including alternatives for the same object.
 
-The catalogue records 342 host systems. Three identity groups remain unresolved,
+The catalogue records 352 host systems. Three identity groups remain unresolved,
 so the object count is provisional. See the [identity audit](../docs/source-notes/redshift-identity-audit.md).
 
 ## Folder guide
@@ -57,7 +57,7 @@ estimators interchangeable or remove their source assumptions.
 | `catalogue_release`, `project_version` | Recorded catalogue/version labels; use the folder's public v1–v3 scope. |
 | `ra_deg`, `dec_deg` | Adopted sky coordinates in degrees. Check source metadata for frame and coordinate role; a host centroid need not locate the nucleus. |
 | `published_ra`, `published_dec`, `coordinate_source_*` | Original coordinate representation and its separate source/version provenance. |
-| `redshift`, `redshift_err`, `redshift_kind` | Dimensionless adopted redshift, reported error, and spectroscopic/photometric type. `zphot` and `program_redshift` preserve source-specific alternatives. |
+| `redshift`, `redshift_err`, `redshift_kind` | Adopted redshift and reported error. `spec` and `spectroscopic` denote spectroscopy, `far_ir_cii_spectroscopic` denotes [C II] spectroscopy and `spec_tentative` marks a tentative spectroscopic redshift. `phot` and `photometric` denote photometry. `zphot` and `program_redshift` preserve source-specific alternatives. |
 | `cosmic_time_gyr` | Cosmic age in Gyr under the baseline catalogue cosmology. The v3 minimum-seed and v4 tables calculate radiation-inclusive ages separately. |
 | `log_mbh_msun_std`, `log_mstar_msun_std` | Base-10 logarithms of black-hole and host stellar masses in solar masses. |
 | `log_lbol_erg_s_std` | Base-10 logarithm of bolometric luminosity in erg/s. |
@@ -135,12 +135,12 @@ joined = objects.merge(selection[["physical_object_id", "publication_primary_fla
                        on="physical_object_id", validate="one_to_one")
 primary = joined.loc[joined["publication_primary_flag"].eq(True)]
 expanded = joined.loc[joined["publication_exploratory_flag"].eq(True)]
-print(len(primary), len(expanded))  # 223 238
+print(len(primary), len(expanded))  # 231 248
 
 history = pd.read_csv("results/v3/tables/v3_object_accretion_history.csv")
 expanded_history = history.merge(expanded[["physical_object_id"]],
                                  on="physical_object_id", validate="many_to_one")
-print(len(expanded_history))  # 714: three active-rate scenarios per object
+print(len(expanded_history))  # 744: three active-rate scenarios per object
 
 target = "HZA-CAPERS-LRD-Z9"
 print(expanded_history.loc[expanded_history["physical_object_id"].eq(target),

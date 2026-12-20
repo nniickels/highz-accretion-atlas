@@ -108,6 +108,7 @@ def build_publication_outputs(root=ROOT, policy=None):
                     top_five=';'.join(subset.iloc[np.argsort(-required, kind='stable')[:5]].object_id)))
     from src.internal.publication_systematics import build_mass_offset_outputs
     offsets = build_mass_offset_outputs(selection, errors)
+    from src.internal.sample_sensitivity import build_sample_sensitivity
     from src.internal.publication_review import build_review_outputs
     from src.internal.assess_baccus_revision import build_revision_outputs
     revision = {}
@@ -118,6 +119,7 @@ def build_publication_outputs(root=ROOT, policy=None):
             revision.setdefault(name, []).append(frame.assign(sample=sample))
     return {'publication_object_selection': selection, 'identity_exclusion_sensitivity': pd.DataFrame(rows),
             **{f'publication_{name}': pd.concat(frames, ignore_index=True) for name, frames in revision.items()},
+            **build_sample_sensitivity(root, objects, offsets['mass_offset_object_sensitivity']),
             **offsets, **build_review_outputs(root, selection, offsets['mass_offset_object_sensitivity'])}
 
 

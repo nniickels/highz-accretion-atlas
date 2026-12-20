@@ -8,13 +8,13 @@ values as their own reference.
 
 | File | Coverage |
 | --- | --- |
-| `primary_source_checks.json` | 865 checks across 53 COSMOS-3D, NEXUS, JADES, and Seven Wonders rows. |
-| `primary_family_anchors.json` | 470 checks for the other 33 source families, including all 49 admitted Baccus rows. |
-| `complete_mass_checks.json` | 744 central-mass and error fields for all 248 admitted numerical mass measurements. |
+| `primary_source_checks.json` | 846 checks across 52 COSMOS-3D, NEXUS, JADES, and Seven Wonders rows. |
+| `primary_family_anchors.json` | 514 checks for the other 36 source families, including all 49 admitted Baccus rows. |
+| `complete_mass_checks.json` | 774 central-mass and error fields for all 258 admitted numerical mass measurements. |
 
-Together these files cover all 37 source families and provide 2,079 comparisons.
+Together these files cover all 40 source families and provide 2,134 comparisons.
 Some comparisons overlap; this is not a count of distinct catalogue cells.
-The mass checks include missing errors for the twelve NEXUS measurements.
+The mass checks include missing errors for eleven NEXUS and two GLASS masses.
 Each numerical mass has an independent record with its central value,
 lower error, upper error, source version, and table or text location.
 
@@ -33,7 +33,7 @@ resolved. The manuscript samples exclude all affected records.
 
 ## Extraction integrity
 
-`data/manual_extraction_audit.csv` inventories 39 extraction inputs with hashes,
+`data/manual_extraction_audit.csv` inventories 42 extraction inputs with hashes,
 parsed row counts, source membership, and table locations. Run
 `.venv/bin/python -m src.internal.verify_manual_extractions` to check these
 records. It rejects changed bytes, row counts, duplicate measurement IDs, source
@@ -59,8 +59,8 @@ original preprint measurements.
 ## Limits
 
 The separate [redshift and identity audit](../../docs/source-notes/redshift-identity-audit.md)
-checks all 355 central redshifts, 328 available coordinate pairs, and 31
-redshift-type labels: 1,042 field comparisons. Twenty-seven rows lack coordinates,
+checks all 365 central redshifts, 338 available coordinate pairs, and 31
+redshift-type labels: 1,072 field comparisons. Twenty-seven rows lack coordinates,
 and three identity groups remain unresolved. Redshift uncertainties and spectral
 reliability are not fully checked.
 

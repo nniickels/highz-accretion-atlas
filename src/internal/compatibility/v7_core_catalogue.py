@@ -61,6 +61,45 @@ def _set_eligibility(frame: pd.DataFrame) -> pd.DataFrame:
     return result
 
 
+def _correct_glass(result: pd.DataFrame) -> None:
+    """Adopt Kokubo & Harikane (2025), Table 2. Original fits remain in the raw table."""
+    for mid, mu, mass, lum, plus, minus in [
+        ("GLASS160133_harikane23", 1.680, 1.7e6, 6.7e41, 6e40, 6e40),
+        ("GLASS150029_harikane23", 1.676, 2.7e6, 4.7e41, 4e40, 3e40),
+    ]:
+        match = result.measurement_id.eq(mid)
+        if not match.any():
+            continue
+        # No revised mass errors, bolometric fit or Eddington ratio are tabulated.
+        # Do not combine corrected masses with the original host photometry.
+        for name in ("mbh_err_plus_msun", "mbh_err_minus_msun", "log_mbh_err_plus",
+                     "log_mbh_err_minus", "log_mbh_err_plus_std", "log_mbh_err_minus_std",
+                     "log_lbol_erg_s_std", "log_lbol_err_plus", "log_lbol_err_minus",
+                     "log_lbol_err_plus_std", "log_lbol_err_minus_std", "lbol_erg_s",
+                     "lbol_err_plus_erg_s", "lbol_err_minus_erg_s", "edd_ratio_std",
+                     "edd_ratio_err_std", "lbol_method", "edd_ratio_method",
+                     "log_mbh_mstar_ratio", "log_mbh_mstar_ratio_err"):
+            result.loc[match, name] = np.nan
+        corrected = {
+            "source_table": "Harikane (2023), Tables 1-3; Kokubo & Harikane (2025), Table 2",
+            "lensing_status": "lensed", "lensing_mu": mu,
+            "lensing_mass_correction_status": "applied", "missing_lensing_flag": False,
+            "lensing_provenance": "Kokubo & Harikane (2025), Table 2, UNCOVER DR3, doi:10.3847/1538-4357/ae119e",
+            "mbh_msun": mass, "log_mbh_msun_std": np.log10(mass),
+            "mbh_statistical_uncertainty_kind": "not_published",
+            "mbh_formal_uncertainty_kind": "not_published",
+            "halpha_lum_broad_erg_s": lum, "halpha_lum_broad_err_plus": plus,
+            "halpha_lum_broad_err_minus": minus, "missing_lbol_flag": True,
+            "missing_edd_ratio_flag": True, "lbol_interpretation_tag": "missing-lbol",
+            "notes": "Demagnified broad Halpha luminosity and Greene & Ho mass from Kokubo & Harikane (2025), Table 2. Host photometry and stellar constraints retain the original Harikane values.",
+        }
+        for field, value in corrected.items():
+            result.loc[match, field] = value
+        result.loc[match, "missing_optional_fields"] = (
+            "mstar;lbol;edd_ratio" if result.loc[match, "missing_mstar_flag"].item() else "lbol;edd_ratio"
+        )
+
+
 def adapt_v6_measurements(v6: pd.DataFrame) -> pd.DataFrame:
     """Copy frozen v6 rows into the v7 contract without changing v6 files."""
     required = {
@@ -87,6 +126,10 @@ def adapt_v6_measurements(v6: pd.DataFrame) -> pd.DataFrame:
     result.loc[jades, "extraction_date"] = "not_recorded_in_frozen_v1_source_layer"
     result.loc[jades, "extraction_date_status"] = "not_recorded"
     result.loc[jades, "selection_criteria"] = JADES_SELECTION
+    for line in ("Halpha", "Hbeta"):
+        selected = jades & result["mbh_method"].eq("single-epoch-virial-" + line.lower())
+        result.loc[selected, "broad_line_species"] = line
+        result.loc[selected, ["selection_channel", "selection_channels"]] = "broad_" + line.lower()
     result.loc[
         jades & pd.to_numeric(result["edd_ratio_std"], errors="coerce").notna(),
         "edd_ratio_method",
@@ -134,6 +177,7 @@ def adapt_v6_measurements(v6: pd.DataFrame) -> pd.DataFrame:
         | pd.to_numeric(result["log_mstar_upper_limit_msun"], errors="coerce").notna()
     )
     result["host_property_scope"] = np.where(has_host, "object_specific", "not_published")
+    _correct_glass(result)
     result = _set_eligibility(result)
     validate_v7_admission(result)
     return result

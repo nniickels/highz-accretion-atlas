@@ -7,10 +7,18 @@ radiative efficiencies.
 
 **Draft manuscripts:** [Work in progress](paper/).
 
-**Posters:** [Portrait PDF](posters/36x48.pdf) ([PowerPoint](posters/36x48.pptx)) and
+**Posters** · [Portrait PDF](posters/36x48.pdf) ([PowerPoint](posters/36x48.pptx)) and
 [landscape PDF](posters/48x36.pdf) ([PowerPoint](posters/48x36.pptx)).
 
 ## Catalogue and key results
+
+For a 100-solar-mass seed growing from $z=30$ at radiative efficiency 0.1
+without mergers, **10 of 231 primary objects** require a lifetime-average
+Eddington ratio above one at their adopted masses. Of the 218 with reported
+mass errors, seven exceed one in at least 95% of draws. Five meet that
+criterion after lowering all masses by 0.5 dex. Using either alternative mass
+for RUBIES-EGS-55604 reduces that count to four.
+See [tests by emission line, evidence and calibration](results/v3/selected_samples/README.md#sensitivity-results).
 
 | Find | Link |
 | --- | --- |
@@ -22,14 +30,10 @@ radiative efficiencies.
 | Highest-ranked primary-sample objects and mass-estimator caveats | [Target comparison CSV](results/v3/selected_samples/tables/target_robustness.csv) |
 | Primary and expanded sample figures | [Scientific figures](results/v3/selected_samples/figures/) |
 
-See [data guidance](data/README.md) for identifiers, units, and catalogue limits,
-and [sample results](results/v3/selected_samples/README.md) for sample definitions
-and sensitivity tests.
-
-The compact results table includes 343 object records. To reproduce the
-paper’s primary ranking, filter to `publication_primary_flag=True` and sort
-`required_fedd_seed1e2` from highest to lowest. The expanded sample uses
-`publication_exploratory_flag=True`. Both samples exclude unresolved identities.
+For the paper’s ranking, filter the compact results to `publication_primary_flag=True`
+or `publication_exploratory_flag=True` and sort `required_fedd_seed1e2` from
+highest to lowest. See [sample definitions](data/publication/README.md#sample-selection)
+and [column names and units](data/README.md#columns-units-and-missing-values).
 
 ## Repository guide
 
@@ -49,12 +53,12 @@ v1–v3 are nested catalogue versions.
 | Version | Scope | Measurements | Object records | Host systems |
 | --- | --- | ---: | ---: | ---: |
 | v1 | Original Juodzbalis et al. JADES broad-line AGN sample | 23 | 23 | 23 |
-| v2 | v1 plus comparable JWST broad-line AGN measurements | 222 | 215 | 214 |
-| v3 | v2 plus systems with other evidence or mass methods | 355 | 343 | 342 |
+| v2 | v1 plus comparable JWST broad-line AGN measurements | 233 | 226 | 225 |
+| v3 | v2 plus systems with other evidence or mass methods | 365 | 353 | 352 |
 
 The v3 object count is provisional: three identity groups remain unresolved.
 
-The [v4 analysis](docs/reference/pbh-growth-v4.md) uses four v3 objects to test
+The [supplementary v4 analysis](docs/reference/pbh-growth-v4.md) uses four v3 objects to test
 growth from assumed seeds, including primordial black holes. It adds no catalogue
 records and does not model seed formation or population abundance.
 
@@ -69,7 +73,9 @@ python3.12 -m venv .venv
 .venv/bin/python -m pip check
 ```
 
-Use `requirements/core.txt` instead if Jupyter is not needed.
+Use `requirements/core.txt` for catalogue calculations alone. The notebooks
+and full test suite require `requirements/notebook.txt`.
+
 Run notebooks 00–04 in [scripts/](scripts/README.md) in numerical order.
 Their calculations are implemented in Python modules, so individual notebook
 cells do not need to be retained between runs.
@@ -87,7 +93,7 @@ samples; [sample results](results/v3/selected_samples/README.md) contain their
 tables and figures. The catalogue workflow does not require LaTeX or local
 manuscript sources.
 
-Independent checks cover all 248 numerical mass measurements and both error
+Independent checks cover all 258 numerical mass measurements and both error
 bounds, all central redshifts, and all available coordinate pairs. Other fields
 have partial coverage. See [validation coverage](data/validation/README.md) and
 the [identity audit](docs/source-notes/redshift-identity-audit.md).

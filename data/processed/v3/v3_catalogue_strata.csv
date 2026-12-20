@@ -1,17 +1,17 @@
 catalogue_release,entity_level,stratum_dimension,stratum_value,count,growth_eligible_count,primary_eligible_count
-v3-dataset-catalogue,measurement,all,all,355,248,237
-v3-dataset-catalogue,measurement,evidence_status,candidate,89,10,0
+v3-dataset-catalogue,measurement,all,all,365,258,246
+v3-dataset-catalogue,measurement,evidence_status,candidate,89,11,0
 v3-dataset-catalogue,measurement,evidence_status,disputed,1,0,0
-v3-dataset-catalogue,measurement,evidence_status,probable,41,14,13
-v3-dataset-catalogue,measurement,evidence_status,secure,224,224,224
+v3-dataset-catalogue,measurement,evidence_status,probable,50,23,22
+v3-dataset-catalogue,measurement,evidence_status,secure,225,224,224
 v3-dataset-catalogue,measurement,field,Abell 2744,17,9,9
 v3-dataset-catalogue,measurement,field,Abell S1063,10,10,8
 v3-dataset-catalogue,measurement,field,Abell-2744,2,2,2
-v3-dataset-catalogue,measurement,field,COSMOS,22,22,16
-v3-dataset-catalogue,measurement,field,EGS,84,56,55
+v3-dataset-catalogue,measurement,field,COSMOS,23,23,17
+v3-dataset-catalogue,measurement,field,EGS,84,56,54
 v3-dataset-catalogue,measurement,field,EGS/UDS,6,6,6
-v3-dataset-catalogue,measurement,field,GOODS-N,28,19,18
-v3-dataset-catalogue,measurement,field,GOODS-S,59,13,13
+v3-dataset-catalogue,measurement,field,GOODS-N,37,28,27
+v3-dataset-catalogue,measurement,field,GOODS-S,60,14,14
 v3-dataset-catalogue,measurement,field,J0100,4,4,4
 v3-dataset-catalogue,measurement,field,J0109M3047,1,1,1
 v3-dataset-catalogue,measurement,field,J0148,3,3,3
@@ -32,18 +32,20 @@ v3-dataset-catalogue,measurement,field,MACS J0647,1,1,1
 v3-dataset-catalogue,measurement,field,MACS0416,1,1,0
 v3-dataset-catalogue,measurement,field,MACS0416 parallel,1,0,0
 v3-dataset-catalogue,measurement,field,MACS1149,1,1,1
-v3-dataset-catalogue,measurement,field,North Ecliptic Pole,15,12,12
+v3-dataset-catalogue,measurement,field,North Ecliptic Pole,14,11,11
 v3-dataset-catalogue,measurement,field,UDS,22,18,18
 v3-dataset-catalogue,measurement,field,multi-field,57,49,49
 v3-dataset-catalogue,measurement,lrd_phenotype,lrd,94,90,89
 v3-dataset-catalogue,measurement,lrd_phenotype,not_lrd,28,28,27
-v3-dataset-catalogue,measurement,lrd_phenotype,not_reported,233,130,121
-v3-dataset-catalogue,measurement,object_class,broad_line_agn,261,247,237
+v3-dataset-catalogue,measurement,lrd_phenotype,not_reported,243,140,130
+v3-dataset-catalogue,measurement,object_class,broad_line_agn,271,257,246
 v3-dataset-catalogue,measurement,object_class,high_ionization_line_candidate,10,1,0
 v3-dataset-catalogue,measurement,object_class,narrow_line_agn_candidate,50,0,0
 v3-dataset-catalogue,measurement,object_class,photometric_agn_candidate,31,0,0
 v3-dataset-catalogue,measurement,object_class,xray_agn_candidate,3,0,0
+v3-dataset-catalogue,measurement,source_key,akins25_cos66964,1,1,1
 v3-dataset-catalogue,measurement,source_key,baccus26_nirspec_blagn,49,49,49
+v3-dataset-catalogue,measurement,source_key,carnall23_gs9209,1,1,1
 v3-dataset-catalogue,measurement,source_key,chavezortiz26_ghz2,1,0,0
 v3-dataset-catalogue,measurement,source_key,chisholm24_gn42437_nev,1,0,0
 v3-dataset-catalogue,measurement,source_key,davis26_thrils_blagn,6,6,6
@@ -54,7 +56,7 @@ v3-dataset-catalogue,measurement,source_key,harikane23_nirspec_blagn,10,10,10
 v3-dataset-catalogue,measurement,source_key,juodzbalis25_jades_blagn,23,23,23
 v3-dataset-catalogue,measurement,source_key,killi24_j0647_lrd_blagn,1,1,1
 v3-dataset-catalogue,measurement,source_key,kocevski25_lrd_blagn,6,6,6
-v3-dataset-catalogue,measurement,source_key,larson23_ceers1019,1,1,1
+v3-dataset-catalogue,measurement,source_key,larson23_ceers1019,1,1,0
 v3-dataset-catalogue,measurement,source_key,lin24_aspire_blagn,16,16,16
 v3-dataset-catalogue,measurement,source_key,lin25_cosmos3d_blagn,13,13,13
 v3-dataset-catalogue,measurement,source_key,lyu24_smiles_miri_agn,19,0,0
@@ -79,24 +81,28 @@ v3-dataset-catalogue,measurement,source_key,tripodi25_canucs_lrd,1,1,1
 v3-dataset-catalogue,measurement,source_key,ubler24_zs7_offset_blagn,1,1,1
 v3-dataset-catalogue,measurement,source_key,uhz1_xray_evidence_history,2,0,0
 v3-dataset-catalogue,measurement,source_key,zhang25_narrow_line_lrds,5,0,0
-v3-dataset-catalogue,measurement,source_key,zhuang25_nexus_wfss,15,12,12
+v3-dataset-catalogue,measurement,source_key,zhang26_goods_n,9,9,9
+v3-dataset-catalogue,measurement,source_key,zhuang25_nexus_wfss,14,11,11
 v3-dataset-catalogue,measurement,survey,ALPINE-CRISTAL-JWST,7,7,1
 v3-dataset-catalogue,measurement,survey,ASPIRE,16,16,16
 v3-dataset-catalogue,measurement,survey,CANUCS,1,1,1
 v3-dataset-catalogue,measurement,survey,CAPERS,1,1,1
-v3-dataset-catalogue,measurement,survey,CEERS,14,14,14
+v3-dataset-catalogue,measurement,survey,CEERS,14,14,13
 v3-dataset-catalogue,measurement,survey,CEERS JWST/NIRSpec,25,0,0
+v3-dataset-catalogue,measurement,survey,CONGRESS,7,7,7
 v3-dataset-catalogue,measurement,survey,COSMOS-3D,13,13,13
 v3-dataset-catalogue,measurement,survey,Chandra Abell 2744; JWST UNCOVER,2,0,0
+v3-dataset-catalogue,measurement,survey,DDT-6585,1,1,1
 v3-dataset-catalogue,measurement,survey,DREAMS;CANUCS,1,1,0
 v3-dataset-catalogue,measurement,survey,EIGER,12,12,12
-v3-dataset-catalogue,measurement,survey,FRESCO,8,8,8
+v3-dataset-catalogue,measurement,survey,FRESCO,10,10,10
 v3-dataset-catalogue,measurement,survey,GA-NIFS,1,1,1
 v3-dataset-catalogue,measurement,survey,GLASS,2,2,2
 v3-dataset-catalogue,measurement,survey,GLASS-JWST GO-3073,2,0,0
 v3-dataset-catalogue,measurement,survey,GLASS-JWST GO-3073 plus Chandra,1,0,0
 v3-dataset-catalogue,measurement,survey,GLASS-JWST NIRSpec and MIRI,1,0,0
 v3-dataset-catalogue,measurement,survey,GLIMPSE,10,10,8
+v3-dataset-catalogue,measurement,survey,GO-2285,1,1,1
 v3-dataset-catalogue,measurement,survey,JADES,24,24,23
 v3-dataset-catalogue,measurement,survey,JWST DJA,13,0,0
 v3-dataset-catalogue,measurement,survey,JWST GO-1433,1,1,1
@@ -107,26 +113,26 @@ v3-dataset-catalogue,measurement,survey,JWST MoM/EXCELS/PRIMER,1,0,0
 v3-dataset-catalogue,measurement,survey,JWST/NIRSpec GO-4287 or archival JADES,3,0,0
 v3-dataset-catalogue,measurement,survey,JWST/NIRSpec archival census,49,49,49
 v3-dataset-catalogue,measurement,survey,MEOW JWST/MIRI,12,0,0
-v3-dataset-catalogue,measurement,survey,NEXUS-Wide EDR,15,12,12
+v3-dataset-catalogue,measurement,survey,NEXUS-Wide EDR,14,11,11
 v3-dataset-catalogue,measurement,survey,RUBIES,38,38,37
 v3-dataset-catalogue,measurement,survey,SAPPHIRES,1,0,0
 v3-dataset-catalogue,measurement,survey,SMILES JWST/MIRI,19,0,0
 v3-dataset-catalogue,measurement,survey,Skyfire,22,22,22
 v3-dataset-catalogue,measurement,survey,THRILS,6,6,6
 v3-dataset-catalogue,measurement,survey,UNCOVER,11,9,9
-v3-dataset-catalogue,physical_object,all,all,343,241,230
-v3-dataset-catalogue,physical_object,evidence_status,candidate,84,10,0
+v3-dataset-catalogue,physical_object,all,all,353,251,239
+v3-dataset-catalogue,physical_object,evidence_status,candidate,84,11,0
 v3-dataset-catalogue,physical_object,evidence_status,disputed,1,0,0
-v3-dataset-catalogue,physical_object,evidence_status,probable,41,14,13
-v3-dataset-catalogue,physical_object,evidence_status,secure,217,217,217
+v3-dataset-catalogue,physical_object,evidence_status,probable,50,23,22
+v3-dataset-catalogue,physical_object,evidence_status,secure,218,217,217
 v3-dataset-catalogue,physical_object,field,Abell 2744,16,9,9
 v3-dataset-catalogue,physical_object,field,Abell S1063,10,10,8
 v3-dataset-catalogue,physical_object,field,Abell-2744,2,2,2
-v3-dataset-catalogue,physical_object,field,COSMOS,22,22,16
-v3-dataset-catalogue,physical_object,field,EGS,77,50,49
+v3-dataset-catalogue,physical_object,field,COSMOS,23,23,17
+v3-dataset-catalogue,physical_object,field,EGS,77,50,48
 v3-dataset-catalogue,physical_object,field,EGS/UDS,6,6,6
-v3-dataset-catalogue,physical_object,field,GOODS-N,28,19,18
-v3-dataset-catalogue,physical_object,field,GOODS-S,56,12,12
+v3-dataset-catalogue,physical_object,field,GOODS-N,37,28,27
+v3-dataset-catalogue,physical_object,field,GOODS-S,57,13,13
 v3-dataset-catalogue,physical_object,field,J0100,4,4,4
 v3-dataset-catalogue,physical_object,field,J0109M3047,1,1,1
 v3-dataset-catalogue,physical_object,field,J0148,3,3,3
@@ -147,18 +153,20 @@ v3-dataset-catalogue,physical_object,field,MACS J0647,1,1,1
 v3-dataset-catalogue,physical_object,field,MACS0416,1,1,0
 v3-dataset-catalogue,physical_object,field,MACS0416 parallel,1,0,0
 v3-dataset-catalogue,physical_object,field,MACS1149,1,1,1
-v3-dataset-catalogue,physical_object,field,North Ecliptic Pole,15,12,12
+v3-dataset-catalogue,physical_object,field,North Ecliptic Pole,14,11,11
 v3-dataset-catalogue,physical_object,field,UDS,22,18,18
 v3-dataset-catalogue,physical_object,field,multi-field,56,49,49
 v3-dataset-catalogue,physical_object,lrd_phenotype,lrd,94,90,89
 v3-dataset-catalogue,physical_object,lrd_phenotype,not_lrd,27,27,26
-v3-dataset-catalogue,physical_object,lrd_phenotype,not_reported,222,124,115
-v3-dataset-catalogue,physical_object,object_class,broad_line_agn,252,240,230
+v3-dataset-catalogue,physical_object,lrd_phenotype,not_reported,232,134,124
+v3-dataset-catalogue,physical_object,object_class,broad_line_agn,262,250,239
 v3-dataset-catalogue,physical_object,object_class,high_ionization_line_candidate,10,1,0
 v3-dataset-catalogue,physical_object,object_class,narrow_line_agn_candidate,49,0,0
 v3-dataset-catalogue,physical_object,object_class,photometric_agn_candidate,30,0,0
 v3-dataset-catalogue,physical_object,object_class,xray_agn_candidate,2,0,0
+v3-dataset-catalogue,physical_object,source_key,akins25_cos66964,1,1,1
 v3-dataset-catalogue,physical_object,source_key,baccus26_nirspec_blagn,49,49,49
+v3-dataset-catalogue,physical_object,source_key,carnall23_gs9209,1,1,1
 v3-dataset-catalogue,physical_object,source_key,chavezortiz26_ghz2,1,0,0
 v3-dataset-catalogue,physical_object,source_key,chisholm24_gn42437_nev,1,0,0
 v3-dataset-catalogue,physical_object,source_key,davis26_thrils_blagn,6,6,6
@@ -169,7 +177,7 @@ v3-dataset-catalogue,physical_object,source_key,harikane23_nirspec_blagn,5,5,5
 v3-dataset-catalogue,physical_object,source_key,juodzbalis25_jades_blagn,23,23,23
 v3-dataset-catalogue,physical_object,source_key,killi24_j0647_lrd_blagn,1,1,1
 v3-dataset-catalogue,physical_object,source_key,kocevski25_lrd_blagn,6,6,6
-v3-dataset-catalogue,physical_object,source_key,larson23_ceers1019,1,1,1
+v3-dataset-catalogue,physical_object,source_key,larson23_ceers1019,1,1,0
 v3-dataset-catalogue,physical_object,source_key,lin24_aspire_blagn,16,16,16
 v3-dataset-catalogue,physical_object,source_key,lin25_cosmos3d_blagn,13,13,13
 v3-dataset-catalogue,physical_object,source_key,lyu24_smiles_miri_agn,18,0,0
@@ -194,24 +202,28 @@ v3-dataset-catalogue,physical_object,source_key,tripodi25_canucs_lrd,1,1,1
 v3-dataset-catalogue,physical_object,source_key,ubler24_zs7_offset_blagn,1,1,1
 v3-dataset-catalogue,physical_object,source_key,uhz1_xray_evidence_history,1,0,0
 v3-dataset-catalogue,physical_object,source_key,zhang25_narrow_line_lrds,4,0,0
-v3-dataset-catalogue,physical_object,source_key,zhuang25_nexus_wfss,15,12,12
+v3-dataset-catalogue,physical_object,source_key,zhang26_goods_n,9,9,9
+v3-dataset-catalogue,physical_object,source_key,zhuang25_nexus_wfss,14,11,11
 v3-dataset-catalogue,physical_object,survey,ALPINE-CRISTAL-JWST,7,7,1
 v3-dataset-catalogue,physical_object,survey,ASPIRE,16,16,16
 v3-dataset-catalogue,physical_object,survey,CANUCS,1,1,1
 v3-dataset-catalogue,physical_object,survey,CAPERS,1,1,1
-v3-dataset-catalogue,physical_object,survey,CEERS,8,8,8
+v3-dataset-catalogue,physical_object,survey,CEERS,8,8,7
 v3-dataset-catalogue,physical_object,survey,CEERS JWST/NIRSpec,25,0,0
+v3-dataset-catalogue,physical_object,survey,CONGRESS,7,7,7
 v3-dataset-catalogue,physical_object,survey,COSMOS-3D,13,13,13
 v3-dataset-catalogue,physical_object,survey,Chandra Abell 2744; JWST UNCOVER,1,0,0
+v3-dataset-catalogue,physical_object,survey,DDT-6585,1,1,1
 v3-dataset-catalogue,physical_object,survey,DREAMS;CANUCS,1,1,0
 v3-dataset-catalogue,physical_object,survey,EIGER,12,12,12
-v3-dataset-catalogue,physical_object,survey,FRESCO,7,7,7
+v3-dataset-catalogue,physical_object,survey,FRESCO,9,9,9
 v3-dataset-catalogue,physical_object,survey,GA-NIFS,1,1,1
 v3-dataset-catalogue,physical_object,survey,GLASS,2,2,2
 v3-dataset-catalogue,physical_object,survey,GLASS-JWST GO-3073,2,0,0
 v3-dataset-catalogue,physical_object,survey,GLASS-JWST GO-3073 plus Chandra,1,0,0
 v3-dataset-catalogue,physical_object,survey,GLASS-JWST NIRSpec and MIRI,1,0,0
 v3-dataset-catalogue,physical_object,survey,GLIMPSE,10,10,8
+v3-dataset-catalogue,physical_object,survey,GO-2285,1,1,1
 v3-dataset-catalogue,physical_object,survey,JADES,24,24,23
 v3-dataset-catalogue,physical_object,survey,JWST DJA,11,0,0
 v3-dataset-catalogue,physical_object,survey,JWST GO-1433,1,1,1
@@ -222,7 +234,7 @@ v3-dataset-catalogue,physical_object,survey,JWST MoM/EXCELS/PRIMER,1,0,0
 v3-dataset-catalogue,physical_object,survey,JWST/NIRSpec GO-4287 or archival JADES,3,0,0
 v3-dataset-catalogue,physical_object,survey,JWST/NIRSpec archival census,49,49,49
 v3-dataset-catalogue,physical_object,survey,MEOW JWST/MIRI,12,0,0
-v3-dataset-catalogue,physical_object,survey,NEXUS-Wide EDR,15,12,12
+v3-dataset-catalogue,physical_object,survey,NEXUS-Wide EDR,14,11,11
 v3-dataset-catalogue,physical_object,survey,RUBIES,38,38,37
 v3-dataset-catalogue,physical_object,survey,SAPPHIRES,1,0,0
 v3-dataset-catalogue,physical_object,survey,SMILES JWST/MIRI,18,0,0

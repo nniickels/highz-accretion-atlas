@@ -1,0 +1,2 @@
+object_id,ra,dec,redshift,redshift_err,fwhm,fwhm_err,log_mbh,mbh_err,log_mstar,mstar_err
+GS-9209,03:32:25.9600,-27:49:30.44,4.6582,0.0002,10300,700,8.7,0.1,10.58,0.02

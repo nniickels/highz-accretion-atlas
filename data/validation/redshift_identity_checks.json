@@ -1,7 +1,7 @@
 {
-  "review_date": "2026-10-17",
+  "review_date": "2026-12-20",
   "baseline_commit": "64d526e",
-  "scope": "All 350 admitted redshifts, all 323 available coordinate pairs, redshift kinds for 31 mixed-sample rows, every within-2-arcsec or shared-identity measurement pair, and all 20 Mascia admission rows. Numerical transcription checks are distinct from unresolved astrophysical identity decisions.",
+  "scope": "All 365 admitted redshifts, all 338 available coordinate pairs, redshift kinds for 31 mixed-sample rows, every within-2-arcsec or shared-identity measurement pair, and all 20 Mascia admission rows. Numerical transcription checks are distinct from unresolved astrophysical identity decisions.",
   "coordinate_absent_policy": "27 admitted measurements lack coordinates; missing fields are protected as missing, not certified absent from the literature. No sky-pair completeness claim applies to these rows.",
   "coordinate_tolerance_deg": 1e-08,
   "redshift_tolerance": 1e-08,
@@ -12933,35 +12933,35 @@
         "ra_deg": {
           "expected": 268.393574,
           "evidence": "268.393574",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX7680; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX7680"
         },
         "dec_deg": {
           "expected": 65.147946,
           "evidence": "65.147946",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX7680; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX7680"
         },
         "redshift": {
           "expected": 7.006,
           "evidence": "7.006",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX7680; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX7680"
         }
       },
-      "registered_primary_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
+      "registered_primary_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
       "unavailable_fields": []
     },
     {
@@ -12972,35 +12972,35 @@
         "ra_deg": {
           "expected": 268.568556,
           "evidence": "268.568556",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX12349; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX12349"
         },
         "dec_deg": {
           "expected": 65.174341,
           "evidence": "65.174341",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX12349; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX12349"
         },
         "redshift": {
           "expected": 5.871,
           "evidence": "5.871",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX12349; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX12349"
         }
       },
-      "registered_primary_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
+      "registered_primary_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
       "unavailable_fields": []
     },
     {
@@ -13011,35 +13011,35 @@
         "ra_deg": {
           "expected": 268.428338,
           "evidence": "268.428338",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX12143; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX12143"
         },
         "dec_deg": {
           "expected": 65.173501,
           "evidence": "65.173501",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX12143; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX12143"
         },
         "redshift": {
           "expected": 5.864,
           "evidence": "5.864",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX12143; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX12143"
         }
       },
-      "registered_primary_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
+      "registered_primary_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
       "unavailable_fields": []
     },
     {
@@ -13050,35 +13050,35 @@
         "ra_deg": {
           "expected": 268.615474,
           "evidence": "268.615474",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX8933; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX8933"
         },
         "dec_deg": {
           "expected": 65.155855,
           "evidence": "65.155855",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX8933; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX8933"
         },
         "redshift": {
           "expected": 5.574,
           "evidence": "5.574",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX8933; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX8933"
         }
       },
-      "registered_primary_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
+      "registered_primary_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
       "unavailable_fields": []
     },
     {
@@ -13089,35 +13089,35 @@
         "ra_deg": {
           "expected": 268.472995,
           "evidence": "268.472995",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX12300; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX12300"
         },
         "dec_deg": {
           "expected": 65.174101,
           "evidence": "65.174101",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX12300; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX12300"
         },
         "redshift": {
           "expected": 5.066,
           "evidence": "5.066",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX12300; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX12300"
         }
       },
-      "registered_primary_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
+      "registered_primary_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
       "unavailable_fields": []
     },
     {
@@ -13128,35 +13128,35 @@
         "ra_deg": {
           "expected": 268.639098,
           "evidence": "268.639098",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX32030; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX32030"
         },
         "dec_deg": {
           "expected": 65.216381,
           "evidence": "65.216381",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX32030; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX32030"
         },
         "redshift": {
           "expected": 5.063,
           "evidence": "5.063",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX32030; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX32030"
         }
       },
-      "registered_primary_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
+      "registered_primary_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
       "unavailable_fields": []
     },
     {
@@ -13167,35 +13167,35 @@
         "ra_deg": {
           "expected": 268.520329,
           "evidence": "268.520329",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX26545; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX26545"
         },
         "dec_deg": {
           "expected": 65.24647,
           "evidence": "65.246470",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX26545; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX26545"
         },
         "redshift": {
           "expected": 4.823,
           "evidence": "4.823",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX26545; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX26545"
         }
       },
-      "registered_primary_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
+      "registered_primary_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
       "unavailable_fields": []
     },
     {
@@ -13206,35 +13206,35 @@
         "ra_deg": {
           "expected": 268.437675,
           "evidence": "268.437675",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX10835; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX10835"
         },
         "dec_deg": {
           "expected": 65.167485,
           "evidence": "65.167485",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX10835; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX10835"
         },
         "redshift": {
           "expected": 4.649,
           "evidence": "4.649",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX10835; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX10835"
         }
       },
-      "registered_primary_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
+      "registered_primary_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
       "unavailable_fields": []
     },
     {
@@ -13245,35 +13245,35 @@
         "ra_deg": {
           "expected": 268.666877,
           "evidence": "268.666877",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX26913; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX26913"
         },
         "dec_deg": {
           "expected": 65.243642,
           "evidence": "65.243642",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX26913; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX26913"
         },
         "redshift": {
           "expected": 4.595,
           "evidence": "4.595",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX26913; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX26913"
         }
       },
-      "registered_primary_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
+      "registered_primary_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
       "unavailable_fields": []
     },
     {
@@ -13284,35 +13284,35 @@
         "ra_deg": {
           "expected": 268.522548,
           "evidence": "268.522548",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX23192; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX23192"
         },
         "dec_deg": {
           "expected": 65.262645,
           "evidence": "65.262645",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX23192; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX23192"
         },
         "redshift": {
           "expected": 4.522,
           "evidence": "4.522",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX23192; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX23192"
         }
       },
-      "registered_primary_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
+      "registered_primary_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
       "unavailable_fields": []
     },
     {
@@ -13323,74 +13323,35 @@
         "ra_deg": {
           "expected": 268.542071,
           "evidence": "268.542071",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX23770; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX23770"
         },
         "dec_deg": {
           "expected": 65.260276,
           "evidence": "65.260276",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX23770; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX23770"
         },
         "redshift": {
           "expected": 4.516,
           "evidence": "4.516",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX23770; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX23770"
         }
       },
-      "registered_primary_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-      "unavailable_fields": []
-    },
-    {
-      "measurement_id": "NX15499_zhuang25",
-      "source_key": "zhuang25_nexus_wfss",
-      "source_object_id": "NX15499",
-      "fields": {
-        "ra_deg": {
-          "expected": 268.486881,
-          "evidence": "268.486881",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX15499; primary_source_checks.json"
-        },
-        "dec_deg": {
-          "expected": 65.187833,
-          "evidence": "65.187833",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX15499; primary_source_checks.json"
-        },
-        "redshift": {
-          "expected": 4.513,
-          "evidence": "4.513",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX15499; primary_source_checks.json"
-        }
-      },
-      "registered_primary_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
+      "registered_primary_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
       "unavailable_fields": []
     },
     {
@@ -13401,35 +13362,35 @@
         "ra_deg": {
           "expected": 268.511349,
           "evidence": "268.511349",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX21246; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX21246"
         },
         "dec_deg": {
           "expected": 65.270607,
           "evidence": "65.270607",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX21246; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX21246"
         },
         "redshift": {
           "expected": 4.465,
           "evidence": "4.465",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX21246; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX21246"
         }
       },
-      "registered_primary_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
+      "registered_primary_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
       "unavailable_fields": []
     },
     {
@@ -13440,35 +13401,35 @@
         "ra_deg": {
           "expected": 268.541898,
           "evidence": "268.541898",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX5732; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX5732"
         },
         "dec_deg": {
           "expected": 65.138808,
           "evidence": "65.138808",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX5732; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX5732"
         },
         "redshift": {
           "expected": 4.423,
           "evidence": "4.423",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX5732; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX5732"
         }
       },
-      "registered_primary_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
+      "registered_primary_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
       "unavailable_fields": []
     },
     {
@@ -13479,35 +13440,35 @@
         "ra_deg": {
           "expected": 268.426066,
           "evidence": "268.426066",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX21958; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX21958"
         },
         "dec_deg": {
           "expected": 65.26783,
           "evidence": "65.267830",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX21958; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX21958"
         },
         "redshift": {
           "expected": 4.044,
           "evidence": "4.044",
-          "source_member": "primary_source_checks.json",
-          "source_member_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
-          "source_url": "https://arxiv.org/html/2505.20393v1",
-          "source_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
-          "note": "Independently retrieved HTML table; source_cell preserved.",
-          "locator": "Named source row NX21958; primary_source_checks.json"
+          "source_member": "apjae3612.pdf",
+          "source_member_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "source_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+          "source_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
+          "note": "Published Table 1",
+          "locator": "Table 1, NX21958"
         }
       },
-      "registered_primary_archive_sha256": "e0fd19d3b0a079efeccea6fda92faa54876a5c293b24bdda7106f7df80978048",
+      "registered_primary_archive_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9",
       "unavailable_fields": []
     },
     {
@@ -13689,6 +13650,402 @@
       },
       "unavailable_fields": [],
       "registered_primary_archive_sha256": "1802281772393b71361020f936ba2457eca22c7668fa5ee5696257377add9445"
+    },
+    {
+      "measurement_id": "GS-9209_carnall23",
+      "source_key": "carnall23_gs9209",
+      "source_object_id": "GS-9209",
+      "fields": {
+        "redshift": {
+          "source_url": "https://arxiv.org/pdf/2301.11413v2",
+          "source_archive_sha256": "b22f21e34220cba195ae49b94a11af750ae98bd10226c08d2edd120ec3298192",
+          "source_member": "2301.11413v2.pdf",
+          "source_member_sha256": "b22f21e34220cba195ae49b94a11af750ae98bd10226c08d2edd120ec3298192",
+          "locator": "pp. 2, 3 and 5, redshift, host mass and broad Halpha estimate",
+          "evidence": "GS-9209, z = 4.6582, log10(MBH/Msun) = 8.7 +/- 0.1",
+          "expected": 4.6582
+        },
+        "ra_deg": {
+          "source_url": "https://www.stsci.edu/jwst/phase2-public/3659.pdf",
+          "source_archive_sha256": "926b11a86d224c53408cd6c1db41c1ae8fd3b4108eb77a8e7b9b857a322f2b07",
+          "source_member": "3659.pdf",
+          "source_member_sha256": "926b11a86d224c53408cd6c1db41c1ae8fd3b4108eb77a8e7b9b857a322f2b07",
+          "locator": "Target 1, p. 5",
+          "evidence": "GS-9209, 03 32 25.9600, -27 49 30.44",
+          "expected": 53.10816666666667
+        },
+        "dec_deg": {
+          "source_url": "https://www.stsci.edu/jwst/phase2-public/3659.pdf",
+          "source_archive_sha256": "926b11a86d224c53408cd6c1db41c1ae8fd3b4108eb77a8e7b9b857a322f2b07",
+          "source_member": "3659.pdf",
+          "source_member_sha256": "926b11a86d224c53408cd6c1db41c1ae8fd3b4108eb77a8e7b9b857a322f2b07",
+          "locator": "Target 1, p. 5",
+          "evidence": "GS-9209, 03 32 25.9600, -27 49 30.44",
+          "expected": -27.82512222222222
+        }
+      },
+      "unavailable_fields": [],
+      "registered_primary_archive_sha256": "b22f21e34220cba195ae49b94a11af750ae98bd10226c08d2edd120ec3298192"
+    },
+    {
+      "measurement_id": "COS-66964_akins25",
+      "source_key": "akins25_cos66964",
+      "source_object_id": "COS-66964",
+      "fields": {
+        "redshift": {
+          "source_url": "https://arxiv.org/pdf/2410.00949v1",
+          "source_archive_sha256": "676b9f60ee080d48764a315620b11716d9e1d0cec0723acc4e4417123cf8a4c7",
+          "source_member": "2410.00949v1.pdf",
+          "source_member_sha256": "676b9f60ee080d48764a315620b11716d9e1d0cec0723acc4e4417123cf8a4c7",
+          "locator": "Table 2, Halpha estimates",
+          "evidence": "COS-66964, z = 7.0371, 1.9 (+1.6, -0.7) x 10^7 Msun",
+          "expected": 7.0371
+        },
+        "ra_deg": {
+          "source_url": "https://arxiv.org/pdf/2410.00949v1",
+          "source_archive_sha256": "676b9f60ee080d48764a315620b11716d9e1d0cec0723acc4e4417123cf8a4c7",
+          "source_member": "2410.00949v1.pdf",
+          "source_member_sha256": "676b9f60ee080d48764a315620b11716d9e1d0cec0723acc4e4417123cf8a4c7",
+          "locator": "Table 2, Halpha estimates",
+          "evidence": "COS-66964, 10:00:30.1978, +02:23:22.961",
+          "expected": 150.12582416666666
+        },
+        "dec_deg": {
+          "source_url": "https://arxiv.org/pdf/2410.00949v1",
+          "source_archive_sha256": "676b9f60ee080d48764a315620b11716d9e1d0cec0723acc4e4417123cf8a4c7",
+          "source_member": "2410.00949v1.pdf",
+          "source_member_sha256": "676b9f60ee080d48764a315620b11716d9e1d0cec0723acc4e4417123cf8a4c7",
+          "locator": "Table 2, Halpha estimates",
+          "evidence": "COS-66964, 10:00:30.1978, +02:23:22.961",
+          "expected": 2.389711388888889
+        }
+      },
+      "unavailable_fields": [],
+      "registered_primary_archive_sha256": "676b9f60ee080d48764a315620b11716d9e1d0cec0723acc4e4417123cf8a4c7"
+    },
+    {
+      "measurement_id": "GN-1029154_zhang26",
+      "source_key": "zhang26_goods_n",
+      "source_object_id": "GN-1029154",
+      "fields": {
+        "redshift": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1029154, z = 4.17, log10(MBH/Msun) = 7.38 +/- 0.1",
+          "expected": 4.17
+        },
+        "ra_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1029154, 189.159025, 62.260221 degrees",
+          "expected": 189.159025
+        },
+        "dec_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1029154, 189.159025, 62.260221 degrees",
+          "expected": 62.260221
+        }
+      },
+      "unavailable_fields": [],
+      "registered_primary_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b"
+    },
+    {
+      "measurement_id": "GN-1086784_zhang26",
+      "source_key": "zhang26_goods_n",
+      "source_object_id": "GN-1086784",
+      "fields": {
+        "redshift": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1086784, z = 4.4, log10(MBH/Msun) = 7.71 +/- 0.15",
+          "expected": 4.4
+        },
+        "ra_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1086784, 189.305706, 62.236946 degrees",
+          "expected": 189.305706
+        },
+        "dec_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1086784, 189.305706, 62.236946 degrees",
+          "expected": 62.236946
+        }
+      },
+      "unavailable_fields": [],
+      "registered_primary_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b"
+    },
+    {
+      "measurement_id": "GN-1008411_zhang26",
+      "source_key": "zhang26_goods_n",
+      "source_object_id": "GN-1008411",
+      "fields": {
+        "redshift": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1008411, z = 4.41, log10(MBH/Msun) = 7.72 +/- 0.21",
+          "expected": 4.41
+        },
+        "ra_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1008411, 189.211089, 62.250271 degrees",
+          "expected": 189.211089
+        },
+        "dec_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1008411, 189.211089, 62.250271 degrees",
+          "expected": 62.250271
+        }
+      },
+      "unavailable_fields": [],
+      "registered_primary_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b"
+    },
+    {
+      "measurement_id": "GN-1086855_zhang26",
+      "source_key": "zhang26_goods_n",
+      "source_object_id": "GN-1086855",
+      "fields": {
+        "redshift": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1086855, z = 4.41, log10(MBH/Msun) = 7.28 +/- 0.14",
+          "expected": 4.41
+        },
+        "ra_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1086855, 189.286512, 62.238138 degrees",
+          "expected": 189.286512
+        },
+        "dec_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1086855, 189.286512, 62.238138 degrees",
+          "expected": 62.238138
+        }
+      },
+      "unavailable_fields": [],
+      "registered_primary_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b"
+    },
+    {
+      "measurement_id": "GN-1008671_zhang26",
+      "source_key": "zhang26_goods_n",
+      "source_object_id": "GN-1008671",
+      "fields": {
+        "redshift": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1008671, z = 4.41, log10(MBH/Msun) = 7.59 +/- 0.04",
+          "expected": 4.41
+        },
+        "ra_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1008671, 189.161845, 62.251054 degrees",
+          "expected": 189.161845
+        },
+        "dec_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1008671, 189.161845, 62.251054 degrees",
+          "expected": 62.251054
+        }
+      },
+      "unavailable_fields": [],
+      "registered_primary_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b"
+    },
+    {
+      "measurement_id": "GN-1033320_zhang26",
+      "source_key": "zhang26_goods_n",
+      "source_object_id": "GN-1033320",
+      "fields": {
+        "redshift": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1033320, z = 4.48, log10(MBH/Msun) = 7.22 +/- 0.19",
+          "expected": 4.48
+        },
+        "ra_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1033320, 189.125779, 62.287404 degrees",
+          "expected": 189.125779
+        },
+        "dec_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1033320, 189.125779, 62.287404 degrees",
+          "expected": 62.287404
+        }
+      },
+      "unavailable_fields": [],
+      "registered_primary_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b"
+    },
+    {
+      "measurement_id": "GN-1085355_zhang26",
+      "source_key": "zhang26_goods_n",
+      "source_object_id": "GN-1085355",
+      "fields": {
+        "redshift": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1085355, z = 4.88, log10(MBH/Msun) = 7.29 +/- 0.08",
+          "expected": 4.88
+        },
+        "ra_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1085355, 189.094365, 62.198974 degrees",
+          "expected": 189.094365
+        },
+        "dec_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1085355, 189.094365, 62.198974 degrees",
+          "expected": 62.198974
+        }
+      },
+      "unavailable_fields": [],
+      "registered_primary_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b"
+    },
+    {
+      "measurement_id": "GN-1034620_zhang26",
+      "source_key": "zhang26_goods_n",
+      "source_object_id": "GN-1034620",
+      "fields": {
+        "redshift": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1034620, z = 5.19, log10(MBH/Msun) = 6.99 +/- 0.06",
+          "expected": 5.19
+        },
+        "ra_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1034620, 189.159764, 62.295924 degrees",
+          "expected": 189.159764
+        },
+        "dec_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1034620, 189.159764, 62.295924 degrees",
+          "expected": 62.295924
+        }
+      },
+      "unavailable_fields": [],
+      "registered_primary_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b"
+    },
+    {
+      "measurement_id": "GN-1090549_zhang26",
+      "source_key": "zhang26_goods_n",
+      "source_object_id": "GN-1090549",
+      "fields": {
+        "redshift": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1090549, z = 5.2, log10(MBH/Msun) = 7.19 +/- 0.16",
+          "expected": 5.2
+        },
+        "ra_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1090549, 189.235941, 62.285544 degrees",
+          "expected": 189.235941
+        },
+        "dec_deg": {
+          "source_url": "https://arxiv.org/pdf/2505.02895v2",
+          "source_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "source_member": "2505.02895v2.pdf",
+          "source_member_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b",
+          "locator": "Tables 1, 2 and 4, equations 5 and 6",
+          "evidence": "GN-1090549, 189.235941, 62.285544 degrees",
+          "expected": 62.285544
+        }
+      },
+      "unavailable_fields": [],
+      "registered_primary_archive_sha256": "0f072549b140dfb045679fe675c1183940dc64fb3b5cef579e0295cb3959587b"
     }
   ],
   "pair_reviews": [

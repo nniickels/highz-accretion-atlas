@@ -73,7 +73,7 @@ class SharedResultTests(unittest.TestCase):
         referenced = {ROOT/name for name in coverage.path.dropna()}
         referenced.add(sensitivity_figure_path(ROOT, 'v3'))
         self.assertTrue(referenced <= set(canonical_artifacts('v3')))
-        self.assertEqual(len(coverage.loc[coverage.growth_ranking_eligible_flag]), 482)
+        self.assertEqual(len(coverage.loc[coverage.growth_ranking_eligible_flag]), 502)
 
     def test_retained_pngs_have_no_exact_copies_and_no_evaluation_aliases(self):
         seen = {}

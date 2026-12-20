@@ -9,11 +9,36 @@ import pandas as pd
 
 from src.internal.verify_primary_source_values import verify_complete_mass_values
 from src.internal.assess_baccus_revision import read_published_table
+from src.mass_systematics import load_mass_method_registry, validate_catalogue_method_coverage
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 class MassReviewTests(unittest.TestCase):
+    def test_registry_covers_all_numerical_mass_measurements(self):
+        registry = load_mass_method_registry(ROOT / 'data/mass_method_registry.csv')
+        measurements = pd.read_csv(ROOT / 'data/processed/v3/v3_accreting_measurements.csv')
+        validate_catalogue_method_coverage(measurements.dropna(subset=['log_mbh_msun_std']), registry)
+
+    def test_uncertainty_rankings_use_central_rates_and_break_ties_by_median(self):
+        rate = 'required_fedd_seed1e2'
+        for version in ('v1', 'v2', 'v3'):
+            for view in ('measurement', 'object'):
+                with self.subTest(version=version, view=view):
+                    tables = ROOT / 'results' / version / 'tables'
+                    prefix = f'{version}_{view}'
+                    point = pd.read_csv(tables / f'{prefix}_point_ranking.csv', index_col='ranking_id')
+                    draws = pd.read_csv(tables / f'{prefix}_uncertainty_ranking.csv', index_col='ranking_id')
+                    pd.testing.assert_series_equal(
+                        draws[rate].sort_index(), point[rate].sort_index(), check_exact=True,
+                    )
+                    ranked = draws.loc[draws.reported_mass_errors_sampled].sort_values(
+                        ['uncertainty_pressure_score_0_100', rate + '_p50', 'redshift', 'ranking_id'],
+                        ascending=[False, False, False, True],
+                    )
+                    self.assertEqual(ranked.rank_uncertainty_global_navigation.tolist(),
+                                     list(range(1, len(ranked) + 1)))
+
     def test_complete_mass_audit_rejects_missing_measurement(self):
         fixture = json.loads((ROOT / 'data/validation/complete_mass_checks.json').read_text())
         fixture['checks'].pop()
@@ -44,6 +69,6 @@ class MassReviewTests(unittest.TestCase):
         comparison = pd.read_csv(ROOT / 'results/v3/tables/v3_baccus_revision_comparison.csv')
         summary = pd.read_csv(ROOT / 'results/v3/tables/v3_baccus_revision_summary.csv')
         self.assertEqual(comparison.match_status.value_counts().to_dict(), {'exact_id': 44, 'absent_from_published_table': 5})
-        self.assertEqual(summary.numerical_objects.tolist(), [241, 241, 236])
+        self.assertEqual(summary.numerical_objects.tolist(), [251, 251, 246])
         self.assertEqual(summary.top5_required_fedd.nunique(), 1)
         self.assertTrue(summary.point_required_fedd_gt_1.eq(17).all())

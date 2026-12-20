@@ -32,7 +32,9 @@ def load_plot_inputs(root=ROOT):
 
 
 def render_figures(root=ROOT, destination=None, *, growth_highlights=None,
-                   boundary_targets=None, formats=('png',)):
+                   boundary_targets=None, formats=('png',), uncertainty_labels=(
+                       'Median and 16th–84th percentiles from mass draws',
+                       'Required ratio after a −0.5 dex mass shift')):
     if not formats or set(formats) - {'png', 'pdf'}:
         raise ValueError('Figure formats must be png and/or pdf')
     destination = Path(destination) if destination is not None else root/'results/v3/selected_samples/figures'
@@ -86,8 +88,8 @@ def render_figures(root=ROOT, destination=None, *, growth_highlights=None,
         lower = offset.loc[offset.mass_offset_dex.eq(-.5)].set_index('physical_object_id')
         y=np.arange(len(g))
         mid=g.required_fedd_seed1e2_p50.to_numpy()
-        ax.errorbar(mid,y,xerr=np.array([mid-g.required_fedd_seed1e2_p16,g.required_fedd_seed1e2_p84-mid]),fmt='o',color=PRIMARY,capsize=3,label='Reported-error median and 16th--84th interval')
-        ax.scatter(lower.loc[g.physical_object_id,'required_fedd'],y,marker='D',color=SECONDARY,s=28,label='Central-mass value after -0.5 dex mass shift')
+        ax.errorbar(mid,y,xerr=np.array([mid-g.required_fedd_seed1e2_p16,g.required_fedd_seed1e2_p84-mid]),fmt='o',color=PRIMARY,capsize=3,label=uncertainty_labels[0])
+        ax.scatter(lower.loc[g.physical_object_id,'required_fedd'],y,marker='D',color=SECONDARY,s=28,label=uncertainty_labels[1])
         ax.set_yticks(y,g.object_id,fontsize=15);ax.invert_yaxis()
         ax.axvline(1,color='#555',ls='--',lw=1)
         ax.set(xlabel=r'Required $\overline{f}_{\mathrm{Edd,req}}$')

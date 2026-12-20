@@ -41,22 +41,21 @@ with separate scales above and below the central value. The metadata label is
 than reconstruct source posteriors. Redshifts and scenario parameters remain
 fixed; the sampled fractions are conditional on those choices.
 
-Additional method systematics remain separate unless explicitly applied in a
-sensitivity test. ZS7's reported 0.4-dex error already includes calibration
-scatter. Source-model alternatives, such as dust corrections, are correlated
+The [sensitivity tests](../../results/v3/selected_samples/README.md#sensitivity-results)
+separate shared mass shifts from independent scatter. JADES Hα and ZS7
+already include calibration scatter in their reported errors.
+Source-model alternatives, such as dust corrections, are correlated
 interpretations of one measurement, not independent objects or posterior draws.
 
-Twelve NEXUS masses lack reported errors. Their point values are retained with
+Eleven NEXUS masses and two corrected GLASS masses lack individual errors. Their point values are retained with
 `mbh_uncertainty_mode=point_estimate_no_reported_mbh_error`; probabilities and
 uncertainty ranks are unavailable. The Monte Carlo figure shows them as open
 diamonds in a separate “No error” row.
 
 ## Samples, identities, and ranks
 
-[Catalogue eligibility](catalogue-schema.md) and
-[publication selection](../../data/publication/README.md#sample-selection) have
-different purposes. Candidate, disputed, conditional, and mass-free records remain
-available even when excluded from numerical comparisons.
+The [sample definitions](../../data/publication/README.md#sample-selection)
+distinguish catalogue eligibility, paper membership and navigation ranks.
 
 Three [identity groups](../source-notes/redshift-identity-audit.md) remain open,
 so stored object IDs are not a validated unique-object census. The publication
@@ -70,12 +69,31 @@ The [browsing score](../guides/catalogue-navigation-score.md) and follow-up
 scores use chosen weights. Comparisons require compatible mass methods and
 object classes.
 
-`A_high_central_growth_requirement` requires `growth_pressure_tier=high`,
-`primary_growth_ranking_flag=True`, and `quality_flag` set to `secure` or
-`robust`. Calibration scatter is assessed separately. Unresolved identities
-receive `identity_review_required`; their follow-up scores and ranks are blank.
-
 The [literature scope](literature-scope.md) defines membership and source-version
 choices. Reproduction checks establish implementation consistency; they do not
 validate mass estimators, resolve identities, or establish that an assumed growth
 history is physically achievable.
+
+## Follow-up priorities
+
+Objects with unresolved identities or no eligible mass have no follow-up
+score or rank. For other objects, the first matching row sets the category.
+
+| Category | Criterion | Base score |
+| --- | --- | ---: |
+| C | `edd_ratio_consistency_flag=inconsistent` | 70 |
+| A | High growth requirement, `primary_growth_ranking_flag=True` and secure or robust quality | 90 |
+| B | Any other high growth requirement | 80 |
+| D | `uncertainty_pressure_tier=possible_high_pressure` | 60 |
+| E | Medium growth requirement and secure or robust quality | 50 |
+| F | All remaining objects | 30 |
+
+High and medium refer to `growth_pressure_tier`. Secure and robust refer
+to `quality_flag`.
+
+`Follow-up score = base score + 0.06 × browsing score + 2 × P`
+
+The [browsing score](../guides/catalogue-navigation-score.md) ranges from 0 to 100.
+`P` is the fraction of mass draws requiring an average Eddington ratio above
+one under the reference assumptions. A missing `P` adds no points. Ties favour
+higher browsing scores, then higher redshifts, then ascending `physical_object_id`.

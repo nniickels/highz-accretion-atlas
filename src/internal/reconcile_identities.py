@@ -9,10 +9,37 @@ from src.internal.compatibility.v7_core_catalogue import _build_host_systems, _b
 REGISTRY = Path(__file__).resolve().parents[2] / "data/assembly/reconciled_identity_pairs.json"
 
 
+def reviewed_halpha_matches(measurements):
+    """Check external identifications without merging or replacing catalogue rows."""
+    matches = pd.read_csv(REGISTRY.with_name("halpha_matches.csv"))
+    for match in matches.itertuples(index=False):
+        sep = angular_separation_arcsec(
+            match.ra_deg, match.dec_deg, measurements.ra_deg, measurements.dec_deg
+        )
+        dz = (measurements.redshift - match.redshift).abs()
+        candidates = measurements.loc[(sep <= 0.5) & (dz <= 0.015)]
+        if candidates.object_id.tolist() != [match.object_id]:
+            raise ValueError(f"Review the identification of {match.literature_alias}")
+        row = candidates.iloc[0]
+        distance = sep[row.name]
+        separation = "<0.01" if distance < 0.01 else f"{distance:.2f}"
+        yield dict(
+            catalogue_release=row.catalogue_release,
+            measurement_id=row.measurement_id,
+            object_id=row.object_id,
+            literature_alias=match.literature_alias,
+            literature_reference=match.literature_reference,
+            atlas_prior_candidate_count=len(candidates),
+            identity_disposition=match.identity_disposition,
+            review_basis=f"Separation {separation} arcsec, redshifts {row.redshift} and {match.redshift}",
+            review_date=match.review_date,
+        )
+
+
 def reconcile_identities(complete):
     result = {key: frame.copy() for key, frame in complete.items()}
     measurements = result["measurements"]
-    audit = []
+    audit = list(reviewed_halpha_matches(measurements.reset_index(drop=True)))
     for decision in json.loads(REGISTRY.read_text()):
         selected = []
         for role in ("preferred_measurement_id", "alternate_measurement_id"):

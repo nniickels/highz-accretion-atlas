@@ -1,5 +1,5 @@
 {
-  "scope": "Independent re-read of COSMOS-3D Table 1, NEXUS Table 1 z>=4, JADES BH table z>=4, and Seven Wonders GHZ4/GHZ7 rows; not an exhaustive audit of all 32 families.",
+  "scope": "Independent re-read of COSMOS-3D Table 1, NEXUS Table 1 z>=4, JADES BH table z>=4, and Seven Wonders GHZ4/GHZ7 rows.",
   "sources": [
     {
       "id": "cosmos",
@@ -191,174 +191,20 @@
     },
     {
       "id": "nexus",
-      "url": "https://arxiv.org/html/2505.20393v1",
-      "retrieved": "2026-09-04",
-      "retrieved_html_sha256": "0b7f39718e0106c664280088e87552a1ad04d180613440999e9db80c0ba11177",
+      "url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae3612/pdf",
+      "retrieved": "2026-12-20",
       "table_cells": [
-        [
-          "ID",
-          "R.A.",
-          "Decl.",
-          "z_{\\rm spec}",
-          "m_{\\rm F444W}",
-          "\\log\\,L_{\\rm broad}",
-          "f_{\\rm broad}",
-          "FWHM broad",
-          "Line",
-          "\\log\\,M_{\\rm BH}",
-          "Type",
-          "Selection"
-        ],
-        [
-          "",
-          "deg",
-          "deg",
-          "",
-          "AB mag",
-          "{\\rm erg\\,s^{-1}}",
-          "10^{-18}\\,{\\rm erg\\,s^{-1}\\,cm^{-2}}",
-          "km\u2009s -1",
-          "",
-          "M_{\\odot}",
-          "",
-          ""
-        ],
-        [
-          "(1)",
-          "(2)",
-          "(3)",
-          "(4)",
-          "(5)",
-          "(6)",
-          "(7)",
-          "(8)",
-          "(9)",
-          "(10)",
-          "(11)",
-          "(12)"
-        ],
-        [
-          "NX29853",
-          "268.525957",
-          "65.227706",
-          "2.866",
-          "23.60 \u00b10.01",
-          "42.61 \u00b10.07",
-          "59.47 \u00b114.09",
-          "659 \u00b1332",
-          "H \\alpha",
-          "6.49",
-          "BLAGN (LRD)",
-          "12"
-        ],
-        [
-          "NX34911",
-          "268.428710",
-          "65.203777",
-          "2.874",
-          "22.23 \u00b10.01",
-          "42.33 \u00b10.03",
-          "30.65 \u00b12.36",
-          "1064 \u00b167",
-          "He i",
-          "\\cdots",
-          "BLAGN",
-          "12"
-        ],
-        [
-          "NX7607",
-          "268.432893",
-          "65.147652",
-          "3.208",
-          "23.79 \u00b10.01",
-          "42.45 \u00b10.12",
-          "30.75 \u00b18.01",
-          "946 \u00b1219",
-          "H \\alpha",
-          "6.73",
-          "BLAGN (LRD)",
-          "2"
-        ],
-        [
-          "NX28630",
-          "268.505621",
-          "65.233145",
-          "3.462",
-          "23.40 \u00b10.01",
-          "42.90 \u00b10.05",
-          "73.56 \u00b18.43",
-          "1535 \u00b1307",
-          "H \\alpha",
-          "7.38",
-          "BLAGN (LRD)",
-          "12"
-        ],
-        [
-          "NX7168",
-          "268.483161",
-          "65.147721",
-          "3.568",
-          "21.90 \u00b10.00",
-          "42.61 \u00b10.08",
-          "34.60 \u00b16.82",
-          "1490 \u00b1406",
-          "H \\alpha",
-          "7.21",
-          "BLAGN",
-          "12"
-        ],
-        [
-          "NX7434",
-          "268.380805",
-          "65.146778",
-          "3.714",
-          "25.00 \u00b10.03",
-          "42.48 \u00b10.07",
-          "23.51 \u00b13.64",
-          "1054 \u00b1274",
-          "H \\alpha",
-          "6.84",
-          "BLAGN",
-          "12"
-        ],
-        [
-          "NX6877",
-          "268.442554",
-          "65.144320",
-          "3.932",
-          "24.04 \u00b10.01",
-          "42.83 \u00b10.08",
-          "45.61 \u00b17.78",
-          "2808 \u00b1539",
-          "H \\alpha",
-          "7.88",
-          "BLAGN (LRD*)",
-          "2"
-        ],
-        [
-          "NX4833",
-          "268.522059",
-          "65.135414",
-          "3.963",
-          "23.53 \u00b10.01",
-          "42.81 \u00b10.07",
-          "43.04 \u00b16.44",
-          "2947 \u00b1282",
-          "H \\alpha",
-          "7.92",
-          "BLAGN",
-          "12"
-        ],
         [
           "NX21958",
           "268.426066",
           "65.267830",
           "4.044",
-          "25.47 \u00b10.03",
-          "42.45 \u00b10.10",
-          "17.95 \u00b14.17",
-          "1190 \u00b1285",
-          "H \\alpha",
+          "25.47 \u00b1 0.03",
+          "42.45 \u00b1 0.10",
+          "1190 \u00b1 285",
+          "12.1",
+          "H\u03b1",
+          "\u221214",
           "6.94",
           "BLAGN (LRD)",
           "1"
@@ -368,95 +214,87 @@
           "268.541898",
           "65.138808",
           "4.423",
-          "23.67 \u00b10.01",
-          "43.17 \u00b10.02",
-          "75.90 \u00b14.33",
-          "2751 \u00b1256",
-          "H \\alpha",
+          "23.67 \u00b1 0.01",
+          "43.17 \u00b1 0.02",
+          "2751 \u00b1 256",
+          "32.6",
+          "H\u03b1",
+          "960",
           "8.03",
           "BLAGN (LRD)",
-          "12"
+          "1, 2"
         ],
         [
           "NX21246",
           "268.511349",
           "65.270607",
           "4.465",
-          "22.49 \u00b10.01",
-          "43.09 \u00b10.05",
-          "61.71 \u00b17.60",
-          "2999 \u00b1354",
-          "H \\alpha",
+          "22.49 \u00b1 0.01",
+          "43.09 \u00b1 0.05",
+          "2999 \u00b1 354",
+          "17.9",
+          "H\u03b1",
+          "195",
           "8.07",
           "BLAGN (LRD)",
-          "12"
-        ],
-        [
-          "NX15499",
-          "268.486881",
-          "65.187833",
-          "4.513",
-          "22.21 \u00b10.01",
-          "43.64 \u00b10.02",
-          "214.31 \u00b17.45",
-          "791 \u00b154",
-          "H \\alpha",
-          "7.13",
-          "BLAGN (LRD)",
-          "2"
+          "1, 2"
         ],
         [
           "NX23770",
           "268.542071",
           "65.260276",
           "4.516",
-          "23.83 \u00b10.01",
-          "42.74 \u00b10.05",
-          "26.53 \u00b13.15",
-          "1793 \u00b1296",
-          "H \\alpha",
+          "23.83 \u00b1 0.01",
+          "42.74 \u00b1 0.05",
+          "1793 \u00b1 296",
+          "15.1",
+          "H\u03b1",
+          "22",
           "7.44",
           "BLAGN",
-          "12"
+          "1, 2"
         ],
         [
           "NX23192",
           "268.522548",
           "65.262645",
           "4.522",
-          "23.43 \u00b10.01",
-          "43.48 \u00b10.02",
-          "147.26 \u00b15.47",
-          "3447 \u00b1158",
-          "H \\alpha",
+          "23.43 \u00b1 0.01",
+          "43.48 \u00b1 0.02",
+          "3447 \u00b1 158",
+          "49.8",
+          "H\u03b1",
+          "366",
           "8.37",
           "BLAGN (LRD)",
-          "12"
+          "1, 2"
         ],
         [
           "NX26913",
           "268.666877",
           "65.243642",
           "4.595",
-          "19.67 \u00b10.01",
-          "44.58 \u00b10.01",
-          "1776.81 \u00b111.86",
-          "3105 \u00b135",
-          "H \\alpha",
+          "19.67 \u00b1 0.01",
+          "44.58 \u00b1 0.01",
+          "3105 \u00b1 217.8",
+          "50.1",
+          "H\u03b1",
+          "19,067",
           "8.80",
           "BLAGN (QSO)",
-          "12"
+          "1, 2"
         ],
         [
           "NX10835",
           "268.437675",
           "65.167485",
           "4.649",
-          "25.08 \u00b10.02",
-          "43.03 \u00b10.04",
-          "48.87 \u00b14.93",
-          "2250 \u00b1472",
-          "H \\alpha",
+          "25.08 \u00b1 0.02",
+          "43.03 \u00b1 0.04",
+          "2250 \u00b1 472",
+          "18.2",
+          "H\u03b1",
+          "4",
           "7.78",
           "BLAGN (LRD)",
           "1"
@@ -466,25 +304,27 @@
           "268.520329",
           "65.246470",
           "4.823",
-          "25.33 \u00b10.03",
-          "42.61 \u00b10.08",
-          "17.10 \u00b13.17",
-          "1099 \u00b1190",
-          "H \\alpha",
+          "25.33 \u00b1 0.03",
+          "42.61 \u00b1 0.08",
+          "1099 \u00b1 190",
+          "14.0",
+          "H\u03b1",
+          "469",
           "6.94",
           "BLAGN",
-          "12"
+          "1, 2"
         ],
         [
           "NX32030",
           "268.639098",
           "65.216381",
           "5.063",
-          "25.76 \u00b10.05",
-          "42.19 \u00b10.16",
-          "5.78 \u00b12.07",
-          "652 \u00b1122",
-          "H \\alpha",
+          "25.76 \u00b1 0.05",
+          "42.19 \u00b1 0.16",
+          "652 \u00b1 122",
+          "5.9",
+          "H\u03b1",
+          "\u221211",
           "6.28",
           "BLAGN",
           "1"
@@ -494,41 +334,44 @@
           "268.472995",
           "65.174101",
           "5.066",
-          "25.26 \u00b10.02",
-          "42.42 \u00b10.13",
-          "9.81 \u00b12.55",
-          "823 \u00b1314",
-          "H \\alpha",
+          "25.26 \u00b1 0.02",
+          "42.42 \u00b1 0.13",
+          "823 \u00b1 314",
+          "8.3",
+          "H\u03b1",
+          "118",
           "6.59",
           "BLAGN (LRD)",
-          "12"
+          "1, 2"
         ],
         [
           "NX8933",
           "268.615474",
           "65.155855",
           "5.574",
-          "23.21 \u00b10.01",
-          "\\cdots",
-          "\\cdots",
-          "\\cdots",
-          "\\cdots",
-          "\\cdots",
+          "23.21 \u00b1 0.01",
+          "\u2026",
+          "\u2026",
+          "\u2026",
+          "\u2026",
+          "\u2026",
+          "\u2026",
           "BLAGN* (LRD*)",
           "3"
         ],
         [
-          "NX12143",
+          "NX12143\u2020",
           "268.428338",
           "65.173501",
           "5.864",
-          "24.44 \u00b10.01",
-          "\\cdots",
-          "\\cdots",
-          "\\cdots",
-          "\\cdots",
-          "\\cdots",
-          "BLAGN* (LRD*)",
+          "24.44 \u00b1 0.01",
+          "\u2026",
+          "\u2026",
+          "\u2026",
+          "\u2026",
+          "\u2026",
+          "\u2026",
+          "BLAGN (LRD)",
           "3"
         ],
         [
@@ -536,30 +379,33 @@
           "268.568556",
           "65.174341",
           "5.871",
-          "23.83 \u00b10.01",
-          "43.13 \u00b10.03",
-          "35.36 \u00b12.80",
-          "1673 \u00b1173",
-          "H \\alpha",
+          "23.83 \u00b1 0.01",
+          "43.13 \u00b1 0.03",
+          "1673 \u00b1 173",
+          "16.5",
+          "H\u03b1",
+          "\u221228",
           "7.56",
           "BLAGN (LRD)",
-          "12"
+          "1"
         ],
         [
           "NX7680",
           "268.393574",
           "65.147946",
           "7.006",
-          "24.93 \u00b10.02",
-          "\\cdots",
-          "\\cdots",
-          "\\cdots",
-          "\\cdots",
-          "\\cdots",
+          "24.93 \u00b1 0.02",
+          "\u2026",
+          "\u2026",
+          "\u2026",
+          "\u2026",
+          "\u2026",
+          "\u2026",
           "BLAGN* (LRD*)",
           "3"
         ]
-      ]
+      ],
+      "retrieved_pdf_sha256": "6667e15a1dbce08639056477601c8e78414ae0568f5f5124d89b450347ba50e9"
     },
     {
       "id": "jades",
@@ -4172,7 +4018,7 @@
       "key": "NX21958",
       "column": "f444w_mag",
       "expected": 25.47,
-      "source_cell": "25.47 \u00b10.03"
+      "source_cell": "25.47 \u00b1 0.03"
     },
     {
       "source": "nexus",
@@ -4181,7 +4027,7 @@
       "key": "NX21958",
       "column": "f444w_err",
       "expected": 0.03,
-      "source_cell": "25.47 \u00b10.03"
+      "source_cell": "25.47 \u00b1 0.03"
     },
     {
       "source": "nexus",
@@ -4190,7 +4036,7 @@
       "key": "NX21958",
       "column": "f444w_err",
       "expected": 0.03,
-      "source_cell": "25.47 \u00b10.03"
+      "source_cell": "25.47 \u00b1 0.03"
     },
     {
       "source": "nexus",
@@ -4199,7 +4045,7 @@
       "key": "NX21958",
       "column": "log_line_luminosity",
       "expected": 42.45,
-      "source_cell": "42.45 \u00b10.10"
+      "source_cell": "42.45 \u00b1 0.10"
     },
     {
       "source": "nexus",
@@ -4208,7 +4054,7 @@
       "key": "NX21958",
       "column": "log_line_luminosity_err_plus",
       "expected": 0.1,
-      "source_cell": "42.45 \u00b10.10"
+      "source_cell": "42.45 \u00b1 0.10"
     },
     {
       "source": "nexus",
@@ -4217,7 +4063,7 @@
       "key": "NX21958",
       "column": "log_line_luminosity_err_minus",
       "expected": 0.1,
-      "source_cell": "42.45 \u00b10.10"
+      "source_cell": "42.45 \u00b1 0.10"
     },
     {
       "source": "nexus",
@@ -4226,7 +4072,7 @@
       "key": "NX21958",
       "column": "broad_fwhm_km_s",
       "expected": 1190.0,
-      "source_cell": "1190 \u00b1285"
+      "source_cell": "1190 \u00b1 285"
     },
     {
       "source": "nexus",
@@ -4235,7 +4081,7 @@
       "key": "NX21958",
       "column": "broad_fwhm_err_plus",
       "expected": 285.0,
-      "source_cell": "1190 \u00b1285"
+      "source_cell": "1190 \u00b1 285"
     },
     {
       "source": "nexus",
@@ -4244,7 +4090,7 @@
       "key": "NX21958",
       "column": "broad_fwhm_err_minus",
       "expected": 285.0,
-      "source_cell": "1190 \u00b1285"
+      "source_cell": "1190 \u00b1 285"
     },
     {
       "source": "nexus",
@@ -4280,7 +4126,7 @@
       "key": "NX21958",
       "column": "broad_line_species",
       "expected": "Halpha",
-      "source_cell": "Table 1 line column / note"
+      "source_cell": "Table 1 line column and note"
     },
     {
       "source": "nexus",
@@ -4343,7 +4189,7 @@
       "key": "NX5732",
       "column": "f444w_mag",
       "expected": 23.67,
-      "source_cell": "23.67 \u00b10.01"
+      "source_cell": "23.67 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -4352,7 +4198,7 @@
       "key": "NX5732",
       "column": "f444w_err",
       "expected": 0.01,
-      "source_cell": "23.67 \u00b10.01"
+      "source_cell": "23.67 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -4361,7 +4207,7 @@
       "key": "NX5732",
       "column": "f444w_err",
       "expected": 0.01,
-      "source_cell": "23.67 \u00b10.01"
+      "source_cell": "23.67 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -4370,7 +4216,7 @@
       "key": "NX5732",
       "column": "log_line_luminosity",
       "expected": 43.17,
-      "source_cell": "43.17 \u00b10.02"
+      "source_cell": "43.17 \u00b1 0.02"
     },
     {
       "source": "nexus",
@@ -4379,7 +4225,7 @@
       "key": "NX5732",
       "column": "log_line_luminosity_err_plus",
       "expected": 0.02,
-      "source_cell": "43.17 \u00b10.02"
+      "source_cell": "43.17 \u00b1 0.02"
     },
     {
       "source": "nexus",
@@ -4388,7 +4234,7 @@
       "key": "NX5732",
       "column": "log_line_luminosity_err_minus",
       "expected": 0.02,
-      "source_cell": "43.17 \u00b10.02"
+      "source_cell": "43.17 \u00b1 0.02"
     },
     {
       "source": "nexus",
@@ -4397,7 +4243,7 @@
       "key": "NX5732",
       "column": "broad_fwhm_km_s",
       "expected": 2751.0,
-      "source_cell": "2751 \u00b1256"
+      "source_cell": "2751 \u00b1 256"
     },
     {
       "source": "nexus",
@@ -4406,7 +4252,7 @@
       "key": "NX5732",
       "column": "broad_fwhm_err_plus",
       "expected": 256.0,
-      "source_cell": "2751 \u00b1256"
+      "source_cell": "2751 \u00b1 256"
     },
     {
       "source": "nexus",
@@ -4415,7 +4261,7 @@
       "key": "NX5732",
       "column": "broad_fwhm_err_minus",
       "expected": 256.0,
-      "source_cell": "2751 \u00b1256"
+      "source_cell": "2751 \u00b1 256"
     },
     {
       "source": "nexus",
@@ -4451,7 +4297,7 @@
       "key": "NX5732",
       "column": "broad_line_species",
       "expected": "Halpha",
-      "source_cell": "Table 1 line column / note"
+      "source_cell": "Table 1 line column and note"
     },
     {
       "source": "nexus",
@@ -4514,7 +4360,7 @@
       "key": "NX21246",
       "column": "f444w_mag",
       "expected": 22.49,
-      "source_cell": "22.49 \u00b10.01"
+      "source_cell": "22.49 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -4523,7 +4369,7 @@
       "key": "NX21246",
       "column": "f444w_err",
       "expected": 0.01,
-      "source_cell": "22.49 \u00b10.01"
+      "source_cell": "22.49 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -4532,7 +4378,7 @@
       "key": "NX21246",
       "column": "f444w_err",
       "expected": 0.01,
-      "source_cell": "22.49 \u00b10.01"
+      "source_cell": "22.49 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -4541,7 +4387,7 @@
       "key": "NX21246",
       "column": "log_line_luminosity",
       "expected": 43.09,
-      "source_cell": "43.09 \u00b10.05"
+      "source_cell": "43.09 \u00b1 0.05"
     },
     {
       "source": "nexus",
@@ -4550,7 +4396,7 @@
       "key": "NX21246",
       "column": "log_line_luminosity_err_plus",
       "expected": 0.05,
-      "source_cell": "43.09 \u00b10.05"
+      "source_cell": "43.09 \u00b1 0.05"
     },
     {
       "source": "nexus",
@@ -4559,7 +4405,7 @@
       "key": "NX21246",
       "column": "log_line_luminosity_err_minus",
       "expected": 0.05,
-      "source_cell": "43.09 \u00b10.05"
+      "source_cell": "43.09 \u00b1 0.05"
     },
     {
       "source": "nexus",
@@ -4568,7 +4414,7 @@
       "key": "NX21246",
       "column": "broad_fwhm_km_s",
       "expected": 2999.0,
-      "source_cell": "2999 \u00b1354"
+      "source_cell": "2999 \u00b1 354"
     },
     {
       "source": "nexus",
@@ -4577,7 +4423,7 @@
       "key": "NX21246",
       "column": "broad_fwhm_err_plus",
       "expected": 354.0,
-      "source_cell": "2999 \u00b1354"
+      "source_cell": "2999 \u00b1 354"
     },
     {
       "source": "nexus",
@@ -4586,7 +4432,7 @@
       "key": "NX21246",
       "column": "broad_fwhm_err_minus",
       "expected": 354.0,
-      "source_cell": "2999 \u00b1354"
+      "source_cell": "2999 \u00b1 354"
     },
     {
       "source": "nexus",
@@ -4622,7 +4468,7 @@
       "key": "NX21246",
       "column": "broad_line_species",
       "expected": "Halpha",
-      "source_cell": "Table 1 line column / note"
+      "source_cell": "Table 1 line column and note"
     },
     {
       "source": "nexus",
@@ -4650,177 +4496,6 @@
       "column": "log_mbh_err_minus_std",
       "expected": null,
       "source_cell": "8.07"
-    },
-    {
-      "source": "nexus",
-      "path": "data/raw/zhuang25_nexus_wfss_table1_zge4.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "ra_deg",
-      "expected": 268.486881,
-      "source_cell": "268.486881"
-    },
-    {
-      "source": "nexus",
-      "path": "data/raw/zhuang25_nexus_wfss_table1_zge4.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "dec_deg",
-      "expected": 65.187833,
-      "source_cell": "65.187833"
-    },
-    {
-      "source": "nexus",
-      "path": "data/raw/zhuang25_nexus_wfss_table1_zge4.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "redshift",
-      "expected": 4.513,
-      "source_cell": "4.513"
-    },
-    {
-      "source": "nexus",
-      "path": "data/raw/zhuang25_nexus_wfss_table1_zge4.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "f444w_mag",
-      "expected": 22.21,
-      "source_cell": "22.21 \u00b10.01"
-    },
-    {
-      "source": "nexus",
-      "path": "data/raw/zhuang25_nexus_wfss_table1_zge4.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "f444w_err",
-      "expected": 0.01,
-      "source_cell": "22.21 \u00b10.01"
-    },
-    {
-      "source": "nexus",
-      "path": "data/raw/zhuang25_nexus_wfss_table1_zge4.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "f444w_err",
-      "expected": 0.01,
-      "source_cell": "22.21 \u00b10.01"
-    },
-    {
-      "source": "nexus",
-      "path": "data/raw/zhuang25_nexus_wfss_table1_zge4.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "log_line_luminosity",
-      "expected": 43.64,
-      "source_cell": "43.64 \u00b10.02"
-    },
-    {
-      "source": "nexus",
-      "path": "data/raw/zhuang25_nexus_wfss_table1_zge4.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "log_line_luminosity_err_plus",
-      "expected": 0.02,
-      "source_cell": "43.64 \u00b10.02"
-    },
-    {
-      "source": "nexus",
-      "path": "data/raw/zhuang25_nexus_wfss_table1_zge4.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "log_line_luminosity_err_minus",
-      "expected": 0.02,
-      "source_cell": "43.64 \u00b10.02"
-    },
-    {
-      "source": "nexus",
-      "path": "data/raw/zhuang25_nexus_wfss_table1_zge4.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "broad_fwhm_km_s",
-      "expected": 791.0,
-      "source_cell": "791 \u00b154"
-    },
-    {
-      "source": "nexus",
-      "path": "data/raw/zhuang25_nexus_wfss_table1_zge4.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "broad_fwhm_err_plus",
-      "expected": 54.0,
-      "source_cell": "791 \u00b154"
-    },
-    {
-      "source": "nexus",
-      "path": "data/raw/zhuang25_nexus_wfss_table1_zge4.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "broad_fwhm_err_minus",
-      "expected": 54.0,
-      "source_cell": "791 \u00b154"
-    },
-    {
-      "source": "nexus",
-      "path": "data/raw/zhuang25_nexus_wfss_table1_zge4.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "log_mbh_msun",
-      "expected": 7.13,
-      "source_cell": "7.13"
-    },
-    {
-      "source": "nexus",
-      "path": "data/raw/zhuang25_nexus_wfss_table1_zge4.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "log_mbh_err_plus",
-      "expected": null,
-      "source_cell": "7.13"
-    },
-    {
-      "source": "nexus",
-      "path": "data/raw/zhuang25_nexus_wfss_table1_zge4.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "log_mbh_err_minus",
-      "expected": null,
-      "source_cell": "7.13"
-    },
-    {
-      "source": "nexus",
-      "path": "data/raw/zhuang25_nexus_wfss_table1_zge4.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "broad_line_species",
-      "expected": "Halpha",
-      "source_cell": "Table 1 line column / note"
-    },
-    {
-      "source": "nexus",
-      "path": "data/processed/v3/v3_accreting_measurements.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "log_mbh_msun_std",
-      "expected": 7.13,
-      "source_cell": "7.13"
-    },
-    {
-      "source": "nexus",
-      "path": "data/processed/v3/v3_accreting_measurements.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "log_mbh_err_plus_std",
-      "expected": null,
-      "source_cell": "7.13"
-    },
-    {
-      "source": "nexus",
-      "path": "data/processed/v3/v3_accreting_measurements.csv",
-      "key_column": "object_id",
-      "key": "NX15499",
-      "column": "log_mbh_err_minus_std",
-      "expected": null,
-      "source_cell": "7.13"
     },
     {
       "source": "nexus",
@@ -4856,7 +4531,7 @@
       "key": "NX23770",
       "column": "f444w_mag",
       "expected": 23.83,
-      "source_cell": "23.83 \u00b10.01"
+      "source_cell": "23.83 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -4865,7 +4540,7 @@
       "key": "NX23770",
       "column": "f444w_err",
       "expected": 0.01,
-      "source_cell": "23.83 \u00b10.01"
+      "source_cell": "23.83 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -4874,7 +4549,7 @@
       "key": "NX23770",
       "column": "f444w_err",
       "expected": 0.01,
-      "source_cell": "23.83 \u00b10.01"
+      "source_cell": "23.83 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -4883,7 +4558,7 @@
       "key": "NX23770",
       "column": "log_line_luminosity",
       "expected": 42.74,
-      "source_cell": "42.74 \u00b10.05"
+      "source_cell": "42.74 \u00b1 0.05"
     },
     {
       "source": "nexus",
@@ -4892,7 +4567,7 @@
       "key": "NX23770",
       "column": "log_line_luminosity_err_plus",
       "expected": 0.05,
-      "source_cell": "42.74 \u00b10.05"
+      "source_cell": "42.74 \u00b1 0.05"
     },
     {
       "source": "nexus",
@@ -4901,7 +4576,7 @@
       "key": "NX23770",
       "column": "log_line_luminosity_err_minus",
       "expected": 0.05,
-      "source_cell": "42.74 \u00b10.05"
+      "source_cell": "42.74 \u00b1 0.05"
     },
     {
       "source": "nexus",
@@ -4910,7 +4585,7 @@
       "key": "NX23770",
       "column": "broad_fwhm_km_s",
       "expected": 1793.0,
-      "source_cell": "1793 \u00b1296"
+      "source_cell": "1793 \u00b1 296"
     },
     {
       "source": "nexus",
@@ -4919,7 +4594,7 @@
       "key": "NX23770",
       "column": "broad_fwhm_err_plus",
       "expected": 296.0,
-      "source_cell": "1793 \u00b1296"
+      "source_cell": "1793 \u00b1 296"
     },
     {
       "source": "nexus",
@@ -4928,7 +4603,7 @@
       "key": "NX23770",
       "column": "broad_fwhm_err_minus",
       "expected": 296.0,
-      "source_cell": "1793 \u00b1296"
+      "source_cell": "1793 \u00b1 296"
     },
     {
       "source": "nexus",
@@ -4964,7 +4639,7 @@
       "key": "NX23770",
       "column": "broad_line_species",
       "expected": "Halpha",
-      "source_cell": "Table 1 line column / note"
+      "source_cell": "Table 1 line column and note"
     },
     {
       "source": "nexus",
@@ -5027,7 +4702,7 @@
       "key": "NX23192",
       "column": "f444w_mag",
       "expected": 23.43,
-      "source_cell": "23.43 \u00b10.01"
+      "source_cell": "23.43 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -5036,7 +4711,7 @@
       "key": "NX23192",
       "column": "f444w_err",
       "expected": 0.01,
-      "source_cell": "23.43 \u00b10.01"
+      "source_cell": "23.43 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -5045,7 +4720,7 @@
       "key": "NX23192",
       "column": "f444w_err",
       "expected": 0.01,
-      "source_cell": "23.43 \u00b10.01"
+      "source_cell": "23.43 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -5054,7 +4729,7 @@
       "key": "NX23192",
       "column": "log_line_luminosity",
       "expected": 43.48,
-      "source_cell": "43.48 \u00b10.02"
+      "source_cell": "43.48 \u00b1 0.02"
     },
     {
       "source": "nexus",
@@ -5063,7 +4738,7 @@
       "key": "NX23192",
       "column": "log_line_luminosity_err_plus",
       "expected": 0.02,
-      "source_cell": "43.48 \u00b10.02"
+      "source_cell": "43.48 \u00b1 0.02"
     },
     {
       "source": "nexus",
@@ -5072,7 +4747,7 @@
       "key": "NX23192",
       "column": "log_line_luminosity_err_minus",
       "expected": 0.02,
-      "source_cell": "43.48 \u00b10.02"
+      "source_cell": "43.48 \u00b1 0.02"
     },
     {
       "source": "nexus",
@@ -5081,7 +4756,7 @@
       "key": "NX23192",
       "column": "broad_fwhm_km_s",
       "expected": 3447.0,
-      "source_cell": "3447 \u00b1158"
+      "source_cell": "3447 \u00b1 158"
     },
     {
       "source": "nexus",
@@ -5090,7 +4765,7 @@
       "key": "NX23192",
       "column": "broad_fwhm_err_plus",
       "expected": 158.0,
-      "source_cell": "3447 \u00b1158"
+      "source_cell": "3447 \u00b1 158"
     },
     {
       "source": "nexus",
@@ -5099,7 +4774,7 @@
       "key": "NX23192",
       "column": "broad_fwhm_err_minus",
       "expected": 158.0,
-      "source_cell": "3447 \u00b1158"
+      "source_cell": "3447 \u00b1 158"
     },
     {
       "source": "nexus",
@@ -5135,7 +4810,7 @@
       "key": "NX23192",
       "column": "broad_line_species",
       "expected": "Halpha",
-      "source_cell": "Table 1 line column / note"
+      "source_cell": "Table 1 line column and note"
     },
     {
       "source": "nexus",
@@ -5198,7 +4873,7 @@
       "key": "NX26913",
       "column": "f444w_mag",
       "expected": 19.67,
-      "source_cell": "19.67 \u00b10.01"
+      "source_cell": "19.67 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -5207,7 +4882,7 @@
       "key": "NX26913",
       "column": "f444w_err",
       "expected": 0.01,
-      "source_cell": "19.67 \u00b10.01"
+      "source_cell": "19.67 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -5216,7 +4891,7 @@
       "key": "NX26913",
       "column": "f444w_err",
       "expected": 0.01,
-      "source_cell": "19.67 \u00b10.01"
+      "source_cell": "19.67 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -5225,7 +4900,7 @@
       "key": "NX26913",
       "column": "log_line_luminosity",
       "expected": 44.58,
-      "source_cell": "44.58 \u00b10.01"
+      "source_cell": "44.58 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -5234,7 +4909,7 @@
       "key": "NX26913",
       "column": "log_line_luminosity_err_plus",
       "expected": 0.01,
-      "source_cell": "44.58 \u00b10.01"
+      "source_cell": "44.58 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -5243,7 +4918,7 @@
       "key": "NX26913",
       "column": "log_line_luminosity_err_minus",
       "expected": 0.01,
-      "source_cell": "44.58 \u00b10.01"
+      "source_cell": "44.58 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -5252,7 +4927,7 @@
       "key": "NX26913",
       "column": "broad_fwhm_km_s",
       "expected": 3105.0,
-      "source_cell": "3105 \u00b135"
+      "source_cell": "3105 \u00b1 217.8"
     },
     {
       "source": "nexus",
@@ -5260,8 +4935,8 @@
       "key_column": "object_id",
       "key": "NX26913",
       "column": "broad_fwhm_err_plus",
-      "expected": 35.0,
-      "source_cell": "3105 \u00b135"
+      "expected": 217.8,
+      "source_cell": "3105 \u00b1 217.8"
     },
     {
       "source": "nexus",
@@ -5269,8 +4944,8 @@
       "key_column": "object_id",
       "key": "NX26913",
       "column": "broad_fwhm_err_minus",
-      "expected": 35.0,
-      "source_cell": "3105 \u00b135"
+      "expected": 217.8,
+      "source_cell": "3105 \u00b1 217.8"
     },
     {
       "source": "nexus",
@@ -5306,7 +4981,7 @@
       "key": "NX26913",
       "column": "broad_line_species",
       "expected": "Halpha",
-      "source_cell": "Table 1 line column / note"
+      "source_cell": "Table 1 line column and note"
     },
     {
       "source": "nexus",
@@ -5369,7 +5044,7 @@
       "key": "NX10835",
       "column": "f444w_mag",
       "expected": 25.08,
-      "source_cell": "25.08 \u00b10.02"
+      "source_cell": "25.08 \u00b1 0.02"
     },
     {
       "source": "nexus",
@@ -5378,7 +5053,7 @@
       "key": "NX10835",
       "column": "f444w_err",
       "expected": 0.02,
-      "source_cell": "25.08 \u00b10.02"
+      "source_cell": "25.08 \u00b1 0.02"
     },
     {
       "source": "nexus",
@@ -5387,7 +5062,7 @@
       "key": "NX10835",
       "column": "f444w_err",
       "expected": 0.02,
-      "source_cell": "25.08 \u00b10.02"
+      "source_cell": "25.08 \u00b1 0.02"
     },
     {
       "source": "nexus",
@@ -5396,7 +5071,7 @@
       "key": "NX10835",
       "column": "log_line_luminosity",
       "expected": 43.03,
-      "source_cell": "43.03 \u00b10.04"
+      "source_cell": "43.03 \u00b1 0.04"
     },
     {
       "source": "nexus",
@@ -5405,7 +5080,7 @@
       "key": "NX10835",
       "column": "log_line_luminosity_err_plus",
       "expected": 0.04,
-      "source_cell": "43.03 \u00b10.04"
+      "source_cell": "43.03 \u00b1 0.04"
     },
     {
       "source": "nexus",
@@ -5414,7 +5089,7 @@
       "key": "NX10835",
       "column": "log_line_luminosity_err_minus",
       "expected": 0.04,
-      "source_cell": "43.03 \u00b10.04"
+      "source_cell": "43.03 \u00b1 0.04"
     },
     {
       "source": "nexus",
@@ -5423,7 +5098,7 @@
       "key": "NX10835",
       "column": "broad_fwhm_km_s",
       "expected": 2250.0,
-      "source_cell": "2250 \u00b1472"
+      "source_cell": "2250 \u00b1 472"
     },
     {
       "source": "nexus",
@@ -5432,7 +5107,7 @@
       "key": "NX10835",
       "column": "broad_fwhm_err_plus",
       "expected": 472.0,
-      "source_cell": "2250 \u00b1472"
+      "source_cell": "2250 \u00b1 472"
     },
     {
       "source": "nexus",
@@ -5441,7 +5116,7 @@
       "key": "NX10835",
       "column": "broad_fwhm_err_minus",
       "expected": 472.0,
-      "source_cell": "2250 \u00b1472"
+      "source_cell": "2250 \u00b1 472"
     },
     {
       "source": "nexus",
@@ -5477,7 +5152,7 @@
       "key": "NX10835",
       "column": "broad_line_species",
       "expected": "Halpha",
-      "source_cell": "Table 1 line column / note"
+      "source_cell": "Table 1 line column and note"
     },
     {
       "source": "nexus",
@@ -5540,7 +5215,7 @@
       "key": "NX26545",
       "column": "f444w_mag",
       "expected": 25.33,
-      "source_cell": "25.33 \u00b10.03"
+      "source_cell": "25.33 \u00b1 0.03"
     },
     {
       "source": "nexus",
@@ -5549,7 +5224,7 @@
       "key": "NX26545",
       "column": "f444w_err",
       "expected": 0.03,
-      "source_cell": "25.33 \u00b10.03"
+      "source_cell": "25.33 \u00b1 0.03"
     },
     {
       "source": "nexus",
@@ -5558,7 +5233,7 @@
       "key": "NX26545",
       "column": "f444w_err",
       "expected": 0.03,
-      "source_cell": "25.33 \u00b10.03"
+      "source_cell": "25.33 \u00b1 0.03"
     },
     {
       "source": "nexus",
@@ -5567,7 +5242,7 @@
       "key": "NX26545",
       "column": "log_line_luminosity",
       "expected": 42.61,
-      "source_cell": "42.61 \u00b10.08"
+      "source_cell": "42.61 \u00b1 0.08"
     },
     {
       "source": "nexus",
@@ -5576,7 +5251,7 @@
       "key": "NX26545",
       "column": "log_line_luminosity_err_plus",
       "expected": 0.08,
-      "source_cell": "42.61 \u00b10.08"
+      "source_cell": "42.61 \u00b1 0.08"
     },
     {
       "source": "nexus",
@@ -5585,7 +5260,7 @@
       "key": "NX26545",
       "column": "log_line_luminosity_err_minus",
       "expected": 0.08,
-      "source_cell": "42.61 \u00b10.08"
+      "source_cell": "42.61 \u00b1 0.08"
     },
     {
       "source": "nexus",
@@ -5594,7 +5269,7 @@
       "key": "NX26545",
       "column": "broad_fwhm_km_s",
       "expected": 1099.0,
-      "source_cell": "1099 \u00b1190"
+      "source_cell": "1099 \u00b1 190"
     },
     {
       "source": "nexus",
@@ -5603,7 +5278,7 @@
       "key": "NX26545",
       "column": "broad_fwhm_err_plus",
       "expected": 190.0,
-      "source_cell": "1099 \u00b1190"
+      "source_cell": "1099 \u00b1 190"
     },
     {
       "source": "nexus",
@@ -5612,7 +5287,7 @@
       "key": "NX26545",
       "column": "broad_fwhm_err_minus",
       "expected": 190.0,
-      "source_cell": "1099 \u00b1190"
+      "source_cell": "1099 \u00b1 190"
     },
     {
       "source": "nexus",
@@ -5648,7 +5323,7 @@
       "key": "NX26545",
       "column": "broad_line_species",
       "expected": "Halpha",
-      "source_cell": "Table 1 line column / note"
+      "source_cell": "Table 1 line column and note"
     },
     {
       "source": "nexus",
@@ -5711,7 +5386,7 @@
       "key": "NX32030",
       "column": "f444w_mag",
       "expected": 25.76,
-      "source_cell": "25.76 \u00b10.05"
+      "source_cell": "25.76 \u00b1 0.05"
     },
     {
       "source": "nexus",
@@ -5720,7 +5395,7 @@
       "key": "NX32030",
       "column": "f444w_err",
       "expected": 0.05,
-      "source_cell": "25.76 \u00b10.05"
+      "source_cell": "25.76 \u00b1 0.05"
     },
     {
       "source": "nexus",
@@ -5729,7 +5404,7 @@
       "key": "NX32030",
       "column": "f444w_err",
       "expected": 0.05,
-      "source_cell": "25.76 \u00b10.05"
+      "source_cell": "25.76 \u00b1 0.05"
     },
     {
       "source": "nexus",
@@ -5738,7 +5413,7 @@
       "key": "NX32030",
       "column": "log_line_luminosity",
       "expected": 42.19,
-      "source_cell": "42.19 \u00b10.16"
+      "source_cell": "42.19 \u00b1 0.16"
     },
     {
       "source": "nexus",
@@ -5747,7 +5422,7 @@
       "key": "NX32030",
       "column": "log_line_luminosity_err_plus",
       "expected": 0.16,
-      "source_cell": "42.19 \u00b10.16"
+      "source_cell": "42.19 \u00b1 0.16"
     },
     {
       "source": "nexus",
@@ -5756,7 +5431,7 @@
       "key": "NX32030",
       "column": "log_line_luminosity_err_minus",
       "expected": 0.16,
-      "source_cell": "42.19 \u00b10.16"
+      "source_cell": "42.19 \u00b1 0.16"
     },
     {
       "source": "nexus",
@@ -5765,7 +5440,7 @@
       "key": "NX32030",
       "column": "broad_fwhm_km_s",
       "expected": 652.0,
-      "source_cell": "652 \u00b1122"
+      "source_cell": "652 \u00b1 122"
     },
     {
       "source": "nexus",
@@ -5774,7 +5449,7 @@
       "key": "NX32030",
       "column": "broad_fwhm_err_plus",
       "expected": 122.0,
-      "source_cell": "652 \u00b1122"
+      "source_cell": "652 \u00b1 122"
     },
     {
       "source": "nexus",
@@ -5783,7 +5458,7 @@
       "key": "NX32030",
       "column": "broad_fwhm_err_minus",
       "expected": 122.0,
-      "source_cell": "652 \u00b1122"
+      "source_cell": "652 \u00b1 122"
     },
     {
       "source": "nexus",
@@ -5819,7 +5494,7 @@
       "key": "NX32030",
       "column": "broad_line_species",
       "expected": "Halpha",
-      "source_cell": "Table 1 line column / note"
+      "source_cell": "Table 1 line column and note"
     },
     {
       "source": "nexus",
@@ -5882,7 +5557,7 @@
       "key": "NX12300",
       "column": "f444w_mag",
       "expected": 25.26,
-      "source_cell": "25.26 \u00b10.02"
+      "source_cell": "25.26 \u00b1 0.02"
     },
     {
       "source": "nexus",
@@ -5891,7 +5566,7 @@
       "key": "NX12300",
       "column": "f444w_err",
       "expected": 0.02,
-      "source_cell": "25.26 \u00b10.02"
+      "source_cell": "25.26 \u00b1 0.02"
     },
     {
       "source": "nexus",
@@ -5900,7 +5575,7 @@
       "key": "NX12300",
       "column": "f444w_err",
       "expected": 0.02,
-      "source_cell": "25.26 \u00b10.02"
+      "source_cell": "25.26 \u00b1 0.02"
     },
     {
       "source": "nexus",
@@ -5909,7 +5584,7 @@
       "key": "NX12300",
       "column": "log_line_luminosity",
       "expected": 42.42,
-      "source_cell": "42.42 \u00b10.13"
+      "source_cell": "42.42 \u00b1 0.13"
     },
     {
       "source": "nexus",
@@ -5918,7 +5593,7 @@
       "key": "NX12300",
       "column": "log_line_luminosity_err_plus",
       "expected": 0.13,
-      "source_cell": "42.42 \u00b10.13"
+      "source_cell": "42.42 \u00b1 0.13"
     },
     {
       "source": "nexus",
@@ -5927,7 +5602,7 @@
       "key": "NX12300",
       "column": "log_line_luminosity_err_minus",
       "expected": 0.13,
-      "source_cell": "42.42 \u00b10.13"
+      "source_cell": "42.42 \u00b1 0.13"
     },
     {
       "source": "nexus",
@@ -5936,7 +5611,7 @@
       "key": "NX12300",
       "column": "broad_fwhm_km_s",
       "expected": 823.0,
-      "source_cell": "823 \u00b1314"
+      "source_cell": "823 \u00b1 314"
     },
     {
       "source": "nexus",
@@ -5945,7 +5620,7 @@
       "key": "NX12300",
       "column": "broad_fwhm_err_plus",
       "expected": 314.0,
-      "source_cell": "823 \u00b1314"
+      "source_cell": "823 \u00b1 314"
     },
     {
       "source": "nexus",
@@ -5954,7 +5629,7 @@
       "key": "NX12300",
       "column": "broad_fwhm_err_minus",
       "expected": 314.0,
-      "source_cell": "823 \u00b1314"
+      "source_cell": "823 \u00b1 314"
     },
     {
       "source": "nexus",
@@ -5990,7 +5665,7 @@
       "key": "NX12300",
       "column": "broad_line_species",
       "expected": "Halpha",
-      "source_cell": "Table 1 line column / note"
+      "source_cell": "Table 1 line column and note"
     },
     {
       "source": "nexus",
@@ -6053,7 +5728,7 @@
       "key": "NX8933",
       "column": "f444w_mag",
       "expected": 23.21,
-      "source_cell": "23.21 \u00b10.01"
+      "source_cell": "23.21 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -6062,7 +5737,7 @@
       "key": "NX8933",
       "column": "f444w_err",
       "expected": 0.01,
-      "source_cell": "23.21 \u00b10.01"
+      "source_cell": "23.21 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -6071,7 +5746,7 @@
       "key": "NX8933",
       "column": "f444w_err",
       "expected": 0.01,
-      "source_cell": "23.21 \u00b10.01"
+      "source_cell": "23.21 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -6080,7 +5755,7 @@
       "key": "NX8933",
       "column": "log_line_luminosity",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6089,7 +5764,7 @@
       "key": "NX8933",
       "column": "log_line_luminosity_err_plus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6098,7 +5773,7 @@
       "key": "NX8933",
       "column": "log_line_luminosity_err_minus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6107,7 +5782,7 @@
       "key": "NX8933",
       "column": "broad_fwhm_km_s",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6116,7 +5791,7 @@
       "key": "NX8933",
       "column": "broad_fwhm_err_plus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6125,7 +5800,7 @@
       "key": "NX8933",
       "column": "broad_fwhm_err_minus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6134,7 +5809,7 @@
       "key": "NX8933",
       "column": "log_mbh_msun",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6143,7 +5818,7 @@
       "key": "NX8933",
       "column": "log_mbh_err_plus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6152,7 +5827,7 @@
       "key": "NX8933",
       "column": "log_mbh_err_minus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6161,7 +5836,7 @@
       "key": "NX8933",
       "column": "broad_line_species",
       "expected": null,
-      "source_cell": "Table 1 line column / note"
+      "source_cell": "Table 1 line column and note"
     },
     {
       "source": "nexus",
@@ -6170,7 +5845,7 @@
       "key": "NX8933",
       "column": "log_mbh_msun_std",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6179,7 +5854,7 @@
       "key": "NX8933",
       "column": "log_mbh_err_plus_std",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6188,7 +5863,7 @@
       "key": "NX8933",
       "column": "log_mbh_err_minus_std",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6224,7 +5899,7 @@
       "key": "NX12143",
       "column": "f444w_mag",
       "expected": 24.44,
-      "source_cell": "24.44 \u00b10.01"
+      "source_cell": "24.44 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -6233,7 +5908,7 @@
       "key": "NX12143",
       "column": "f444w_err",
       "expected": 0.01,
-      "source_cell": "24.44 \u00b10.01"
+      "source_cell": "24.44 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -6242,7 +5917,7 @@
       "key": "NX12143",
       "column": "f444w_err",
       "expected": 0.01,
-      "source_cell": "24.44 \u00b10.01"
+      "source_cell": "24.44 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -6251,7 +5926,7 @@
       "key": "NX12143",
       "column": "log_line_luminosity",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6260,7 +5935,7 @@
       "key": "NX12143",
       "column": "log_line_luminosity_err_plus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6269,7 +5944,7 @@
       "key": "NX12143",
       "column": "log_line_luminosity_err_minus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6278,7 +5953,7 @@
       "key": "NX12143",
       "column": "broad_fwhm_km_s",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6287,7 +5962,7 @@
       "key": "NX12143",
       "column": "broad_fwhm_err_plus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6296,7 +5971,7 @@
       "key": "NX12143",
       "column": "broad_fwhm_err_minus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6305,7 +5980,7 @@
       "key": "NX12143",
       "column": "log_mbh_msun",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6314,7 +5989,7 @@
       "key": "NX12143",
       "column": "log_mbh_err_plus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6323,7 +5998,7 @@
       "key": "NX12143",
       "column": "log_mbh_err_minus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6331,8 +6006,8 @@
       "key_column": "object_id",
       "key": "NX12143",
       "column": "broad_line_species",
-      "expected": null,
-      "source_cell": "Table 1 line column / note"
+      "expected": "Halpha",
+      "source_cell": "Table 1 line column and note"
     },
     {
       "source": "nexus",
@@ -6341,7 +6016,7 @@
       "key": "NX12143",
       "column": "log_mbh_msun_std",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6350,7 +6025,7 @@
       "key": "NX12143",
       "column": "log_mbh_err_plus_std",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6359,7 +6034,7 @@
       "key": "NX12143",
       "column": "log_mbh_err_minus_std",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6395,7 +6070,7 @@
       "key": "NX12349",
       "column": "f444w_mag",
       "expected": 23.83,
-      "source_cell": "23.83 \u00b10.01"
+      "source_cell": "23.83 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -6404,7 +6079,7 @@
       "key": "NX12349",
       "column": "f444w_err",
       "expected": 0.01,
-      "source_cell": "23.83 \u00b10.01"
+      "source_cell": "23.83 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -6413,7 +6088,7 @@
       "key": "NX12349",
       "column": "f444w_err",
       "expected": 0.01,
-      "source_cell": "23.83 \u00b10.01"
+      "source_cell": "23.83 \u00b1 0.01"
     },
     {
       "source": "nexus",
@@ -6422,7 +6097,7 @@
       "key": "NX12349",
       "column": "log_line_luminosity",
       "expected": 43.13,
-      "source_cell": "43.13 \u00b10.03"
+      "source_cell": "43.13 \u00b1 0.03"
     },
     {
       "source": "nexus",
@@ -6431,7 +6106,7 @@
       "key": "NX12349",
       "column": "log_line_luminosity_err_plus",
       "expected": 0.03,
-      "source_cell": "43.13 \u00b10.03"
+      "source_cell": "43.13 \u00b1 0.03"
     },
     {
       "source": "nexus",
@@ -6440,7 +6115,7 @@
       "key": "NX12349",
       "column": "log_line_luminosity_err_minus",
       "expected": 0.03,
-      "source_cell": "43.13 \u00b10.03"
+      "source_cell": "43.13 \u00b1 0.03"
     },
     {
       "source": "nexus",
@@ -6449,7 +6124,7 @@
       "key": "NX12349",
       "column": "broad_fwhm_km_s",
       "expected": 1673.0,
-      "source_cell": "1673 \u00b1173"
+      "source_cell": "1673 \u00b1 173"
     },
     {
       "source": "nexus",
@@ -6458,7 +6133,7 @@
       "key": "NX12349",
       "column": "broad_fwhm_err_plus",
       "expected": 173.0,
-      "source_cell": "1673 \u00b1173"
+      "source_cell": "1673 \u00b1 173"
     },
     {
       "source": "nexus",
@@ -6467,7 +6142,7 @@
       "key": "NX12349",
       "column": "broad_fwhm_err_minus",
       "expected": 173.0,
-      "source_cell": "1673 \u00b1173"
+      "source_cell": "1673 \u00b1 173"
     },
     {
       "source": "nexus",
@@ -6503,7 +6178,7 @@
       "key": "NX12349",
       "column": "broad_line_species",
       "expected": "Halpha",
-      "source_cell": "Table 1 line column / note"
+      "source_cell": "Table 1 line column and note"
     },
     {
       "source": "nexus",
@@ -6566,7 +6241,7 @@
       "key": "NX7680",
       "column": "f444w_mag",
       "expected": 24.93,
-      "source_cell": "24.93 \u00b10.02"
+      "source_cell": "24.93 \u00b1 0.02"
     },
     {
       "source": "nexus",
@@ -6575,7 +6250,7 @@
       "key": "NX7680",
       "column": "f444w_err",
       "expected": 0.02,
-      "source_cell": "24.93 \u00b10.02"
+      "source_cell": "24.93 \u00b1 0.02"
     },
     {
       "source": "nexus",
@@ -6584,7 +6259,7 @@
       "key": "NX7680",
       "column": "f444w_err",
       "expected": 0.02,
-      "source_cell": "24.93 \u00b10.02"
+      "source_cell": "24.93 \u00b1 0.02"
     },
     {
       "source": "nexus",
@@ -6593,7 +6268,7 @@
       "key": "NX7680",
       "column": "log_line_luminosity",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6602,7 +6277,7 @@
       "key": "NX7680",
       "column": "log_line_luminosity_err_plus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6611,7 +6286,7 @@
       "key": "NX7680",
       "column": "log_line_luminosity_err_minus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6620,7 +6295,7 @@
       "key": "NX7680",
       "column": "broad_fwhm_km_s",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6629,7 +6304,7 @@
       "key": "NX7680",
       "column": "broad_fwhm_err_plus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6638,7 +6313,7 @@
       "key": "NX7680",
       "column": "broad_fwhm_err_minus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6647,7 +6322,7 @@
       "key": "NX7680",
       "column": "log_mbh_msun",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6656,7 +6331,7 @@
       "key": "NX7680",
       "column": "log_mbh_err_plus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6665,7 +6340,7 @@
       "key": "NX7680",
       "column": "log_mbh_err_minus",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6674,7 +6349,7 @@
       "key": "NX7680",
       "column": "broad_line_species",
       "expected": null,
-      "source_cell": "Table 1 line column / note"
+      "source_cell": "Table 1 line column and note"
     },
     {
       "source": "nexus",
@@ -6683,7 +6358,7 @@
       "key": "NX7680",
       "column": "log_mbh_msun_std",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6692,7 +6367,7 @@
       "key": "NX7680",
       "column": "log_mbh_err_plus_std",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "nexus",
@@ -6701,7 +6376,7 @@
       "key": "NX7680",
       "column": "log_mbh_err_minus_std",
       "expected": null,
-      "source_cell": "\\cdots"
+      "source_cell": "\u2026"
     },
     {
       "source": "jades",

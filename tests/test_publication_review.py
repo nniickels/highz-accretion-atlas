@@ -12,9 +12,9 @@ class PublicationReviewTests(unittest.TestCase):
 
     def test_complete_tail_and_named_offset_survivors(self):
         tail = self.outputs['target_robustness']
-        self.assertEqual(len(tail), 11)
+        self.assertEqual(len(tail), 10)
         self.assertTrue(tail.required_fedd.gt(1).all())
-        self.assertEqual(int(tail.probability_gt_1.ge(.95).sum()), 8)
+        self.assertEqual(int(tail.probability_gt_1.ge(.95).sum()), 7)
         self.assertEqual(set(tail.loc[tail.p_minus05.ge(.95), 'object_id']),
                          {'CAPERS-LRD-z9','CANUCS-LRD-z8.6','UNCOVER-20466','COSMOS3D-13852','RUBIES-EGS-55604'})
         cosmos = tail.set_index('object_id').loc['COSMOS3D-13852']
@@ -23,9 +23,33 @@ class PublicationReviewTests(unittest.TestCase):
 
     def test_source_counts_use_measurements_and_preferred_objects_separately(self):
         sources = self.outputs['source_inventory']
-        self.assertEqual(sources.source_key.nunique(), 37)
+        self.assertEqual(sources.source_key.nunique(), 40)
         self.assertEqual(sources[['n_measurements','n_growth_eligible_measurements',
-                                 'n_publication_primary_preferred']].sum().tolist(), [355,248,223])
+                                 'n_publication_primary_preferred']].sum().tolist(), [365,258,231])
+
+    def test_rubies_alternative_masses(self):
+        table = self.outputs['alternative_virial_masses']
+        rows = table.loc[table.object_id.eq('RUBIES-EGS-55604')]
+        self.assertEqual(len(rows), 6)
+        shifted = rows.loc[rows.mass_offset_dex.eq(-.5)].sort_values('log_mass')
+        self.assertEqual(shifted.log_mass.tolist(), [7.84, 8.36, 9.31])
+        self.assertEqual(shifted.primary_ge_095.tolist(), [4, 4, 5])
+        self.assertTrue(rows.loc[rows.mass_offset_dex.eq(0)].primary_ge_095.eq(7).all())
+        np.testing.assert_allclose(shifted.required_fedd, [.925311, 1.015788, 1.180464], atol=1e-6)
+        np.testing.assert_allclose(shifted.probability_gt_1, [0, .818805, 1], atol=1e-6)
+        self.assertEqual(shifted.iloc[0].err_minus_dex, .006)
+        self.assertEqual(shifted.iloc[0].err_plus_dex, .0053)
+
+    def test_uncover_published_alternatives(self):
+        table = self.outputs['alternative_virial_masses']
+        table = table.loc[table.object_id.eq('UNCOVER-20466')]
+        self.assertEqual(len(table), 6)
+        shifted = table.loc[table.mass_offset_dex.eq(-.5)].sort_values('log_mass')
+        self.assertEqual(shifted.log_mass.tolist(), [7.45, 7.57, 7.58])
+        self.assertTrue(shifted.sigma_dex.eq(.40).all())
+        np.testing.assert_allclose(shifted.probability_gt_1, [.960217, .979974, .981155], atol=1e-6)
+        tail = self.outputs['target_robustness']
+        self.assertEqual(tail.object_id.eq('UNCOVER-20466').sum(), 1)
 
     def test_external_mass_is_borderline_and_does_not_change_membership(self):
         external = self.outputs['external_direct_mass_comparison'].set_index('comparison')
@@ -41,7 +65,7 @@ class PublicationReviewTests(unittest.TestCase):
         # Affine propagation in log mass gives identical normalized intervals.
         self.assertAlmostEqual((new.p84-new.p16)/(old.p84-old.p16), .3/.2)
         selection = self.outputs['publication_object_selection']
-        self.assertEqual(int(selection.publication_primary_flag.sum()), 223)
+        self.assertEqual(int(selection.publication_primary_flag.sum()), 231)
         self.assertEqual(len(selection.loc[selection.object_id.eq('A2744-QSO1')]), 1)
 
     def test_matched_comparison_separates_measurement_and_clock_changes(self):

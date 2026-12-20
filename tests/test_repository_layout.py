@@ -33,7 +33,7 @@ class RepositoryLayoutTests(unittest.TestCase):
         folder = ROOT / 'results/v3/selected_samples'
         outputs = {p for part in ('tables', 'figures')
                    for p in (folder / part).iterdir() if p.suffix in {'.csv', '.png'}}
-        self.assertEqual(len(outputs), 19)
+        self.assertEqual(len(outputs), 23)
         self.assertFalse((ROOT / 'results/for_manuscript').exists())
         self.assertTrue(outputs <= set(canonical_artifacts('v3')))
         generated = artifact_paths(ROOT)
@@ -82,7 +82,7 @@ class RepositoryLayoutTests(unittest.TestCase):
         self.assertEqual(unexpected, [])
 
     def test_complete_axis_named_parameter_maps(self) -> None:
-        expected = {"v1": (23, 23), "v2": (192, 215), "v3": (26, 241)}
+        expected = {"v1": (23, 23), "v2": (203, 226), "v3": (25, 251)}
         for version, (fedd_count, seed_count) in expected.items():
             parameter_maps = ROOT / "results" / version / "parameter_maps"
             self.assertEqual(
@@ -102,7 +102,7 @@ class RepositoryLayoutTests(unittest.TestCase):
             self.assertFalse((ROOT / "results" / version / "gallery").exists(), version)
 
     def test_followup_and_source_caveat_products(self) -> None:
-        expected_objects = {"v1": 23, "v2": 215, "v3": 343}
+        expected_objects = {"v1": 23, "v2": 226, "v3": 353}
         for version, count in expected_objects.items():
             tables = ROOT / "results" / version / "tables"
             followup = pd.read_csv(tables / f"{version}_followup_priority.csv")

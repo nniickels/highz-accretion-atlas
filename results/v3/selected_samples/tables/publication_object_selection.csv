@@ -12,7 +12,7 @@ HZA-CAPERS-LRD-Z9,CAPERSLRDz9_taylor25,CAPERS-LRD-z9,True,True,,False,False,,Tru
 HZA-CEERS-00717,CEERS00717_harikane23,CEERS-00717,True,True,,False,False,,True,True
 HZA-CEERS-01236,CEERS01236_harikane23,CEERS-01236,True,True,,False,False,,True,True
 HZA-CEERS-01665,CEERS01665_harikane23,CEERS-01665,True,True,,False,False,,True,True
-HZA-CEERS-1019,CEERS1019_larson23,CEERS-1019,True,True,,False,False,,True,True
+HZA-CEERS-1019,CEERS1019_larson23,CEERS-1019,True,False,,False,False,,False,True
 HZA-CEERS-1025,CEERS1025_tang25,CEERS-1025,False,False,,False,False,,False,False
 HZA-CEERS-1029,CEERS1029_mazzolari24,CEERS-1029,False,False,,False,False,,False,False
 HZA-CEERS-1064,CEERS1064_mazzolari24,CEERS-1064,False,False,,False,False,,False,False
@@ -44,6 +44,7 @@ HZA-CEERS-669,CEERS669_mazzolari24,CEERS-669,False,False,,False,False,,False,Fal
 HZA-CEERS-672,CEERS672_taylor24,CEERS-672,True,True,,False,False,,True,True
 HZA-CEERS-689,CEERS689_mazzolari24,CEERS-689,False,False,,False,False,,False,False
 HZA-CEERS-746,CEERS746_taylor24,CEERS-746,True,True,,False,False,,True,True
+HZA-COS-66964,COS-66964_akins25,COS-66964,True,True,,False,False,,True,True
 HZA-COSMOS3D-12739,COSMOS3D12739_lin25,COSMOS3D-12739,True,True,,False,False,,True,True
 HZA-COSMOS3D-13852,COSMOS3D13852_lin25,COSMOS3D-13852,True,True,,False,False,,True,True
 HZA-COSMOS3D-16912,COSMOS3D16912_lin25,COSMOS3D-16912,True,True,,False,False,,True,True
@@ -95,8 +96,17 @@ HZA-GLIMPSE-46938,GLIMPSE46938_fei26,GLIMPSE-46938,True,True,,False,False,,True,
 HZA-GLIMPSE-55241,GLIMPSE55241_fei26,GLIMPSE-55241,True,True,,False,False,,True,True
 HZA-GLIMPSE-5536,GLIMPSE5536_fei26,GLIMPSE-5536,True,True,,False,False,,True,True
 HZA-GLIMPSE-7404,GLIMPSE7404_fei26,GLIMPSE-7404,True,False,,False,False,,False,True
+HZA-GN-1008411,GN-1008411_zhang26,GN-1008411,True,True,,False,False,,True,True
+HZA-GN-1008671,GN-1008671_zhang26,GN-1008671,True,True,,False,False,,True,True
 HZA-GN-102397,GN102397_meow26,GN-102397,False,False,,False,False,,False,False
+HZA-GN-1029154,GN-1029154_zhang26,GN-1029154,True,True,,False,False,,True,True
+HZA-GN-1033320,GN-1033320_zhang26,GN-1033320,True,True,,False,False,,True,True
+HZA-GN-1034620,GN-1034620_zhang26,GN-1034620,True,True,,False,False,,True,True
 HZA-GN-104946,GN104946_meow26,GN-104946,False,False,,False,False,,False,False
+HZA-GN-1085355,GN-1085355_zhang26,GN-1085355,True,True,,False,False,,True,True
+HZA-GN-1086784,GN-1086784_zhang26,GN-1086784,True,True,,False,False,,True,True
+HZA-GN-1086855,GN-1086855_zhang26,GN-1086855,True,True,,False,False,,True,True
+HZA-GN-1090549,GN-1090549_zhang26,GN-1090549,True,True,,False,False,,True,True
 HZA-GN-1093,GN1093_juodzbalis25,GN-1093,True,True,,False,False,,True,True
 HZA-GN-11419,GN11419_meow26,GN-11419,False,False,,False,False,,False,False
 HZA-GN-11836,GN11836_juodzbalis25,GN-11836,True,True,,False,False,,True,True
@@ -133,7 +143,7 @@ HZA-GS-185980,GS185980_meow26,GS-185980,False,False,,False,False,,False,False
 HZA-GS-20025526,GS20025526_tang25,GS-20025526,False,False,,False,False,,False,False
 HZA-GS-20030333,GS20030333_juodzbalis25,GS-20030333,True,True,,False,True,Individual broad-Hbeta detection is tentative; broad emission is supported by the stacked spectrum.,False,True
 HZA-GS-20057765,GS20057765_juodzbalis25,GS-20057765,True,True,,False,True,Individual broad-Hbeta detection is tentative; broad emission is supported by the stacked spectrum.,False,True
-HZA-GS-200679,GS200679_juodzbalis25,GS-200679,True,True,,False,False,,True,True
+HZA-GS-200679,GS200679_juodzbalis25,GS-200679,True,True,,False,True,The broad Halpha profile may trace an outflow. The R1000 spectrum does not cover [O III].,False,True
 HZA-GS-20329,GS20329_meow26,GS-20329,False,False,,False,False,,False,False
 HZA-GS-204851,GS204851_juodzbalis25,GS-204851,True,True,,False,False,,True,True
 HZA-GS-210600,GS210600_juodzbalis25,GS-210600,True,True,,False,False,,True,True
@@ -142,6 +152,7 @@ HZA-GS-38562,GS38562_juodzbalis25,GS-38562,True,True,,False,False,,True,True
 HZA-GS-39981,GS39981_meow26,GS-39981,False,False,,False,False,,False,False
 HZA-GS-8083,GS8083_juodzbalis25,GS-8083,True,True,baccus_gs8083,True,False,,False,False
 HZA-GS-81034,GS81034_tang25,GS-81034,False,False,,False,False,,False,False
+HZA-GS-9209,GS-9209_carnall23,GS-9209,True,True,,False,False,,True,True
 HZA-GTO-1213-3848,GTO12133848_baccus26,GTO_1213_3848,True,True,,False,False,,True,True
 HZA-GTO-1215-1472,GTO12151472_baccus26,GTO_1215_1472,True,True,,False,False,,True,True
 HZA-GTO-1215-4446,GTO12154446_baccus26,GTO_1215_4446,True,True,,False,False,,True,True
@@ -218,7 +229,6 @@ HZA-NEXUS-OBS3-5105-10835,NX10835_zhuang25,NX10835,True,True,,False,False,,True,
 HZA-NX12143,NX12143_zhuang25,NX12143,False,False,,False,False,,False,False
 HZA-NX12300,NX12300_zhuang25,NX12300,True,True,,False,False,,True,True
 HZA-NX12349,NX12349_zhuang25,NX12349,True,True,,False,False,,True,True
-HZA-NX15499,NX15499_zhuang25,NX15499,True,True,,False,False,,True,True
 HZA-NX21246,NX21246_zhuang25,NX21246,True,True,,False,False,,True,True
 HZA-NX21958,NX21958_zhuang25,NX21958,True,True,,False,False,,True,True
 HZA-NX23192,NX23192_zhuang25,NX23192,True,True,,False,False,,True,True

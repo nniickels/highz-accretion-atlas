@@ -1,0 +1,13 @@
+object_id,redshift,method,log_mass,sigma_dex,err_plus_dex,err_minus_dex,mass_offset_dex,required_fedd,probability_gt_1,primary_ge_095,source_url,locator
+UNCOVER-20466,8.5,GH05_Hbeta,7.45,0.4,0.4,0.4,0.0,1.2827410930166034,0.9986642821886843,7,https://arxiv.org/html/2509.20455v2,"Jones et al., Table 3"
+UNCOVER-20466,8.5,GH05_Hbeta,7.45,0.4,0.4,0.4,-0.5,1.1650584239325112,0.9602174521268809,5,https://arxiv.org/html/2509.20455v2,"Jones et al., Table 3"
+UNCOVER-20466,8.5,VP06_Hbeta,7.57,0.4,0.4,0.4,0.0,1.3109849335967858,0.9995220847666751,7,https://arxiv.org/html/2509.20455v2,"Jones et al., Table 3"
+UNCOVER-20466,8.5,VP06_Hbeta,7.57,0.4,0.4,0.4,-0.5,1.1933022645126934,0.9799741386702001,5,https://arxiv.org/html/2509.20455v2,"Jones et al., Table 3"
+UNCOVER-20466,8.5,VP06_5100,7.58,0.4,0.4,0.4,0.0,1.3133385869784673,0.9995629782029228,7,https://arxiv.org/html/2509.20455v2,"Jones et al., Table 3"
+UNCOVER-20466,8.5,VP06_5100,7.58,0.4,0.4,0.4,-0.5,1.1956559178943755,0.9811552230438035,5,https://arxiv.org/html/2509.20455v2,"Jones et al., Table 3"
+RUBIES-EGS-55604,6.986,Kocevski_Hbeta_dust_corrected,9.31,0.1,0.1,0.1,0.0,1.2671353783012442,1.0,7,https://arxiv.org/html/2404.03576v3,"Kocevski et al., Table 5, RUBIES-CEERS 55604"
+RUBIES-EGS-55604,6.986,Kocevski_Hbeta_dust_corrected,9.31,0.1,0.1,0.1,-0.5,1.1804640117963714,1.0,5,https://arxiv.org/html/2404.03576v3,"Kocevski et al., Table 5, RUBIES-CEERS 55604"
+RUBIES-EGS-55604,6.986,Kocevski_Hbeta_uncorrected,8.36,0.1,0.1,0.1,0.0,1.1024597819419852,0.9999999982979633,7,https://arxiv.org/html/2404.03576v3,"Kocevski et al., Table 5, RUBIES-CEERS 55604"
+RUBIES-EGS-55604,6.986,Kocevski_Hbeta_uncorrected,8.36,0.1,0.1,0.1,-0.5,1.0157884154371122,0.8188050805953829,4,https://arxiv.org/html/2404.03576v3,"Kocevski et al., Table 5, RUBIES-CEERS 55604"
+RUBIES-EGS-55604,6.9843,Baccus_Xu_Halpha,7.84,,0.0053,0.006,0.0,1.0119502213169533,1.0,7,https://doi.org/10.3847/1538-4357/ae7de7,"Baccus & Xu, Table 1, RUBIES_4233_55604"
+RUBIES-EGS-55604,6.9843,Baccus_Xu_Halpha,7.84,,0.0053,0.006,-0.5,0.9253106475740633,0.0,4,https://doi.org/10.3847/1538-4357/ae7de7,"Baccus & Xu, Table 1, RUBIES_4233_55604"

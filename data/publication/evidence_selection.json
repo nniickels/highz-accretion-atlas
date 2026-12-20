@@ -24,6 +24,12 @@
       "reason": "Individual broad-Hbeta detection is tentative; broad emission is supported by the stacked spectrum.",
       "source_url": "https://arxiv.org/html/2504.03551v2",
       "locator": "Section 3.1 and Appendix B"
+    },
+    {
+      "object_id": "GS-200679",
+      "reason": "The broad Halpha profile may trace an outflow. The R1000 spectrum does not cover [O III].",
+      "source_url": "https://arxiv.org/html/2504.03551v2",
+      "locator": "Section 3.1 and Table 2 (GS-200679, called GN-200679 in the text)"
     }
   ]
 }

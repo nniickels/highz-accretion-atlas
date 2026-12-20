@@ -32,12 +32,12 @@ class CatalogueProductTests(unittest.TestCase):
 
     def test_compact_results_include_all_objects_and_preserve_sample_exclusions(self):
         summary = self.outputs['object_results']
-        self.assertEqual(len(summary), 343)
+        self.assertEqual(len(summary), 353)
         self.assertLessEqual(len(summary.columns), 35)
         self.assertTrue(summary.physical_object_id.is_unique)
         self.assertEqual(set(summary.physical_object_id), set(self.objects.physical_object_id))
-        self.assertEqual(int(summary.publication_primary_flag.sum()), 223)
-        self.assertEqual(int(summary.publication_exploratory_flag.sum()), 238)
+        self.assertEqual(int(summary.publication_primary_flag.sum()), 231)
+        self.assertEqual(int(summary.publication_exploratory_flag.sum()), 248)
         self.assertEqual(int(summary.excluded_identity_flag.sum()), 6)
         excluded = summary.loc[summary.excluded_identity_flag]
         self.assertFalse(excluded.publication_primary_flag.any())
@@ -55,7 +55,7 @@ class CatalogueProductTests(unittest.TestCase):
         for name in ('growth_assumption_comparison', 'minimum_seed_mass'):
             frame = self.outputs[name]
             no_error = frame.loc[~frame.reported_mass_errors_sampled]
-            self.assertEqual(no_error.physical_object_id.nunique(), 12)
+            self.assertEqual(no_error.physical_object_id.nunique(), 13)
             self.assertTrue(no_error.n_mass_draws.eq(0).all())
             for field in frame.columns:
                 if field.endswith(('_p16', '_p50', '_p84')) or field.startswith(('prob_', 'fraction_')):
@@ -114,7 +114,7 @@ class CatalogueProductTests(unittest.TestCase):
         gain = frame.fedd_cap * (1 - frame.epsilon) / frame.epsilon * frame.growth_time_gyr / (.45 * np.log(10))
         expected = frame.physical_object_id.map(masses) + frame.mass_offset_dex
         np.testing.assert_allclose(frame.log10_minimum_seed_central + gain, expected, rtol=0, atol=1e-13)
-        self.assertEqual(len(frame), 241 * 3 * 2 * 3 * 3)
+        self.assertEqual(len(frame), 251 * 3 * 2 * 3 * 3)
 
     def test_minimum_seed_centers_match_v4_where_the_settings_overlap(self):
         existing = pd.read_csv(ROOT / 'results/v4/tables/v4_minimum_seed_mass.csv', float_precision='round_trip')
@@ -128,7 +128,7 @@ class CatalogueProductTests(unittest.TestCase):
 
     def test_field_counts_have_explicit_denominators_and_partition_by_source_and_class(self):
         availability = self.outputs['field_availability']
-        for level, total in (('object', 343), ('measurement', 355)):
+        for level, total in (('object', 353), ('measurement', 365)):
             subset = availability.loc[availability.entity_level.eq(level)]
             overall = subset.loc[subset.group_by.eq('all')].set_index('field')
             self.assertTrue(overall.n_rows.eq(total).all())
@@ -137,10 +137,10 @@ class CatalogueProductTests(unittest.TestCase):
                 groups = subset.loc[subset.group_by.eq(dimension)].groupby('field')
                 pd.testing.assert_series_equal(groups.n_available.sum(), overall.n_available.sort_index(), check_names=False)
         counts = availability.query("entity_level == 'object' and group_by == 'all'").set_index('field')
-        self.assertEqual(counts.loc['black_hole_mass', 'n_available'], 241)
-        self.assertEqual(counts.loc['black_hole_mass_error', 'n_available'], 229)
-        self.assertEqual(counts.loc['stellar_mass', 'n_available'], 115)
-        self.assertEqual(counts.loc['reported_eddington_ratio', 'n_available'], 98)
+        self.assertEqual(counts.loc['black_hole_mass', 'n_available'], 251)
+        self.assertEqual(counts.loc['black_hole_mass_error', 'n_available'], 238)
+        self.assertEqual(counts.loc['stellar_mass', 'n_available'], 126)
+        self.assertEqual(counts.loc['reported_eddington_ratio', 'n_available'], 97)
 
     def test_upper_limits_and_partial_coordinates_are_counted_separately(self):
         objects = self.objects.head(1).copy()

@@ -16,6 +16,5 @@ $\log_{10}(M_{\rm seed}/M_\odot)$ at $f_{\mathrm{Edd}}=0.3$.
 The weights are chosen for browsing. Ties use decreasing $f_2$, decreasing
 redshift, then stable identifier.
 
-Follow-up tables use a separate heuristic score and categories described in
-the [scientific policy](../reference/science-policy.md#samples-identities-and-ranks).
-The scores have no probability calibration.
+[Follow-up priorities](../reference/science-policy.md#follow-up-priorities)
+use a separate score. Neither score is a probability.

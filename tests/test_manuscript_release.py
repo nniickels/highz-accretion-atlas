@@ -69,7 +69,10 @@ class ManuscriptReleaseTests(unittest.TestCase):
                 generated = Path(directory)
                 figures = generated/'results/v3/selected_samples/figures'
                 render_figures(ROOT, figures, growth_highlights=HIGHLIGHT_OFFSETS,
-                               boundary_targets=BOUNDARY_TARGETS, formats=('pdf',))
+                               boundary_targets=BOUNDARY_TARGETS, formats=('pdf',),
+                               # Preserve the legend in the archived Overleaf draft.
+                               uncertainty_labels=('Reported-error median and 16th--84th interval',
+                                                   'Central-mass value after -0.5 dex mass shift'))
                 render_early_start(figures, formats=('pdf',))
                 render_seed_timing(figures, formats=('pdf',))
                 make_figures(build_tables(), generated/'results/v4/figures', formats=('pdf',))

@@ -5,7 +5,7 @@ and GN-z11. It calculates the seed masses and average accretion rates needed
 to reach their measured masses. It varies starting time, efficiency, and mass
 assumptions. See the [methods](../../docs/reference/pbh-growth-v4.md).
 
-For all 241 usable v3 masses, see the [catalogue-wide minimum-seed table](../v3/tables/v3_minimum_seed_mass.csv).
+For all 251 usable v3 masses, see the [catalogue-wide minimum-seed table](../v3/tables/v3_minimum_seed_mass.csv).
 
 ## Tables
 

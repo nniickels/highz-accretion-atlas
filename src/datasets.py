@@ -40,6 +40,7 @@ V2_SOURCES = V1_SOURCES | frozenset({
     "baccus26_nirspec_blagn", "fei26_glimpse_blagn",
     "taylor25_capers_lrd_z9", "tripodi25_canucs_lrd",
     "schindler25_j1007", "takechi26_macs0416_y1",
+    "carnall23_gs9209", "akins25_cos66964", "zhang26_goods_n",
 })
 V3_SOURCES = V2_SOURCES | frozenset({
     "uhz1_xray_evidence_history", "scholtz25_jades_narrow_line_agn",
@@ -55,8 +56,8 @@ V3_SOURCES = V2_SOURCES | frozenset({
 })
 DATASET_SPECS = {
     "v1": DatasetSpec("v1", "Original JADES BLAGN catalogue", V1_SOURCES, 23, 23, 23),
-    "v2": DatasetSpec("v2", "Expanded comparable BLAGN catalogue", V2_SOURCES, 222, 215, 214),
-    "v3": DatasetSpec("v3", "JWST-identified heterogeneous accretion atlas", V3_SOURCES, 355, 343, 342),
+    "v2": DatasetSpec("v2", "Expanded comparable BLAGN catalogue", V2_SOURCES, 233, 226, 225),
+    "v3": DatasetSpec("v3", "JWST-identified heterogeneous accretion atlas", V3_SOURCES, 365, 353, 352),
 }
 
 

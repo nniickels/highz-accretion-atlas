@@ -213,6 +213,27 @@ def build_additions(raw: pd.DataFrame, template_columns: list[str]) -> pd.DataFr
             row["edd_ratio_err_std"] = _first_published(record, "edd_ratio_err_plus", "edd_ratio_err")
             row["log_edd_ratio_published"] = np.log10(record["edd_ratio_reported"])
             row["edd_ratio_method"] = record.get("edd_ratio_method", "source_reported")
+        if line == "Halpha":
+            row.update(halpha_broad_fwhm_err_plus=record.get("broad_fwhm_err_plus"),
+                       halpha_broad_fwhm_err_minus=record.get("broad_fwhm_err_minus"))
+        if source_key == "fei26_glimpse_blagn":
+            row["halpha_broad_snr"] = record["halpha_broad_snr"]
+            if record["evidence_status"] == "candidate":
+                row.update(quality_flag="tentative", detection_evidence="individual_tentative",
+                           source_caveat_tags="tentative_broad_halpha")
+        if source_key == "kocevski25_lrd_blagn":
+            row.update(av_mag=record["av_mag"], dust_correction_applied_flag=True,
+                       source_caveat_tags="dust_corrected_virial_mass")
+        if source_key == "larson23_ceers1019":
+            row.update(
+                evidence_status="candidate", quality_flag="tentative",
+                detection_evidence="tentative_broad_hbeta", source_caveat_tags="tentative_broad_hbeta",
+                evidence_status_basis="Broad Hbeta at 2.5 sigma (Larson et al. 2023) and 2.2 sigma (Marques-Chaves et al. 2024, Fig. 3)",
+                spectroscopic_type="type1_broad_line_candidate",
+                conditional_mass_flag=True, conditional_mass_reason="mass_valid_only_if_broad_component_is_blr",
+            )
+        if source_key == "killi24_j0647_lrd_blagn":
+            row["lensing_provenance"] = "Killi et al. (2024), p. 2, low magnification at the cluster outskirts"
         row["missing_mstar_flag"] = pd.isna(row["log_mstar_msun_std"])
         row["missing_lbol_flag"] = pd.isna(row["log_lbol_erg_s_std"])
         row["missing_edd_ratio_flag"] = pd.isna(row["edd_ratio_std"])
@@ -279,6 +300,10 @@ def build_addition_observables(raw: pd.DataFrame) -> pd.DataFrame:
         add(record, "edd_ratio", "edd_ratio_reported", "dimensionless",
             err_plus=("edd_ratio_err_plus" if pd.notna(record.get("edd_ratio_err_plus")) else "edd_ratio_err"),
             err_minus=("edd_ratio_err_minus" if pd.notna(record.get("edd_ratio_err_minus")) else "edd_ratio_err"))
+        add(record, "halpha_broad_snr", "halpha_broad_snr", "dimensionless")
+        add(record, "av_mag", "av_mag", "mag")
+        add(record, "log_mbh_no_dust", "log_mbh_no_dust", "log10(Msun)",
+            err_plus="log_mbh_err_plus", err_minus="log_mbh_err_minus")
         add(record, "lensing_mu", "lensing_mu", "dimensionless")
     result = pd.DataFrame(rows)
     validate_v7_observables(result, raw["measurement_id"])
