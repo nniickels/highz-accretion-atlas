@@ -25,9 +25,11 @@ limits. The [versioning guide](../../docs/guides/versioning.md) defines dataset 
   remain candidates identified through high-ionization lines, without eligible
   mass estimates.
 
-`baccus_published_table1.txt` supplies the published-revision sensitivity
-calculation; the frozen catalogue retains the original preprint values. This
-machine-readable table is pinned by the provenance manifest.
+`baccus_published_table1.txt` reproduces the machine-readable Table 1 of
+[Baccus & Xu (2026), ApJ 1006, 165](https://doi.org/10.3847/1538-4357/ae7de7)
+under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The provenance
+manifest records its hash. The revision and alternative-mass tests use the
+published table. The frozen Baccus catalogue rows retain the preprint values.
 
 ## Individual high-redshift sources
 

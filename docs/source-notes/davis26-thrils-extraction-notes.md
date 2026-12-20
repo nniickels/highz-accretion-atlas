@@ -35,7 +35,21 @@ not in the admitted dataset. A coordinate/redshift search found no previously ad
 of the six retained rows within 0.5 arcsec and delta-z 0.01, so they enter as
 six new physical objects.
 
-One source caveat cannot be resolved safely: the prose and Appendix discussion
+Three rows carry additional flags in `source_caveat_tags`. In
+[Davis et al. Table 5](https://arxiv.org/pdf/2602.23310v1#page=21), the broad
+Hα flux divided by its quoted error is 2.80 for THRILS-101567 and 1.73 for
+THRILS-25501. These ratios alone cannot establish whether the fitted components
+passed the authors’ 3σ selection.
+
+For THRILS-40467 the tabulated narrow and broad fluxes (2.62 × 10⁻¹⁹ and
+1.87 × 10⁻²⁰ erg s⁻¹ cm⁻²) give a narrow-to-broad ratio of 14.0.
+[Section IV.4](https://arxiv.org/html/2602.23310v1) gives 0.46. At z = 5.27
+the broad flux gives L(Hα) = 5.75 × 10³⁹ erg s⁻¹ for a luminosity distance
+of 50,701 Mpc. With FWHM = 1,696 km s⁻¹, equation 1 gives log₁₀(M/M☉) = 5.99
+from the central inputs. This check does not reconstruct the fit posterior.
+The atlas retains the Table 5 mass of 7.12 ± 0.02 dex and all three classifications.
+
+The prose and Appendix discussion
 are internally inconsistent about which individual rows remain extreme EELGs,
 including a duplicated THRILS ID in one list. The canonical catalogue therefore records a source
 caveat but does not invent a row-level extreme-EELG phenotype. The paper's

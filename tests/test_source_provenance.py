@@ -54,19 +54,33 @@ class SourceProvenanceTests(unittest.TestCase):
         self.assertEqual(set(preprints["provenance_id"]), {
             "davis26_primary", "hutchison25_coordinates", "skyfire26_primary",
             "meow26_primary", "mascia26_primary",
-            "takechi26_macs0416_y1_primary", "fudamoto25_sapphires_z847_primary",
+            "takechi26_macs0416_y1_primary",
         })
         expected_due = {
             "davis26_primary": "2027-03-20", "hutchison25_coordinates": "2027-03-20",
             "skyfire26_primary": "2027-03-20",
             "meow26_primary": "2027-03-20",
             "mascia26_primary": "2027-03-20",
-            "takechi26_macs0416_y1_primary": "2027-01-17", "fudamoto25_sapphires_z847_primary": "2027-01-17",
+            "takechi26_macs0416_y1_primary": "2027-01-17",
         }
         self.assertEqual(preprints.set_index("provenance_id")["status_review_due"].to_dict(), expected_due)
-        zou = self.registry.set_index("provenance_id").loc["zou26_reanalysis"]
-        self.assertEqual(zou["publication_status"], "accepted")
-        self.assertEqual(zou["source_paper_version"], "arXiv:2603.24893v2 accepted by ApJ")
+
+    def test_journal_records_preserve_the_measurement_archives(self) -> None:
+        rows = self.registry.set_index("provenance_id")
+        for key, (version, suffix) in {
+            "zou26_reanalysis": ("2603.24893v2", "aea0cc"),
+            "tang25_primary": ("2505.06359v2", "adfd57"),
+            "zhang25_primary": ("2506.04350v2", "ae33c4"),
+            "lin25_cosmos3d_primary": ("2504.08039v2", "ae1b9b"),
+            "fudamoto25_sapphires_z847_primary": ("2503.15597v1", "ae743f"),
+            "morishita25_canucs_context": ("2508.01372v2", "ae3a7c"),
+        }.items():
+            row = rows.loc[key]
+            self.assertEqual(row.publication_status, "peer_reviewed")
+            self.assertIn(version, row.source_paper_version)
+            self.assertIn(version, row.source_archive_url)
+            self.assertEqual(row.source_doi, "10.3847/1538-4357/" + suffix)
+            self.assertEqual(row.source_url, "https://doi.org/" + row.source_doi)
 
     def test_dataset_and_supporting_source_roles(self) -> None:
         rows = self.registry.set_index("provenance_id")

@@ -16,6 +16,13 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class GrowthModelTests(unittest.TestCase):
+    def test_seed_map_excludes_mass_loss_but_keeps_zero_growth(self):
+        from src.internal.seedredshift_mass_maps import required_rate_grid
+        rates = required_rate_grid(np.array([3., 4., 5.]), 30., 7., 4.)
+        np.testing.assert_array_equal(np.ma.getmaskarray(rates), [False, False, True])
+        self.assertGreater(rates[0], 0.)
+        self.assertEqual(rates[1], 0.)
+
     def test_growth_round_trip(self) -> None:
         predicted = models.predicted_log_mbh(4.0, 0.7, 0.1, 30.0, 7.0, merger_boost=2.0)
         recovered_fedd = models.required_fedd_for_seed(

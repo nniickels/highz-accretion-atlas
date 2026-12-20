@@ -31,24 +31,34 @@ def panel_path(version: str, obj: pd.Series) -> Path:
     )
 
 
+def required_rate_grid(log_seed, seed_redshift, z_obs, log_target):
+    """Mask histories requiring mass loss, retaining zero growth at equality."""
+    rates = required_fedd_for_seed(
+        log_mseed=log_seed, log_mbh_final=log_target, epsilon=EPSILON,
+        z_seed=seed_redshift, z_obs=z_obs, merger_boost=MERGER_BOOST,
+        clip_nonnegative=False,
+    )
+    return np.ma.masked_less(rates, 0.0)
+
+
 def plot_seedredshift_mass_map(version: str, obj: pd.Series, output: Path) -> None:
     z_obs = float(obj["redshift"])
     z_seed = np.linspace(z_obs + 0.1, Z_SEED_MAX, N_Z_SEED)
     log_seed, seed_redshift = np.meshgrid(LOG_MSEED, z_seed, indexing="xy")
-    required = required_fedd_for_seed(
-        log_mseed=log_seed,
-        log_mbh_final=float(obj["log_mbh_msun_std"]),
-        epsilon=EPSILON,
-        z_seed=seed_redshift,
-        z_obs=z_obs,
-        merger_boost=MERGER_BOOST,
-    )
+    log_target = float(obj["log_mbh_msun_std"])
+    required = required_rate_grid(log_seed, seed_redshift, z_obs, log_target)
     fig, ax = plt.subplots(figsize=(9.0, 6.5), constrained_layout=True)
     mesh = ax.pcolormesh(
         log_seed, seed_redshift, np.clip(required, 0.0, 3.0),
         shading="auto", cmap="magma_r", vmin=0.0, vmax=3.0, rasterized=True,
     )
-    visible = [level for level in (0.3, 1.0, 2.0) if np.nanmin(required) <= level <= np.nanmax(required)]
+    if np.ma.is_masked(required):
+        ax.set_facecolor("#e1e5ea")
+        ax.axvspan(log_target - np.log10(MERGER_BOOST), LOG_MSEED.max(),
+                   facecolor="#e1e5ea", edgecolor="#606875", hatch="////",
+                   linewidth=0, zorder=2, label="Seed exceeds target mass")
+        ax.legend(loc="upper left", framealpha=0.95)
+    visible = [level for level in (0.3, 1.0, 2.0) if required.min() <= level <= required.max()]
     if visible:
         contour = ax.contour(log_seed, seed_redshift, required, levels=visible, colors="white", linewidths=1.15)
         ax.clabel(contour, fmt={0.3: "0.3", 1.0: "1", 2.0: "2"}, fontsize=8)

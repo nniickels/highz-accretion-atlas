@@ -1,7 +1,12 @@
 # Catalogue result tables
 
 These tables in `results/v3/tables/` contain the paper’s growth products and
-additional catalogue summaries. Join tables using `physical_object_id`.
+additional catalogue summaries. Join each scenario table to the object summary or
+publication selection on `physical_object_id` (many rows to one). Filter to the
+desired scenarios before comparing tables. Joining all three seed masses to
+all three burst rates on object ID alone gives nine rows per object (2,259
+rows for 251 objects). The field availability table summarizes groups and has
+no object key.
 
 | Table | Contents |
 | --- | --- |
@@ -22,7 +27,7 @@ for growth eligibility, paper membership and the browsing rank.
 | Field | Meaning |
 | --- | --- |
 | `physical_object_id`, `measurement_id` | Object join key and adopted measurement key. See the [data fields](../../data/README.md#columns-units-and-missing-values) for source metadata. |
-| `publication_primary_flag`, `publication_exploratory_flag`, `excluded_identity_flag` | Primary membership, expanded membership (including primary), and exclusion for unresolved identity. Tables without these fields require the [publication mask](../../results/v3/selected_samples/tables/publication_object_selection.csv). |
+| `publication_primary_flag`, `publication_exploratory_flag`, `excluded_identity_flag` | Primary membership, expanded membership (including primary), and exclusion for unresolved identity. For object-level tables lacking these flags, join the [publication mask](../../results/v3/selected_samples/tables/publication_object_selection.csv). |
 | `seed_mass_family`, `fedd_assumption` | Seed mass in solar masses (`1e2`, `1e4`, `1e5`) or average Eddington ratio (`0p3` = 0.3; `1` = 1). |
 | `required_fedd`, `required_fedd_seed1e2` | Required lifetime-average luminosity-based Eddington ratio; dimensionless. `seed1e2` specifies a 100-solar-mass seed. |
 | `required_log_mseed`, `log10_minimum_seed_central` | Base-10 logarithm of required or minimum seed mass in solar masses. |

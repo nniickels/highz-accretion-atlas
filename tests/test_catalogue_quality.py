@@ -20,6 +20,16 @@ class CatalogueQualityTests(unittest.TestCase):
     def setUpClass(cls):
         cls.versions = build_versions()
 
+    def test_thrils_table_discrepancies_preserve_published_mass(self):
+        for version in ('v2', 'v3'):
+            rows = self.versions[version]['measurements'].set_index('object_id')
+            self.assertEqual(rows.loc['THRILS-40467', 'log_mbh_msun_std'], 7.12)
+            tags = rows.loc['THRILS-40467', 'source_caveat_tags']
+            self.assertIn('halpha_flux_ratio_conflicts_with_text', tags)
+            self.assertIn('central_inputs_do_not_reproduce_virial_mass', tags)
+            flagged = rows.source_caveat_tags.str.contains('tabulated_broad_flux_over_error_below_3', na=False)
+            self.assertCountEqual(rows.index[flagged], ['THRILS-101567', 'THRILS-25501'])
+
     def test_consistency_uses_independent_luminosity_mass_algebra(self):
         frame = pd.DataFrame({
             'log_mbh_msun_std': [8.] * 6,

@@ -61,6 +61,18 @@ class ManuscriptReleaseTests(unittest.TestCase):
                           f"{added['probability_ge_095']} of {added['n_reported_errors']} with reported errors", prose)
             self.assertIn(f"P={float(rubies['probability_gt_1']):.3f}", prose)
 
+    def test_dayal_comparison_uses_greene_mass_for_a2744(self):
+        table = ROOT/'results/v3/selected_samples/tables/matched_literature_comparison.csv'
+        with table.open() as stream:
+            match, = (row for row in csv.DictReader(stream) if row['object_id'] == 'A2744-QSO1')
+        self.assertEqual(match['source_id'], '13123')
+        self.assertEqual(float(match['earlier_log_mass']), 7.30)
+        self.assertEqual(float(match['delta_measurement']), 0.)
+        with ZipFile(ROOT/'paper'/ZIP_NAME) as archive:
+            drafts = [archive.read('main.tex').decode(), (ROOT/'paper/apss/main.tex').read_text()]
+        for draft in drafts:
+            self.assertIn(match['source_id'], draft)
+
     def test_both_drafts_match_current_growth_scenarios(self):
         with (ROOT/'results/v3/selected_samples/tables/identity_exclusion_sensitivity.csv').open() as stream:
             scenarios = {row['scenario']: row for row in csv.DictReader(stream)

@@ -42,8 +42,10 @@ than reconstruct source posteriors. Redshifts and scenario parameters remain
 fixed; the sampled fractions are conditional on those choices.
 
 The [sensitivity tests](../../results/v3/selected_samples/README.md#sensitivity-results)
-separate shared mass shifts from independent scatter. JADES Hα and ZS7
-already include calibration scatter in their reported errors.
+separate shared mass shifts from independent scatter. The reported errors for
+JADES Hα, ZS7 and UNCOVER-20466 already include calibration scatter. For the
+six Kocevski et al. objects, the atlas assumes 0.5 dex of additional scatter
+only in the sensitivity test.
 Source-model alternatives, such as dust corrections, are correlated
 interpretations of one measurement, not independent objects or posterior draws.
 

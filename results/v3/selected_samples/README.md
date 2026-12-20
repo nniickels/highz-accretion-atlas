@@ -38,14 +38,23 @@ one is above 0.999 with the [dust-corrected Hβ mass](https://arxiv.org/html/240
 [Baccus and Xu Hα mass](https://doi.org/10.3847/1538-4357/ae7de7).
 Either substitution reduces the number meeting the 95% criterion from five to four.
 
+**RUBIES-EGS-49140.** This object enters only the expanded sample. Replacing
+the adopted log mass of 8.26 with 7.73 from Baccus & Xu reduces the count
+above unity from 17 to 16 and the count at probability ≥95% from 11 to 10.
+After a −0.5 dex shift, [Kocevski et al. Table 5](https://arxiv.org/html/2404.03576v3)
+gives six objects at probability ≥95% using the uncorrected mass (8.57)
+and seven using the dust-corrected mass (9.11). The adopted mass gives six.
+
 **UNCOVER-20466.** At `z=8.50`, the three [Jones et al. estimates](https://arxiv.org/html/2509.20455v2)
 give probabilities of 0.960–0.981 after a −0.5 dex shift. Each calculation
 uses the quoted 0.40 dex error, which includes calibration scatter.
 
-**Calibration.** Among 162 primary objects with a separate calibration scale
-and reported errors, three meet the 95% criterion with reported errors alone.
-Only RUBIES-EGS-55604 still meets it with independent calibration scatter.
-The [calibration test](#calibration-test) covers 171 objects in the expanded sample.
+**Calibration.** The [calibration test](#calibration-test) covers 162 primary
+and 171 expanded objects, including six with an assumed 0.5 dex scale.
+At zero mass offset, three of the 162 meet the 95% criterion with reported
+errors alone. Only RUBIES-EGS-55604 still meets it with added scatter.
+Excluding the six leaves 156 primary objects, of which two meet the criterion
+before adding scatter and none afterwards.
 
 ## Tables
 
@@ -57,7 +66,7 @@ The [calibration test](#calibration-test) covers 171 objects in the expanded sam
 | `target_robustness.csv` | Ten primary objects above the reference threshold, with source caveats and mass-shift tests. |
 | `source_inventory.csv` | Counts of measurements, eligible mass measurements, and adopted primary objects for 40 source families. |
 | `matched_literature_comparison.csv` | Four named Dayal matches, separating measurement changes from starting-time changes. |
-| [alternative_virial_masses.csv](tables/alternative_virial_masses.csv) | UNCOVER-20466 and RUBIES-EGS-55604 at published masses and after a −0.5 dex shift. `primary_ge_095` counts qualifying primary objects after each substitution. |
+| [alternative_virial_masses.csv](tables/alternative_virial_masses.csv) | UNCOVER-20466, RUBIES-EGS-55604 and RUBIES-EGS-49140 at published masses and after a −0.5 dex shift. `expanded_above_unity` counts central ratios above one. `primary_ge_095` and `expanded_ge_095` count objects with probability ≥95% after each substitution. |
 | `external_direct_mass_comparison.csv` | A2744-QSO1 virial and dynamical masses with normal log-mass error propagation. |
 | `publication_baccus_revision_comparison.csv`, `publication_baccus_revision_summary.csv` | Effect of substituting published Baccus values after identity exclusions. |
 | [balmer_sensitivity.csv](tables/balmer_sensitivity.csv) | One line shifted at a time. `both_lines_*` counts include the other line at its adopted masses in the same sample. |
@@ -66,7 +75,12 @@ The [calibration test](#calibration-test) covers 171 objects in the expanded sam
 | `calibration_sensitivity.csv` | Separate three-object test of added calibration scatter. |
 
 A shift of 0.5 dex multiplies mass by about 3.2. Fixed shifts reuse the same
-mass draws to test a shared bias. The Dayal comparison covers four matches.
+mass draws to test a shared bias. For each alternative virial mass, we
+calculate the probability analytically from the reported errors.
+The other objects retain their Monte Carlo probabilities.
+The four comparisons use [Dayal Table 1](https://arxiv.org/html/2407.07162v2),
+rows 6, 8, 10 and 24. For A2744-QSO1, row 8 (ID 13123) gives the adopted
+Greene Hα mass. Row 3 gives a different Hβ estimate for the same object.
 The external dynamical mass for A2744-QSO1 leaves the catalogue mass unchanged.
 
 ## Generate and verify
@@ -112,9 +126,14 @@ not establish seed formation.
 ## Calibration test
 
 The [mass-method registry](../../../data/mass_method_registry.csv) specifies
-`scatter_test` for each source and method. Only `separate` adds independent
-zero-mean Gaussian scatter, using the listed scale as a standard deviation
-in dex. JADES Hα and ZS7 already include scatter (`included`). Other rows
+`scatter_test` for each source and method. The test adds independent
+zero-mean Gaussian scatter using either `reported_systematic_dex` (`separate`)
+or `assumed_systematic_dex` (`assumed`) as the standard deviation.
+The latter applies to the six Kocevski et al. masses, including RUBIES-EGS-55604.
+JADES Hα, ZS7 and UNCOVER-20466 already include scatter (`included`).
+For UNCOVER-20466, [Greene et al. Table 3](https://arxiv.org/pdf/2309.05714#page=10)
+uses the Hβ mass from [Kokorev et al., p. 8](https://arxiv.org/pdf/2308.11610#page=8).
+Virial scatter of about 0.3 dex dominates the quoted 0.42 dex error. Other rows
 lack a single scale (`no_single_scale`), confirmation that scatter is separate
 (`unverified`), or individual errors (`missing_errors`). Their added-scatter
 probabilities are blank.

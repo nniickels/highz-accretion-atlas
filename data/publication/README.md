@@ -21,13 +21,20 @@ The paper orders each sample by decreasing `required_fedd_seed1e2`.
 
 - [Evidence](evidence_selection.json) restricts GS-20057765, GS-20030333,
   GS-164055 and GN-4685 to the expanded sample. The stacked spectrum shows broad Hβ,
-  but the individual detections remain tentative. GS-200679 also enters only
-  the expanded sample because an outflow could explain its broad Hα emission.
+  but the individual detections remain tentative.
+- [Juodžbalis et al.](https://arxiv.org/html/2504.03551v2) classify GS-200679
+  as tentative, so it enters only the expanded sample. The nine new
+  [GOODS-N objects](../../docs/source-notes/halpha-extraction-notes.md) also lack
+  [O III] widths, but their Hα profiles favour a broad-line region. We include
+  them as probable AGN in the primary sample.
 - [Identity exclusions](identity_exclusions.json) remove all six records in
   [three open groups](../../docs/source-notes/redshift-identity-audit.md).
   Three already lack eligible masses.
 - [Comparison inputs](review_inputs.json) record source caveats, external
-  measurements and suggested observations.
+  measurements and suggested observations. The alternative-mass test uses
+  Kocevski et al. Table 5 for RUBIES-EGS-49140 and the published Baccus & Xu
+  Table 1 rows `RUBIES_4233_49140` and `RUBIES_4233_55604`. These cross-study
+  substitutions are separate from the revision test of 49 frozen Baccus objects.
 
 ## Identity-exclusion sensitivity
 

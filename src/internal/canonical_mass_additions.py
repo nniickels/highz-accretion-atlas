@@ -160,7 +160,7 @@ def build_additions(raw: pd.DataFrame, template_columns: list[str]) -> pd.DataFr
             ),
             "mbh_systematic_kind": "single-epoch virial calibration scatter" if source_key in {
                 "baccus26_nirspec_blagn", "fei26_glimpse_blagn",
-                "kocevski25_lrd_blagn", "skyfire26_ceers_blagn",
+                "skyfire26_ceers_blagn",
                 "killi24_j0647_lrd_blagn",
             } else "",
             "mbh_systematic_applied_flag": False,
@@ -221,8 +221,29 @@ def build_additions(raw: pd.DataFrame, template_columns: list[str]) -> pd.DataFr
             if record["evidence_status"] == "candidate":
                 row.update(quality_flag="tentative", detection_evidence="individual_tentative",
                            source_caveat_tags="tentative_broad_halpha")
+        if source_key == "skyfire26_ceers_blagn":
+            row.update(halpha_flux_broad_1e18_erg_s_cm2=record["halpha_flux_broad_1e18_erg_s_cm2"],
+                       halpha_flux_broad_err_plus=record["halpha_flux_broad_err"],
+                       halpha_flux_broad_err_minus=record["halpha_flux_broad_err"],
+                       dust_correction_applied_flag=False)
+            if object_id == "SKYFIRE-23289":
+                row.update(halpha_absorption_fit_flag=True,
+                           source_caveat_tags="balmer_absorption",
+                           source_table="Table 3, ID 23289; Sections IV (fit) and VI (Balmer absorption)")
+            flux_ratio = record["halpha_flux_broad_1e18_erg_s_cm2"] / record["halpha_flux_broad_err"]
+            if flux_ratio < 5:
+                row.update(
+                    source_caveat_tags="tabulated_broad_flux_over_error_below_5",
+                    evidence_status_basis=(
+                        f"Published broad-line AGN (Table 3, ID {object_id.removeprefix('SKYFIRE-')}). "
+                        f"Broad flux divided by its tabulated error is {flux_ratio:.2f}. "
+                        "Section IV requires broad-component S/N > 5 but does not identify "
+                        "this ratio as the selection statistic."
+                    ),
+                )
         if source_key == "kocevski25_lrd_blagn":
             row.update(av_mag=record["av_mag"], dust_correction_applied_flag=True,
+                       mbh_systematic_kind="assumed single-epoch virial calibration scatter",
                        source_caveat_tags="dust_corrected_virial_mass")
         if source_key == "larson23_ceers1019":
             row.update(
@@ -300,6 +321,8 @@ def build_addition_observables(raw: pd.DataFrame) -> pd.DataFrame:
         add(record, "edd_ratio", "edd_ratio_reported", "dimensionless",
             err_plus=("edd_ratio_err_plus" if pd.notna(record.get("edd_ratio_err_plus")) else "edd_ratio_err"),
             err_minus=("edd_ratio_err_minus" if pd.notna(record.get("edd_ratio_err_minus")) else "edd_ratio_err"))
+        add(record, "halpha_broad_flux", "halpha_flux_broad_1e18_erg_s_cm2", "1e-18_erg_s-1_cm-2",
+            err_plus="halpha_flux_broad_err", err_minus="halpha_flux_broad_err")
         add(record, "halpha_broad_snr", "halpha_broad_snr", "dimensionless")
         add(record, "av_mag", "av_mag", "mag")
         add(record, "log_mbh_no_dust", "log_mbh_no_dust", "log10(Msun)",

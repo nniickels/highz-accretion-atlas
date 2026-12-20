@@ -76,6 +76,17 @@ def apply_catalogue_quality(measurements, *, root=ROOT):
     fixture = json.loads((root/'data/validation/redshift_identity_checks.json').read_text())
     result = annotate_scientific_identity(measurements, fixture['pair_reviews'])
     result = add_eddington_ratio_consistency(result)
+    # Davis et al. Table 5. Preserve the source values and detection decisions.
+    davis = result.source_key.eq('davis26_thrils_blagn')
+    for object_id, tag in (
+        ('THRILS-40467', 'halpha_flux_ratio_conflicts_with_text;central_inputs_do_not_reproduce_virial_mass'),
+        ('THRILS-101567', 'tabulated_broad_flux_over_error_below_3'),
+        ('THRILS-25501', 'tabulated_broad_flux_over_error_below_3'),
+    ):
+        rows = davis & result.object_id.eq(object_id)
+        result.loc[rows, 'source_caveat_tags'] = result.loc[rows, 'source_caveat_tags'].map(
+            lambda tags: ';'.join(dict.fromkeys((tags + ';' + tag).split(';')))
+        )
     registry = load_source_provenance_registry(root/'data/source_provenance_registry.csv')
     source = registry.loc[registry.source_key.eq(JADES_SOURCE) & registry.source_role.eq('primary_measurement')]
     if len(source) != 1:

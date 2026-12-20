@@ -79,7 +79,7 @@
       "citation": "kocevski2025",
       "mass_summary": "Balmer",
       "channel_summary": "Broad Balmer lines",
-      "caveat_summary": "Dust correction; calibration"
+      "caveat_summary": "Dust correction; assumed calibration scatter"
     },
     {
       "source_key": "larson23_ceers1019",
@@ -324,7 +324,7 @@
   ],
   "targets": {
     "UNCOVER-20466": {
-      "caveat": "Hbeta; mass depends on lens model and BLR interpretation.",
+      "caveat": "Hbeta mass depends on the lens model and BLR interpretation. The 0.42 dex error includes virial scatter.",
       "proposed_observation": "Independent lens model and broad-line profile constraints."
     },
     "COSMOS3D-13852": {
@@ -332,7 +332,7 @@
       "proposed_observation": "Separate scattering wings from virial broadening."
     },
     "RUBIES-EGS-55604": {
-      "caveat": "Hbeta; dust-corrected mass; separate 0.5 dex calibration scale.",
+      "caveat": "Hbeta; dust-corrected mass; assumed 0.5 dex calibration scatter.",
       "proposed_observation": "Test dust correction and broad-line kinematics."
     },
     "GN-38509": {
@@ -366,7 +366,7 @@
   },
   "dayal_comparison": {
     "source_url": "https://arxiv.org/html/2407.07162v2",
-    "locator": "Table 1; rows 6, 8, 10, 24; unambiguous named matches only",
+    "locator": "Table 1, selected rows 6, 8, 10 and 24. Row 8 (13123) gives the Greene Halpha mass of A2744-QSO1.",
     "rows": [
       {
         "object_id": "GN-z11",
@@ -402,6 +402,17 @@
     "locator": "p. 3 and Methods p. 11: MOKA3D point mass, inclination 52 +/- 2 degrees",
     "method": "MOKA3D dynamical point-mass model",
     "caveat": "Inclination and lens reconstruction dependent; not the inclination-free lower limit."
+  },
+  "rubies_49140": {
+    "object_id": "RUBIES-EGS-49140",
+    "source_url": "https://arxiv.org/html/2404.03576v3",
+    "locator": "Kocevski et al., Table 5, CEERS 10444 / RUBIES-CEERS 49140",
+    "redshift": 6.687,
+    "sigma_dex": 0.07,
+    "estimates": {
+      "Kocevski_Halpha_uncorrected": 8.57,
+      "Kocevski_Halpha_dust_corrected": 9.11
+    }
   },
   "alternative_virial": {
     "object_id": "UNCOVER-20466",

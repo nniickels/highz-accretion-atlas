@@ -68,7 +68,7 @@
   },
   "input_and_code_sha256": {
     "data/scenarios/v4_pbh_growth.json": "48edb9cce35cb1bd826fffc9c38314a96516bf0319b961a179b1009853a3c851",
-    "data/processed/v3/v3_accreting_objects.csv": "ae000404783da01e885d18f05e8e32520241d87f00eb76055b7e50543b2bad5c",
+    "data/processed/v3/v3_accreting_objects.csv": "d888da37a84fb7ad21fe27858619e86c527103ceca014c96a10c9fec7079b6a9",
     "results/v3/selected_samples/tables/publication_object_selection.csv": "2192de1915ddbc29e5044306fbd892bc6829e446b2b56edc905f49f5b2cf0074",
     "data/publication/identity_exclusions.json": "0f5e03fd99250e25db0b0d59dca691af45b26162b79950f4880219ba6011688f",
     "data/publication/evidence_selection.json": "df12f895e6328530def7d985ffe4fa0dfb7732ab05b80fbcb637a28ee526e976",
@@ -76,7 +76,7 @@
     "src/internal/pbh_growth_v4.py": "213656677397e82ef93cc371ca6bc0807cc24a16226d0c7fbbf2cc5435237a0e",
     "src/models.py": "f1e5039396bc656323652a65010977816a08efcb358bc7c640b6e55ec9c81e06",
     "src/internal/early_start_cosmology.py": "847e22ed550ae42f7b793f1ab486ca8a96b782c00efaf7cc201e930045086cff",
-    "src/internal/uncertainty.py": "e3d77b8a167b17f8133a0ad6e68295a9f8cb35781114ecb6277e80cdb4ee31c3"
+    "src/internal/uncertainty.py": "c31e31054f99bb287720031397895b7f476c565553dbf367d9aeebc9a6a8d98c"
   },
   "table_rows": {
     "targets": 4,

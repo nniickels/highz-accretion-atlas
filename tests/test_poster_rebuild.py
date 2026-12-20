@@ -10,6 +10,7 @@ import sys
 import tempfile
 import unittest
 from unittest.mock import patch
+from xml.dom import minidom
 from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
@@ -17,7 +18,7 @@ import numpy as np
 from PIL import Image
 
 from src.internal import poster_figures as render_figures
-from src.internal.poster_layout import poster_slide_part, poster_slide_parts, relationship_part
+from src.internal.poster_layout import paragraph_contract, poster_slide_part, poster_slide_parts, relationship_part
 
 ROOT = Path(__file__).resolve().parents[1]
 A = '{http://schemas.openxmlformats.org/drawingml/2006/main}'
@@ -36,7 +37,19 @@ def plot_media(archive, slide, identity):
     return posixpath.normpath(posixpath.dirname(slide) + '/' + target)
 
 
+def slide_words(slide):
+    paragraphs = (''.join(' ' if n.tag == A+'br' else n.text or ''
+                          for n in p.iter() if n.tag in (A+'t', A+'br'))
+                  for p in slide.iter(A+'p'))
+    return Counter(' '.join(text.split()) for text in paragraphs if text.strip())
+
+
 class PosterRebuildTests(unittest.TestCase):
+    def test_native_break_separates_words_but_run_split_does_not(self):
+        xml = (f'<a:p xmlns:a="{A[1:-1]}"><a:r><a:t>Growth</a:t></a:r><a:br/>'
+               '<a:r><a:t>Con</a:t></a:r><a:r><a:t>straints</a:t></a:r></a:p>')
+        self.assertEqual(paragraph_contract(minidom.parseString(xml)), Counter({'Growth Constraints': 1}))
+
     def test_final_definition_spacing_is_readable(self):
         for name in ['36x48.pptx', '48x36.pptx']:
             with ZipFile(ROOT/'posters'/name) as archive:
@@ -134,7 +147,8 @@ class PosterRebuildTests(unittest.TestCase):
             alternatives = pd.read_csv(ROOT/'results/v3/selected_samples/tables/alternative_virial_masses.csv')
             shifted = alternatives.loc[alternatives.object_id.eq('RUBIES-EGS-55604')
                                        & alternatives.mass_offset_dex.eq(-.5)]
-            self.assertIn(f"either alternative mass for RUBIES-EGS-55604 leaves {shifted.primary_ge_095.min()}", claims)
+            self.assertIn(f"leaves {shifted.primary_ge_095.max()} above 1 with probability ≥95%", claims)
+            self.assertIn(f"the uncorrected Hβ mass or the Hα mass for RUBIES-EGS-55604 leaves {shifted.primary_ge_095.min()}", claims)
             self.assertIn(f"seeds leave {int(primary.loc['seed_1e3', 'above_unity'])}/{count}", claims)
             self.assertIn(f"At z = 20, {int(primary.loc['seed_z20', 'above_unity'])}/{count}", claims)
             self.assertIn(f"all {int(expanded.loc['nonspinning', 'n_objects'])} central", claims)
@@ -151,14 +165,7 @@ class PosterRebuildTests(unittest.TestCase):
                 self.assertEqual(len(presentation.find(P+'sldIdLst')), 1)
                 data = {part: archive.read(part) for part in archive.namelist()}
                 slides = [ET.fromstring(archive.read(part)) for part in poster_slide_parts(data)]
-                # PowerPoint can split a word or symbol across runs when restyling it.
-                # Compare nonempty paragraphs: run splits and empty paragraphs added by
-                # PowerPoint are formatting, not changes to the scientific content.
-                content.append([Counter(' '.join(''.join(node.text or ''
-                                                        for node in paragraph.iter(A+'t')).split())
-                                        for paragraph in slide.iter(A+'p')
-                                        if any((node.text or '').strip()
-                                               for node in paragraph.iter(A+'t'))) for slide in slides])
+                content.append([slide_words(slide) for slide in slides])
         self.assertEqual(content[0], content[1], 'Final poster editions must contain the same text')
 
     def test_landscape_reflow_preserves_reviewed_content(self):
@@ -180,10 +187,7 @@ class PosterRebuildTests(unittest.TestCase):
                 source_data = {name: portrait.read(name) for name in portrait.namelist()}
                 source = ET.fromstring(portrait.read(poster_slide_part(source_data)))
                 actual = ET.fromstring(rebuilt.read(target))
-                words = lambda root: Counter(' '.join(''.join(n.text or '' for n in p.iter(A+'t')).split())
-                                             for p in root.iter(A+'p')
-                                             if any((n.text or '').strip() for n in p.iter(A+'t')))
-                self.assertEqual(words(source), words(actual))
+                self.assertEqual(slide_words(source), slide_words(actual))
                 # Rebuilding figures must not restore the old fixed layout or
                 # collapse the reviewed two-column reference list.
                 self.assertEqual(reviewed.read(target), rebuilt.read(target))

@@ -39,7 +39,7 @@ def _balmer(primary):
 
 
 def _calibration(frame):
-    """Only add scatter where the source supplies a separate scale and mass errors."""
+    """Test reported and assumed calibration scales separately from mass errors."""
     data = frame.loc[frame.mass_offset_dex.isin([0, -.5])].copy()
     data['margin_above_critical_mass_dex'] = models.required_seed_mass_for_growth(
         data.log_mbh_msun_std, 1, .1, 30, data.redshift) - 2 + data.mass_offset_dex
@@ -49,13 +49,14 @@ def _calibration(frame):
     data.loc[glass, 'scatter_test'] = 'missing_errors'
     if not data.scatter_test.eq('missing_errors').eq(~has_errors).all():
         raise ValueError('Check reported mass errors against the calibration treatment')
-    tested = data.scatter_test.eq('separate')
-    if (data.loc[tested, 'reported_systematic_dex'].isna().any()
+    tested = data.scatter_test.isin(['separate', 'assumed'])
+    scale = data.reported_systematic_dex.fillna(data.assumed_systematic_dex)
+    if (scale.loc[tested].isna().any()
             or data.loc[tested, 'mbh_systematic_applied_flag'].ne(False).any()
-            or not np.allclose(data.loc[tested, 'reported_systematic_dex'],
+            or not np.allclose(scale.loc[tested],
                                data.loc[tested, 'log_mbh_systematic_dex'])):
         raise ValueError('Check the separate calibration scales against the catalogue')
-    data['added_sigma_dex'] = data.reported_systematic_dex.where(tested)
+    data['added_sigma_dex'] = scale.where(tested)
     for column, mask, add_scatter in [('probability_reported_exact', has_errors, False),
                                       ('probability_with_calibration', tested, True)]:
         data.loc[mask, column] = [
@@ -96,7 +97,7 @@ def build_sample_sensitivity(root, objects, offsets):
     registry = load_mass_method_registry(root/'data/mass_method_registry.csv')
     validate_catalogue_method_coverage(frame, registry)
     frame = frame.merge(registry, on=['source_key', 'mbh_method'], validate='many_to_one')
-    if not frame.scatter_test.isin(['separate', 'included', 'unverified', 'no_single_scale',
+    if not frame.scatter_test.isin(['separate', 'assumed', 'included', 'unverified', 'no_single_scale',
                                    'missing_errors']).all():
         raise ValueError('Review the calibration treatment for every selected method')
     if len(frame) != len(offsets) or frame.duplicated(['physical_object_id', 'mass_offset_dex']).any():

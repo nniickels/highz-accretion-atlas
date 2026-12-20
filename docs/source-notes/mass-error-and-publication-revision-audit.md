@@ -19,11 +19,12 @@ No lensing correction or additional mass scatter is introduced.
 ## Meaning of sampled errors
 
 The catalogue samples reported mass errors, whose source-defined components need
-not be purely statistical. ZS7's published 0.4-dex error already includes
-calibration scatter. Its error is retained once; the catalogue adds no extra
-scatter. `reported_mass_error_scope` explicitly identifies this case and
-leaves other published components undecomposed rather than asserting that
-all source posteriors have the same statistical interpretation.
+not be purely statistical. `reported_mass_error_scope` identifies calibration
+scatter already included in the errors for JADES Hα, ZS7 and UNCOVER-20466.
+For the last object, [Greene et al. Table 3, note b](https://arxiv.org/pdf/2309.05714#page=10)
+adopts the Hβ estimate of [Kokorev et al., p. 8](https://arxiv.org/pdf/2308.11610#page=8).
+The 0.42 dex error already includes about 0.3 dex of virial scatter.
+The atlas retains each published error once.
 
 Science tables use `reported_mass_errors_sampled`, `reported_mass_error_model`,
 and `additional_systematic_scatter_added` to distinguish reported errors from

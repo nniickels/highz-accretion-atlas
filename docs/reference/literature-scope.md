@@ -34,6 +34,13 @@ included studies by source family. See the [version guide](../guides/versioning.
 for catalogue membership and the [sample criteria](../../data/publication/README.md#sample-selection)
 for growth calculations and manuscript samples.
 
+RUBIES-EGS-966323 (CEERS-9083, z ≈ 8.35) is an example of a pre-cutoff
+object absent from v1–v3. [Wang et al., Figure 8](https://arxiv.org/html/2405.01473v2)
+plot model-dependent black-hole masses and flag the broad component as ambiguous.
+[Hviding et al., Figure 2 and Table A.1](https://arxiv.org/pdf/2506.05459#page=6)
+detect broad Hβ in a joint fit and report its width. We did not estimate a
+mass from the plot or convert the width into a new virial mass.
+
 ## Considered but not admitted by the cutoff
 
 | Source | Status in v3 | Reason |

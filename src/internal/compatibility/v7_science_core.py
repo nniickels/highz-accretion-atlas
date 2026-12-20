@@ -216,7 +216,7 @@ def build_uncertainty_ranking(
             "random_seed": int(random_seed),
             "reported_mass_errors_sampled": has_reported_error,
             "reported_mass_error_scope": reported_error_scope(
-                str(source["source_key"]), has_reported_error,
+                str(source["source_key"]), has_reported_error, str(source.get("mbh_method", "")),
             ),
             "reported_mass_error_model": (
                 "equal_side_half_normal_in_log_mbh" if has_reported_error

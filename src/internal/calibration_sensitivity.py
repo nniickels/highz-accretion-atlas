@@ -6,7 +6,7 @@ from statistics import NormalDist
 import numpy as np
 import pandas as pd
 
-# These primary-tail measurements report separate, omitted calibration scales.
+# The atlas assumes the scale for RUBIES-EGS-55604. The other two scales are reported.
 # GN-38509 and ZS7 already include calibration scatter: do not add it again.
 TARGETS = {
     'RUBIES-EGS-55604': 'RUBIESEGS55604_kocevski25',
@@ -67,7 +67,7 @@ def build_calibration_sensitivity(tail):
         added = float(obj.log_mbh_systematic_dex)
         expected_scale = .43 if name == 'J1007_AGN' else .5
         if not isclose(added, expected_scale, rel_tol=0, abs_tol=1e-12):
-            raise ValueError('Separate calibration scale differs from reviewed source value')
+            raise ValueError('Calibration scale differs from reviewed test value')
         for offset in (0., -.5):
             margin = float(obj.mass_reduction_to_f1_dex) + offset
             rows.append(dict(object_id=name, measurement_id=measurement,
@@ -79,7 +79,8 @@ def build_calibration_sensitivity(tail):
                 margin_above_critical_mass_dex=margin,
                 probability_reported_exact=asymmetric_probability_above_threshold(margin, plus, minus, 0),
                 probability_with_calibration=asymmetric_probability_above_threshold(margin, plus, minus, added),
-                assumption='independent_zero_mean_gaussian_calibration',
+                assumption=('independent_zero_mean_gaussian_calibration_assumed_scale'
+                            if name == 'RUBIES-EGS-55604' else 'independent_zero_mean_gaussian_calibration'),
                 integration_method='exact_normal' if symmetric else 'half_normal_quadrature_96',
                 scope='three_primary_tail_objects_only'))
     return pd.DataFrame(rows)

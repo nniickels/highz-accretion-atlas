@@ -2,15 +2,15 @@
   "description": "Current catalogue, sample selections and growth calculations used in both poster layouts.",
   "sha256": {
     "results/v3/selected_samples/tables/publication_object_selection.csv": "2192de1915ddbc29e5044306fbd892bc6829e446b2b56edc905f49f5b2cf0074",
-    "results/v3/tables/v3_object_point_ranking.csv": "d2d3f03882a677edfb2f4e80625765b25038051dd4ddbf834dd7e4de25180778",
-    "results/v3/tables/v3_object_uncertainty_ranking.csv": "e1cf65c1eb5b9d0c4b119406c52ae840c39ab6ffaf89c26d154f77cf7fc61159",
+    "results/v3/tables/v3_object_point_ranking.csv": "070d764cff59311c5c3b9b238e344082df5a8bc1bb04d014b25862bab37d85fa",
+    "results/v3/tables/v3_object_uncertainty_ranking.csv": "0be78938e120c46827bea79d372928219a0cdb99c8b2b0eb8c877d4ec33d7bb9",
     "results/v3/selected_samples/tables/mass_offset_object_sensitivity.csv": "dc91675838df963b16ca1ef5252a145d0f30013de48ad49b62fcebe751945672",
     "results/v4/tables/v4_minimum_seed_mass.csv": "6748713a682996c5f2e9547d78262179e03c06913eca34140b8bdad2aadf1481",
     "results/v3/selected_samples/tables/external_direct_mass_comparison.csv": "92160d9b51cb2405d108b1cb95c54c8dc471978826851341193d8fcef447a6cd",
     "src/models.py": "f1e5039396bc656323652a65010977816a08efcb358bc7c640b6e55ec9c81e06",
     "src/internal/poster_figures.py": "8bc4ab71aacff1f88c20332fbb776b2d25e55b0b00fe1cbcdc95ad6abc523df7",
     "results/v3/selected_samples/tables/identity_exclusion_sensitivity.csv": "124c43a7c574b895b5a36e4b7d70d8a6f9adf4b480a5f1209c032b1e7b3fce7f",
-    "results/v3/selected_samples/tables/alternative_virial_masses.csv": "b92e95e6f2ef0b5e30978b8d0f44baa4daef5034ee2a6838f6ee6d1c42cf4c79",
-    "data/processed/v3/v3_accreting_measurements.csv": "94fe5c599e2de954b9fd7f66bb37fa7d6a9f31be2c9f538e27466cb46cbf13c4"
+    "results/v3/selected_samples/tables/alternative_virial_masses.csv": "ae99bd814fd9374854f3ade25f204e71462f48bfccfd3054de3268ffeafa2a5e",
+    "data/processed/v3/v3_accreting_measurements.csv": "bf19be07695570eb80a7d764220d03b379a3b6a051a2f8ab4d2a4f0a5afcbd77"
   }
 }

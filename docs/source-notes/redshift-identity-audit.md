@@ -14,6 +14,12 @@ resolves two duplicates. Three groups remain unresolved.
 | GS-30148179 / SMILES-MIRI-2743 | Source positions agree to 0.004 arcsec, z=5.922/5.920. Both measurements now share the JADES physical/host ID; the JADES mass-bearing row is preferred and SMILES SED evidence remains an alternate. |
 | RUBIES-EGS-927271 / DJA-8219 | Source positions agree to 0.026 arcsec, z=6.786/6.785. Both measurements share the RUBIES physical/host ID; the mass-bearing row is preferred and the narrow-line interpretation remains an alternate. |
 
+For RUBIES-EGS-927271, [Kocevski et al. Table 5](https://arxiv.org/html/2404.03576v3)
+reports broad Hα and [Hviding et al. Table A.1](https://arxiv.org/pdf/2506.05459#page=19)
+also supports broad emission. [Zhang et al. Table 1 and Section III.2](https://arxiv.org/html/2506.04350v2)
+favour a single narrow component for the same object (UID-8219). The secure
+grade follows the adopted Kocevski measurement.
+
 The audit fixture records these decisions separately from the assembly registry;
 verification checks their consistency. Matching thresholds for other targets were
 not widened. Source observables and all numerical mass rows remain. These

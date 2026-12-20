@@ -26,6 +26,10 @@ the table without placeholder PNGs.
 | [Accretion rate versus seed mass](../../results/v2/parameter_maps/fedd_mass_maps/v2_fedd_mass_map_hza-capers-lrd-z9.png) | Six spin and merger cases. The white contour reaches the measured mass. | <a href="../../results/v2/parameter_maps/fedd_mass_maps/v2_fedd_mass_map_hza-capers-lrd-z9.png"><img src="../../results/v2/parameter_maps/fedd_mass_maps/v2_fedd_mass_map_hza-capers-lrd-z9.png" height="110" alt="Accretion rate versus seed mass"></a> |
 | [Starting redshift versus seed mass](../../results/v3/parameter_maps/seedredshift_mass_maps/v3_seedredshift_mass_map_hza-capers-lrd-z9.png) | Required average Eddington ratio for each seed mass and starting redshift. | <a href="../../results/v3/parameter_maps/seedredshift_mass_maps/v3_seedredshift_mass_map_hza-capers-lrd-z9.png"><img src="../../results/v3/parameter_maps/seedredshift_mass_maps/v3_seedredshift_mass_map_hza-capers-lrd-z9.png" height="110" alt="Starting redshift versus seed mass"></a> |
 
+In the starting-redshift maps, hatching marks seeds more massive than the
+observed black hole. Reaching the target would require mass loss. A seed
+equal to the target mass requires zero growth.
+
 ## Primary and expanded samples
 
 | Figure | Description | Preview |

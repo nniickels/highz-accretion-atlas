@@ -8,13 +8,15 @@ independent objects:
 
 - Bogdán et al. (2024), Nature Astronomy 8, 126--133,
   DOI `10.1038/s41550-023-02111-9`, arXiv `2305.15458v2`.
-- Zou et al. (2026), accepted by ApJ, arXiv `2603.24893v2`.
+- [Zou et al. (2026), ApJ 1010, 164](https://doi.org/10.3847/1538-4357/aea0cc),
+  arXiv `2603.24893v2`.
 
 Goulding et al. (2023), ApJL 955 L24, DOI
 `10.3847/2041-8213/acf7c5`, arXiv `2308.02750v3`, supplies the companion
-spectroscopic and host-galaxy context used in the audit. The three
-downloaded source archives have SHA-256 hashes recorded in the v3 dataset manifest.
-The extraction date is 2026-08-27.
+spectroscopic and host-galaxy context used in the audit. The [source registry](../../data/source_provenance_registry.csv)
+records the three archive hashes. The [provenance manifest](../../data/manifests/source-provenance-manifest.json)
+records the registry hash. The 2026-08-27 extraction used Zou et al. v1.
+The 2026-09-03 check against v2 left the measurements and interpretation unchanged.
 
 ## Identity and source values
 

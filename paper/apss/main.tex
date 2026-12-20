@@ -32,29 +32,27 @@ ORCID: \href{https://orcid.org/0009-0002-3442-5237}{0009-0002-3442-5237}}
 
 % Reset math weight after the template has typeset the abstract heading.
 \abstract{\unboldmath
-We use measurements from the James Webb Space Telescope (JWST) to test how seed
-mass, accretion rate, starting time, radiative efficiency and mergers
-affect black-hole growth at $z\geq4$. We present growth requirements and
-parameter maps for 248 black holes and candidates, including 231 primary
-objects with broad Balmer-line masses. The maps cover 18,972,000 grid
-evaluations. We propagate reported mass errors
-and test mass shifts, alternative measurements and calibration scatter.
+We compile 365 measurements of black holes and candidates at $z\geq4$
+identified with the James Webb Space Telescope (JWST). We link growth
+requirements and parameter maps to the adopted masses of 248 objects,
+including 231 primary objects with broad Balmer-line masses. The maps
+contain 18,972,000 grid evaluations.
 For $100\,M_\odot$ seeds formed at $z=30$, radiative efficiency $\epsilon=0.1$,
 and no mergers, ten primary objects require lifetime-average Eddington
 ratios above unity. These include all seven H$\beta$ objects and three of
 224 H$\alpha$ objects. The two groups differ in redshift and survey selection.
 Of 218 primary objects with reported mass errors, seven exceed unity in at
-least 95\% of draws. After a 0.5-dex mass reduction, five meet this criterion.
-Using the uncorrected H$\beta$ mass or the H$\alpha$ mass for
-RUBIES-EGS-55604 reduces the count to four.
-Among 162 primary objects with separate calibration scales, adding independent
-scatter reduces the number meeting the 95\% threshold from three to one.
-Reducing only the efficiency to $\epsilon=0.05719$,
-the ideal thin-disc efficiency for zero spin,
-allows all 248 central mass estimates to be reached without
-lifetime-average accretion above the Eddington limit. Independent mass
-measurements would test whether the highest growth requirements survive
-systematic mass revisions.}
+least 95\% of draws. Five retain this probability threshold after a
+0.5-dex mass reduction. All five have H$\beta$ masses and are flagged
+as little red dots or compact red sources. Using the uncorrected H$\beta$
+mass or the H$\alpha$ mass for RUBIES-EGS-55604 reduces the count to four.
+Of the 162 primary objects tested for calibration scatter, three meet
+the 95\% threshold at the adopted masses. Only RUBIES-EGS-55604 remains
+above it with added scatter, assumed to be 0.5 dex for this object.
+At the zero-spin thin-disc efficiency $\epsilon=0.05719$, all 248 central
+masses are reachable below unity from $z=30$. The concentration of
+high growth requirements among compact red sources makes independent
+checks of their line widths and mass estimates particularly important.}
 
 \keywords{Supermassive black holes, Accretion, Active galactic nuclei, High-redshift galaxies, Astronomical catalogs}
 
@@ -103,8 +101,10 @@ The measurements represent 353 provisional objects and 352 host systems.
 We include objects for which JWST first revealed evidence of accretion
 or linked a detection at another wavelength to its high-redshift host.
 We require identifiable sources and documented measurements, including
-the mass estimator and lensing treatment where applicable. Coverage is
-incomplete. Of the 17 broad H$\alpha$ emitters at $z\geq4$ in
+the mass estimator and lensing treatment where applicable. We screened
+published tables and individual source descriptions for identifiers,
+redshifts and evidence of accretion. We checked for overlap using names,
+coordinates and redshifts where available. Coverage is incomplete. Of the 17 broad H$\alpha$ emitters at $z\geq4$ in
 \citet{zhanggoods}, eight match existing objects and nine enter here.
 We also include GS-9209 \citep{carnall23} and COS-66964 \citep{akins25}.
 Table~\ref{tab:scale} summarizes the catalogue and analysis sample sizes.
@@ -117,8 +117,9 @@ Table~\ref{tab:sources} lists the contributing source families.
 
 \subsection{Adopted measurements and analysis samples}
 
-We select studies that add objects and use later measurements of known
-objects to correct identifications or lensing estimates and to test alternatives.
+A new source family must add at least one object. For known objects we
+use subsequent measurements to correct identifications or lensing estimates
+and to test selected alternatives. We do not collect every remeasurement.
 We adopt one measurement per object and record its source, method,
 uncertainty, version and reason for selection
 (Appendix~\ref{app:identities}).
@@ -137,9 +138,12 @@ probable when the evidence favours an AGN but leaves substantial uncertainty. Ca
 alternative interpretation enter only the expanded sample if eligible.
 Four JADES objects enter only the expanded sample because their individual
 H$\beta$ detections remain tentative despite broad emission in the stacked
-spectrum. We also restrict GS-200679 to the expanded sample.
-Its spectrum lacks the [O~III] coverage needed to rule out an outflow
-as the origin of the broad H$\alpha$ emission \citep{juodzbalis2026}.
+spectrum. Without [O~III] coverage, \citet{juodzbalis2026} could not
+rule out an outflow in GS-200679 and classified it as tentative.
+It enters only the expanded sample. The nine new GOODS-N objects also lack
+[O~III] widths, but \citet{zhanggoods} favour a broad-line region based
+on the H$\alpha$ widths and broad-to-narrow flux ratios. We retain
+these nine as probable AGN in the primary sample.
 COSMOS3D-13852 remains in the primary sample on the basis of its
 published broad-line AGN identification; we test possible scattering bias in
 Section~\ref{sec:credibility}.
@@ -191,8 +195,8 @@ partial independent coverage. The fixtures and verification commands are in
 OpenAI models \texttt{gpt-5.6-sol}, \texttt{gpt-6-astra}, and
 \texttt{gpt-6.1-sol} assisted with extracting published measurements,
 developing and reviewing code, and writing repository documentation.
-Codex also assisted with the literature review, sensitivity analyses
-and manuscript revisions. Section~\ref{sec:validation} describes
+Codex also assisted with literature review, sensitivity analyses,
+and manuscript drafting and revision. Section~\ref{sec:validation} describes
 the source checks and their coverage. The author is responsible for the
 analysis, interpretation, and final manuscript.
 
@@ -290,17 +294,15 @@ with 10,000 draws per object. Each draw has equal probability of falling above
 or below the central mass, with its distance drawn from a half-normal
 distribution scaled by the corresponding upper or lower error. The central
 value is thus treated as a median. We use the quoted errors as one-sigma
-Gaussian scales, including when their confidence level is unspecified;
-we do not rescale them to a common confidence level. The adopted JADES records,
-including GN-38509, do not establish the confidence-level
-convention; MACS0416-Y1 also has an unspecified interval confidence level.
-This is an approximation
-to the reported intervals, not a reconstruction of the source posterior.
-Redshifts are held fixed. For each sampled mass, we calculate the required
-average Eddington ratio and report the fraction of draws above unity, denoted
-$P$. Thus $P\geq0.95$ means that at least 95\% of draws exceed unity under
-this error model and the fixed growth assumptions. It is not a uniformly
-calibrated confidence statement across the sample. Quoted errors also differ
+Gaussian scales without rescaling them. The adopted JADES records,
+including GN-38509, do not specify an interval confidence level, nor does
+the mass estimate for MACS0416-Y1. The sampling approximates the reported
+intervals without reconstructing the source posteriors.
+At fixed redshift, we define $P$ as the probability that the required
+average Eddington ratio exceeds unity under the adopted mass-error model
+and growth assumptions. Unless otherwise specified, we estimate $P$ by
+the fraction of Monte Carlo draws above unity. The criterion $P\geq0.95$
+does not give a uniform confidence level across the sample. Quoted errors also differ
 in whether they include calibration scatter.
 Probability calculations use objects with reported mass uncertainties (Table~\ref{tab:scale}).
 
@@ -313,16 +315,23 @@ require an average Eddington ratio above 1 under the reference model.
 We repeat the shifts for each Balmer line while holding masses from the
 other line fixed. We also compare the groups over the redshift
 range they share.
+For the alternative virial masses of UNCOVER-20466, RUBIES-EGS-55604
+and RUBIES-EGS-49140,
+we calculate $P$ analytically from the reported log-mass errors.
+The remaining objects retain their Monte Carlo probabilities.
 Sampling and conversion details are given in Appendix~\ref{app:implementation}.
 
 At offsets of 0 and $-0.5$ dex, we also test independent calibration
 scatter for 171 expanded objects, including 162 primary objects.
-Each has reported mass errors and a separately quantified calibration scale.
-We take that scale (0.3--0.5 dex) as the standard deviation of a zero-mean
-Gaussian in log mass. The tabulated mass errors of \citet{fei2026}
+We add a zero-mean Gaussian in log mass with a standard deviation of
+0.3--0.5 dex. \citet[Table~5]{kocevski2025} report mass errors
+but no separate calibration scatter. For their six objects in the primary
+sample, we assume an additional 0.5 dex to test sensitivity to the typical
+uncertainty of single-epoch virial masses \citep{shen2013}. The tabulated mass errors of \citet{fei2026}
 exclude the 0.3 dex scatter discussed after their equation~1. We add it
-only in this test. We omit objects whose errors already include scatter,
-such as GN-38509 and ZS7, or whose additional scatter is unspecified.
+only in this test. We exclude objects whose errors already include scatter,
+such as GN-38509 and ZS7. Apart from the six above, we require a separate
+calibration scale.
 We integrate the error model with and without added scatter. For symmetric
 errors we add the variances and evaluate the normal tail.
 For asymmetric errors we convolve the two half-normal distributions with
@@ -348,12 +357,14 @@ Two maps per object show how the growth requirement changes with seed mass
 and either accretion rate or starting redshift. The first varies spin-dependent
 efficiency and merger contribution at $z_{\rm seed}=30$; the second fixes
 $\epsilon=0.1$ and assumes no mergers. Together, the 496 maps contain
-18,972,000 grid evaluations using central mass estimates.
+18,972,000 grid evaluations at fixed observed redshift and central mass.
+In the seed--onset maps, 33,900 evaluations across 25 objects have seeds
+more massive than the target. We mask these histories because they require mass loss.
 
-Uncertainty calculations use 10,000 draws for each of 235 objects; the
-remaining 13 contribute central-mass results only. Mass-offset tests reuse
-the same draws. These counts exclude unresolved object matches and objects
-without suitable masses.
+The reference calculation uses 10,000 Monte Carlo mass draws for each of
+235 objects. The other 13 contribute central masses only. The mass shifts
+reuse the reference draws. Duty-cycle calculations use a separate set of
+10,000 draws per sampled object, shared across its three burst rates.
 Appendix~\ref{app:product-files} gives file locations, parameter grids,
 selection flags, and additional table products. The four-target earlier-onset
 extension is reported separately in Appendix~\ref{sec:pbh-v4}.
@@ -383,8 +394,8 @@ $6.986\leq z\leq7.1883$. Both H$\beta$ objects and none of the five
 H$\alpha$ objects in this range exceed unity. With so little overlap, we
 cannot separate the effects of mass estimator, redshift and survey selection.
 
-The shorter growth time at $z=10.603$ places GN-z11 fourth in the expanded-sample
-required-rate ranking despite its smaller mass.
+With the adopted ultraviolet mass, GN-z11 ranks fourth in the expanded
+sample because of the short growth time at $z=10.603$.
 
 
 \marginpar{\normalfont\small\raggedright Table~\ref{tab:top}\\here.}
@@ -394,8 +405,8 @@ required-rate ranking despite its smaller mass.
 
 Of the ten primary objects above unity at their central masses, eight
 remain above it at the 16th percentile and seven have $P\geq0.95$
-(Fig.~\ref{fig:uncertainty}). The calculation uses the 218 primary objects with reported mass errors;
-Table~\ref{tab:top} records their calibration coverage. Appendix~\ref{app:measurement-checks} gives the expanded-sample
+(Fig.~\ref{fig:uncertainty}). The calculation uses the 218 primary objects with reported mass errors.
+Table~\ref{tab:top} lists calibration details for the ten objects above unity. Appendix~\ref{app:measurement-checks} gives the expanded-sample
 percentile counts.
 
 
@@ -421,19 +432,26 @@ Of the 162 primary objects tested for calibration scatter, three have
 $P\geq0.95$ at zero offset using reported errors alone
 (Table~\ref{tab:calibration}). Adding scatter lowers $P$ from above 0.999
 to 0.745 for J0910\_2028\_12910 and from 0.997 to 0.901 for J1007\_AGN.
-Only RUBIES-EGS-55604 retains $P\geq0.95$ in this subset, with $P=0.979$
-even after a $-0.5$ dex shift. The other four of the original seven objects
-with $P\geq0.95$ lack a separate scale for this test.
+Only RUBIES-EGS-55604 retains $P\geq0.95$. With the assumed 0.5 dex
+of scatter and a $-0.5$ dex mass shift, it has $P=0.979$.
+Excluding the six objects from \citet{kocevski2025} leaves 156 primary
+objects in the test. At zero offset, two meet the probability threshold before adding
+scatter and none afterwards. Four of the original seven lie outside this test.
+The mass error for UNCOVER-20466 already includes virial scatter.
+The other three lack a separate calibration scale.
 
 
 \marginpar{\normalfont\small\raggedright Table~\ref{tab:calibration}\\here.}
 
 
-Replacing the 44 matching Baccus measurements with their published values
-and varying the treatment of
-unmatched or uncertain identities leaves the threshold counts and five
-highest-ranked objects unchanged. Alternative measurements for six other
-objects also leave them below the reference threshold
+For the 44 objects matched between the preprint and published catalogues
+of \citet{baccus2026}, replacing the adopted inputs with the published
+values changes neither the reference threshold counts nor the five
+highest ranks in either sample. This test covers revisions within one
+study. The H$\alpha$ measurement of RUBIES-EGS-55604 from the same paper
+is a separate comparison with the adopted H$\beta$ mass from another study
+(Section~\ref{sec:credibility}). For six objects with alternative
+catalogue measurements, all the compared estimates remain below unity
 (Appendix~\ref{app:measurement-checks}).
 
 
@@ -447,12 +465,17 @@ $\epsilon=0.05719$, the ideal thin-disc efficiency for a non-spinning black hole
 ($a=0$; \citealt{bardeen1972}), leaves no objects in either sample above unity at their central masses
 (Table~\ref{tab:scenarios}). Each test changes one reference parameter.
 
+With $z_{\rm seed}=20$ and $\epsilon=1-\sqrt{8/9}$, Eq.~\ref{eq:required-rate} gives ratios above
+unity for one primary object, CAPERS-LRD-z9 (1.021), and one additional
+expanded-sample object, GN-z11 (1.026). For these two central masses, the
+shorter growth time offsets the gain from the lower efficiency.
+
 
 \marginpar{\normalfont\small\raggedright Table~\ref{tab:scenarios}\\here.}
 
 
-GN-z11 requires an average Eddington ratio of 1.437 under the reference
-assumptions. Delaying seeding to $z=20$ raises this to 1.880, above
+At $\epsilon=0.1$, GN-z11 requires an average Eddington ratio of 1.437
+for $z_{\rm seed}=30$. Delaying seeding to $z=20$ raises this to 1.880, above
 UNCOVER-20466's 1.733, reversing their order.
 Appendix~\ref{app:seed-timing} shows the dependence on seed mass and
 starting redshift for both objects.
@@ -472,14 +495,25 @@ Appendix~\ref{app:compatibility} gives the fractions of objects whose masses
 can be reproduced from each seed-mass range under specified accretion rates,
 spin-dependent efficiencies, and merger contributions.
 
+We compare our masses and redshifts for GN-z11, A2744-QSO1, UNCOVER-20466
+and CEERS-00717 with those in \citet[Table~1, rows 6, 8, 10 and 24]{dayal2024}.
+For A2744-QSO1 we use the H$\alpha$ mass in row 8 (ID 13123).
+Row 3 gives an H$\beta$ estimate for the same object.
+We apply Eq.~\ref{eq:required-rate} with $100\,M_\odot$ seeds,
+$\epsilon=0.1$ and no mergers. At $z_{\rm seed}=25$, substituting our
+adopted masses and redshifts changes each required ratio by less than 0.008.
+Moving the start to $z_{\rm seed}=30$ then lowers the ratios by
+0.142, 0.045, 0.096 and 0.048, respectively.
+
 \subsection{External dynamical-mass check: A2744-QSO1}
 \label{sec:direct}
 
 For A2744-QSO1, we compare the virial mass adopted in the catalogue
 $\log_{10}(\mbh/M_\odot)=7.3\pm0.2$ \citep{greene2024} with the independent MOKA3D dynamical mass estimate $7.7\pm0.3$ \citep{juodzbalis_direct2025}, using $z=7.04$
 and the reference model. The dynamical estimate depends on lens reconstruction and inclination.
-Using symmetric normal approximations to the quoted log-mass errors, the
-required average Eddington ratio rises from 0.929 to approximately unity, with
+We calculate the quantiles and probabilities analytically for both masses,
+assuming symmetric Gaussian errors in log mass. The required average
+Eddington ratio rises from 0.929 to approximately unity, with
 16th--84th percentile intervals of 0.895--0.964 and 0.947--1.052,
 respectively. For the dynamical mass, $P(\overline{f}_{\mathrm{Edd,req}}>1)=0.497$;
 the small departure from unity depends on the cosmic-age approximation
@@ -519,19 +553,30 @@ but below unity for $10^5M_\odot$ seeds.
 \subsection{Mass measurements and follow-up priorities}
 \label{sec:credibility}
 
-The five primary objects retaining $P\geq0.95$ after a $-0.5$ dex mass shift
-are priorities for independent mass measurements. Table~\ref{tab:top}
-gives the mass reductions needed to bring their central required ratios
-to unity; Table~\ref{tab:actions} identifies the relevant measurement limitations.
+All five primary objects retaining $P\geq0.95$ after the $-0.5$ dex
+shift have H$\beta$ masses and carry the catalogue flag for little red
+dots or compact red sources (\texttt{lrd\_flag}). The contributing studies
+use different colour and size criteria. A common bias in the inferred
+virial widths could move several objects together. Of these five, only RUBIES-EGS-55604 enters the independent scatter
+test, with an assumed scale of 0.5 dex. Tables~\ref{tab:top} and~\ref{tab:actions} give the mass reductions
+needed to reach unity and the measurement limitations, respectively.
 
 \marginpar{\normalfont\small\raggedright Table~\ref{tab:actions}\\here.}
 
+\citet{rusakov2026} find evidence for electron scattering around narrow
+intrinsic line cores in little red dots. The different
+H$\alpha$, H$\beta$ and Pa$\beta$ profiles of GN-28074 at $z=2.26$
+cannot be reproduced jointly by the simple scattering models tested by
+\citet{brazzini2025}. These results give no universal correction.
 \citet{lin2025} discuss possible 1--2 dex virial-mass overestimates from
 electron scattering. Applying these shifts to COSMOS3D-13852 lowers its
 required average ratio to 1.115 and 0.916, respectively, under the reference
 assumptions. Its reduction to the threshold is 1.576 dex, within that range.
-These shifts test a possible bias whose magnitude remains unmeasured for
-this object.
+Across the five objects, the reductions to unity span 1.541--1.921 dex.
+As an illustration, lowering their adopted masses by 1.6 dex would bring
+COSMOS3D-13852 and RUBIES-EGS-55604 below unity at their central values
+and leave the other three above it. This test assigns no probability to
+such a bias.
 
 For RUBIES-EGS-55604, \citet[Table~5]{kocevski2025} report
 $\log_{10}(M_{\rm BH}/M_\odot)=9.31$ with dust correction and 8.36
@@ -544,8 +589,14 @@ number with $P\geq0.95$ after the shift from five to four.
 
 For UNCOVER-20466, the three virial estimates in Table~3 of
 \citet{jones20466} give $\log_{10}(M_{\rm BH}/M_\odot)=7.45$, 7.57 and 7.58.
-At $z=8.50$, the required ratios are 1.28--1.31, compared with 1.45 for
-the adopted log mass of 8.17. After a further $-0.5$ dex shift,
+At $z=8.50$ the ratios are 1.283--1.313. Each estimate moves the object
+from second to fourth in the primary sample. The largest gives 1.3133,
+just below 1.3136 for COSMOS3D-13852. At fixed growth parameters the minimum seed
+mass scales linearly with the adopted mass. For growth from equality
+with $\epsilon=0.1$, $f_{\rm cap}=1$ and no mergers, the minimum falls
+from $1184\,M_\odot$ to $226$--$304\,M_\odot$
+(Eq.~\ref{eq:pbh-minimum-seed}). Appendix~\ref{sec:pbh-v4} retains the adopted
+log mass of 8.17. Shifting the three alternative masses by $-0.5$ dex gives
 $P=0.960$--$0.981$ for Gaussian log-mass errors of 0.40 dex, which already
 include calibration scatter.
 
@@ -560,9 +611,19 @@ Adding GS-200679 or restricting the primary sample to the 214 secure
 identifications leaves ten objects above unity and seven with $P\geq0.95$.
 For CEERS-1019, \citet{larson2023} report broad H$\beta$ at $2.5\sigma$.
 \citet{marques2024} find $2.2\sigma$ and discuss a stellar origin.
-Adding this candidate to the primary sample would raise the counts
-to 11 of 232 at the adopted masses and 8 of 219 with reported errors. For GN-z11, a Balmer-line
-mass estimate would test the result obtained from ultraviolet lines.
+Zamora et al. (2025, \href{https://arxiv.org/abs/2512.09022v1}{arXiv:2512.09022v1}) resolve broad H$\beta$ and [O~III] emission over
+about 1~kpc and favour an outflow that stellar feedback could power.
+We retain CEERS-1019 only in the expanded sample. Treating the broad
+H$\beta$ component as virial and including the object in the primary
+sample would raise the counts to 11 of 232 at the adopted masses and 8 of 219 with reported errors.
+
+The rank of GN-z11 depends on the interpretation of its ultraviolet lines
+\citep{maiolino2024}. The optical spectrum favours a starburst and allows
+a weak broad H$\alpha$ component \citep{alvarez2025}. Very massive stars
+can account for the stellar wind features and broad He~II emission in
+the deeper ultraviolet spectrum (Chen et al. 2026, \href{https://arxiv.org/abs/2608.12699v3}{arXiv:2608.12699v3}). An active nucleus remains
+possible. The growth constraints for GN-z11 assume that the adopted
+ultraviolet estimator traces a black hole.
 
 \subsection{Limitations}
 \label{sec:limits}
@@ -596,19 +657,20 @@ findings are:
 $z=30$, $\epsilon=0.1$, and no mergers, ten of the 231 primary objects
 require average Eddington ratios above unity. Seven exceed unity in at
 least 95\% of mass-error draws, and five retain this threshold after a
-0.5-dex downward mass shift. Either alternative mass for RUBIES-EGS-55604
-reduces the latter count to four.
+0.5-dex downward mass shift. Substituting the uncorrected H$\beta$ mass
+or the H$\alpha$ mass for RUBIES-EGS-55604 reduces the latter count to four.
 \item Seven of the ten objects above unity have H$\beta$ masses.
 Only seven primary objects lie in the redshift range shared by both lines,
 so the comparison cannot isolate the effect of the mass estimator.
-\item Among 162 primary objects with separate calibration scales, adding
-independent scatter reduces the number with $P\geq0.95$ from three to one
-at the adopted mass scale.
+\item Among 162 primary objects tested at the adopted mass scale,
+adding independent calibration scatter reduces the number with $P\geq0.95$
+from three to one. The sole remaining object is RUBIES-EGS-55604,
+one of six for which we assume 0.5 dex of scatter.
 \item Reducing only the efficiency to $\epsilon=0.05719$ permits every
 expanded-sample central mass to be reached with an average Eddington ratio
 below unity. Larger seeds also reduce the required rates. At the reference
-efficiency $\epsilon=0.1$, delaying onset to $z=20$ makes GN-z11 the
-highest-ranked object, with a required average Eddington ratio of 1.880.
+efficiency $\epsilon=0.1$, delaying onset to $z=20$ places GN-z11 first in the
+expanded sample (1.880) if its ultraviolet mass estimate is valid.
 \end{itemize}
 
 Growth models must explain how gas supply and accretion histories could
@@ -621,19 +683,24 @@ to the observational inputs.
 \section*{Data and code availability}
 
 The \href{https://github.com/nniickels/highz-accretion-atlas/tree/327c0b7e7b460c7b3a6edff7b7d0efde5c267e6c}{catalogue and analysis code}
-are available at commit \texttt{327c0b7e7b46}. This revision includes the
+at commit \texttt{327c0b7e7b46} supply the reference inputs and results.
+This revision plots seeds above the target mass at zero accretion.
+It predates the RUBIES-EGS-49140 test (Appendix~\ref{app:measurement-checks})
+and the revised calibration labels. The calibration probabilities are unchanged.
+The revision includes the
 \href{https://github.com/nniickels/highz-accretion-atlas/blob/327c0b7e7b460c7b3a6edff7b7d0efde5c267e6c/src/internal/calibration_sensitivity.py}{calibration script}
 and \href{https://github.com/nniickels/highz-accretion-atlas/blob/327c0b7e7b460c7b3a6edff7b7d0efde5c267e6c/results/v3/selected_samples/tables/calibration_sensitivity.csv}{results}
 for Table~\ref{tab:calibration}. Running
 \texttt{python -m src.internal.publication\_selection} verifies the sample
-selection, alternative masses and sensitivity tests in
+selection and the sensitivity tests tabulated in
 \path{results/v3/selected_samples/tables/} against the catalogue inputs.
-The four additional tables described in Appendix~\ref{app:product-files} are
-generated by \path{src/internal/catalogue_products.py}, with settings in
-\path{data/scenarios/catalogue_growth_comparisons.json} and input and output
-hashes in \path{data/manifests/v3-dataset-manifest.json}.
-Earlier-onset inputs and products are in
-\path{data/scenarios/v4_pbh_growth.json} and \path{results/v4/}.
+The same directory contains \path{matched_literature_comparison.csv}
+for the four Dayal comparisons.
+For the additional tables (Appendix~\ref{app:product-files}), see
+\path{src/internal/catalogue_products.py} and \path{data/manifests/v3-dataset-manifest.json}.
+The growth-track and boundary figures use \path{src/internal/apss_figures.py}.
+Earlier-onset inputs and results are in \path{data/scenarios/v4_pbh_growth.json}
+and \path{results/v4/}.
 Pinned dependencies and reproduction commands are in
 \path{requirements/core.txt} and \path{docs/guides/reproducibility.md}.
 \par
@@ -651,7 +718,7 @@ Pinned dependencies and reproduction commands are in
 
 The catalogue includes CAPERS-LRD-z9 \citep{taylor25expansion},
 CANUCS-LRD-z8.6 \citep{tripodi25expansion}, J1007\_AGN
-\citep{schindler25expansion}, MACS0416-Y1 \citep{takechi26expansion}, and
+\citep{schindler25expansion}, MACS0416-Y1 (Takechi et al. 2026, \href{https://arxiv.org/abs/2605.14922v1}{arXiv:2605.14922v1}), and
 SAPPHIRES-ID-8760 \citep{fudamoto25expansion}. The first four have Balmer-line
 mass estimates. MACS0416-Y1 enters the expanded sample because its broad-line
 detection is tentative; the D2 component is treated as one nucleus in one
@@ -661,6 +728,11 @@ from numerical growth calculations; weak H$\beta$ emission and an unidentified
 foreground contaminant limit its AGN interpretation. The revised CANUCS
 analysis by \citet{morishita2026context} provides further evidence for the
 same object and reuses Tripodi's mass.
+
+The catalogue uses the versions available by the cutoff for GHZ2
+(\href{https://arxiv.org/abs/2511.03035v2}{arXiv:2511.03035v2}), SAPPHIRES-ID-8760
+(\href{https://arxiv.org/abs/2503.15597v1}{arXiv:2503.15597v1}) and the UHZ1 X-ray reanalysis
+(\href{https://arxiv.org/abs/2603.24893v2}{arXiv:2603.24893v2}).
 
 For J1007\_AGN we adopt the observed H$\beta$ mass
 $(1.152^{+1.011}_{-0.463})\times10^8 M_\odot$ while the authors favor a dust-attenuated interpretation. Their
@@ -672,7 +744,7 @@ systematic envelope combines different assumptions, including an assumed
 Eddington luminosity bound, and is not sampled as a measured interval.
 
 Auxiliary coordinates are attributed in the registry to THRILS
-\citep{hutchison2025}, UHZ1 spectroscopy \citep{goulding2023}, the versioned
+(Hutchison et al. 2025, \href{https://arxiv.org/abs/2512.12509v1}{arXiv:2512.12509v1}), UHZ1 spectroscopy \citep{goulding2023}, the versioned
 JADES DR3 GOODS-S prism catalogue and JWST programme 3659 (GS-9209).
 
 \subsection{Expanded-sample membership}
@@ -692,17 +764,24 @@ is supported by the stacked spectrum \citep{juodzbalis2026}.
 GLIMPSE-38548 and GLIMPSE-7404 also enter the expanded sample only;
 the catalogue classifies them as tentative broad-H$\alpha$ AGN \citep{fei2026}.
 GS-200679 has tentative broad H$\alpha$ emission \citep{juodzbalis2026}.
-The weak broad
-H$\beta$ component of MACS0416-Y1 may include outflow emission \citep{takechi26expansion}.
+\href{https://arxiv.org/abs/2605.14922v1}{Takechi et al. (2026)} favour a broad-line region in MACS0416-Y1.
+The fitted widths of the broad H$\beta$ and [O~III] components differ by
+about $1\sigma$. We therefore allow for a possible outflow contribution and
+include MACS0416-Y1 only in the expanded sample.
 
 
 \subsection{Adopted measurements and uncertain object matches}
 \label{app:identities}
 
-The catalogue fields
-\texttt{evidence\_status} and \texttt{evidence\_status\_basis} record the
-evidence classification and its source-based rationale. For three pairs of entries,
-it remains unclear whether both refer to the same object: Baccus
+The fields \texttt{evidence\_status} and \texttt{evidence\_status\_basis}
+give the grade of the adopted measurement and the reason for it.
+For RUBIES-EGS-927271 (DJA-8219), we retain the broad H$\alpha$ fit of
+\citet{kocevski2025} and classify the detection as secure.
+\citet{hviding2025} also detect broad emission, whereas
+\citet{zhang2026} favour a single narrow component.
+
+We could not establish whether the two records in each of three pairs
+refer to the same object. The pairs are Baccus
 GDS\_1210\_9515 and JADES GS-8083; GS-10013704 and Scholtz 99671;
 and Scholtz 16745 and 208643. All six entries are excluded from the analysis.
 For CEERS-2782, we adopt the higher-signal-to-noise RUBIES-EGS-50052 spectrum
@@ -723,21 +802,16 @@ masses. Among the 235 objects with reported errors, 13 exceed unity at the
 16th percentile, eleven have $P\geq0.95$, and 19 exceed unity at the
 84th percentile.
 
-The adopted Baccus \& Xu measurements come from \texttt{arXiv:2512.03281v1}.
-We retain this version as the catalogue baseline to separate measurement
-revisions from changes in sample membership. The bibliography cites the published article; the measurement records
-identify the preprint version supplying the adopted values. We test the
-published measurements below, keeping the object selection fixed to isolate
-the effect of the measurement changes. Incorporating the published sample
-in full would also require reviewing its membership and classifications.
-We matched 44 catalogue objects to the published sample using identifiers
-and sky positions. For this sensitivity test, we replaced their preprint values with
-the redshifts, black-hole masses, and mass uncertainties reported in Table~1
-of \citet{baccus2026}. The threshold counts and the five highest-ranked objects
-remain unchanged in both samples (Table~\ref{tab:baccusjoint}). Of five
-unmatched records, one is excluded for uncertain identity; retaining or
-omitting the other four leaves these results unchanged. Omitting them leaves
-227 primary and 244 expanded-sample objects.
+We adopt the Baccus \& Xu preprint measurements
+(\href{https://arxiv.org/abs/2512.03281v1}{\texttt{arXiv:2512.03281v1}}).
+To isolate the effect of revisions at fixed membership, we matched 44 of
+the 49 catalogue objects by identifier and position and substituted the
+redshifts, masses and errors from \citet[Table~1]{baccus2026}.
+The threshold counts and the five highest-ranked objects remain unchanged
+in both samples (Table~\ref{tab:baccusjoint}). Of the five unmatched
+objects, one is excluded for uncertain identity. Omitting the other four
+leaves 227 primary and 244 expanded objects with the same threshold counts
+and top five. The test covers only the matched subset of the published study.
 
 
 \marginpar{\normalfont\small\raggedright Table~\ref{tab:baccusjoint}\\here.}
@@ -756,8 +830,16 @@ reference threshold remain the same.
 Seven pairs of catalogue measurements for six objects (two for CEERS-2782)
 span mass shifts of $-0.600$ to $+0.949$ dex and shifts in $\overline{f}_{\mathrm{Edd,req}}$ of
 $-0.083$ to $+0.121$ (Fig.~\ref{fig:sensitivity}). Both required Eddington ratios remain below
-unity in every pair. The comparison for UNCOVER-20466 in
-Section~\ref{sec:credibility} uses an external estimate.
+unity in every pair. The cross-study substitutions for UNCOVER-20466
+and RUBIES-EGS-55604 (Section~\ref{sec:credibility}) are separate from these pairs.
+
+RUBIES-EGS-49140 enters only the expanded sample. Replacing the adopted
+log mass of 8.26 \citep{taylor2025} with $7.73^{+0.0052}_{-0.0055}$ at
+$z=6.6852$ \citep[Table~1]{baccus2026} lowers the count above unity at
+the central masses from 17 to 16. After the $-0.5$ dex shift, six objects
+have $P\geq0.95$ with either the adopted mass or the uncorrected
+H$\alpha$ log mass of $8.57\pm0.07$ at $z=6.687$. The dust-corrected value
+of $9.11\pm0.07$ raises this count to seven \citep[Table~5]{kocevski2025}.
 
 
 \marginpar{\normalfont\small\raggedright Fig.~\ref{fig:sensitivity}\\here.}
@@ -768,14 +850,20 @@ Section~\ref{sec:credibility} uses an external estimate.
 
 In \path{data/processed/v3/}, \path{v3_accreting_measurements.csv}
 contains the measurement records, and \path{v3_accreting_objects.csv}
-contains one adopted record per provisional object. Join them using
-\texttt{measurement\_id} and \texttt{physical\_object\_id};
-\texttt{host\_system\_id} links systems assigned to the same host.
-The measurement table records the adopted choice in
-\texttt{preferred\_measurement\_flag} and its reason.
+lists one adopted record per object.
+
+Joining on
+\texttt{physical\_object\_id} retains all 365 measurements, including 12 alternatives.
+Matching on \texttt{measurement\_id} as well selects the 353 adopted records.
+\texttt{host\_system\_id} groups objects in the same host. The fields
+\texttt{preferred\_measurement\_flag} and \texttt{preferred\_measurement\_reason}
+identify the adopted record and explain the choice.
 Masses are tabulated as $\log_{10}(M_{\rm BH}/M_\odot)$, with
-uncertainties in dex. Redshift is dimensionless; coordinates are in degrees. Empty numeric cells denote missing values, not
-zeros. Limits and conditional masses have separate flags.
+uncertainties in dex. Redshift is dimensionless and coordinates are in degrees.
+Empty numeric cells denote missing values. The five black-hole mass upper
+limits carry the tag \texttt{bh\_mass\_is\_an\_upper\_limit\_from\_line\_width} in
+\texttt{source\_caveat\_tags}. For eight virial masses the origin of the broad
+lines is uncertain. These records have \texttt{conditional\_mass\_flag} set to true.
 The file
 \path{results/v3/selected_samples/tables/publication_object_selection.csv}
 provides \path{publication_primary_flag} and
@@ -816,13 +904,13 @@ points per object. It assumes $z_{\rm seed}=30$ and the efficiency prescription
 in Appendix~\ref{app:efficiency}; a contour marks combinations reproducing the
 adopted mass. The seed-mass--starting-redshift map evaluates 150 masses and
 150 starting redshifts at fixed $\epsilon=0.1$ and no merger boost, giving
-22,500 points per object. The two map types therefore contain 76,500 grid
-evaluations per admitted object. These maps use central mass estimates.
+22,500 points per object. Both maps use central masses and together
+contain 76,500 grid evaluations per object.
 
-The object-level products are in \path{results/v3/}; the conservative samples
-and their sensitivity tables are selected in \path{results/v3/selected_samples/}.
-Publication-selection flags must be applied to obtain the admissible counts
-above from the broader archival release. Appendix~\ref{sec:pbh-v4} gives the
+\path{results/v3/tables/v3_all_object_visual_coverage.csv} lists both map
+paths by \path{physical_object_id}, including files under \path{results/v1/}
+and \path{results/v2/}. Apply the flags in \path{results/v3/selected_samples/}
+to reproduce the sample counts. This directory also contains the sensitivity tables. Appendix~\ref{sec:pbh-v4} gives the
 four-target earlier-onset extension: 564 minimum-seed results, 3,102
 seed--onset map entries, and 72 control entries per target, with 10,000
 mass-error draws per target. This extension is reported separately from the
@@ -932,8 +1020,8 @@ Including radiation raises the reference required ratios by 0.14--0.26\%, preser
 primary and 17 expanded-sample objects above unity. Two boundary cases
 change: CEERS-00717's sampled 16th percentile rises from 0.99805 to 1.00003,
 and A2744-QSO1's dynamical-mass requirement rises from 0.9996 to 1.0016.
-Both shifts are much smaller than the uncertainty intervals from the
-mass-error draws.
+Both shifts are much smaller than the uncertainties in the required
+ratios due to the mass estimates.
 
 \subsection{Two-state duty cycle}
 
@@ -963,7 +1051,10 @@ For asymmetric errors with added scatter, we integrate each half-normal
 density out to ten standard deviations using 96-point Gauss--Legendre quadrature.
 For J1007\_AGN, doubling the number of
 integration points changes the probabilities by less than $10^{-13}$.
-Each mass shift translates the original draws for the affected objects.
+For the duty-cycle calculation, the same random seed and the prefix
+\texttt{duty:} on each object identifier generate separate streams.
+The reference draw count excludes these streams and the analytical
+probability calculations.
 The final published Killi mass
 $8^{+0.5}_{-0.4}\times10^8M_\odot$ is converted by transforming both linear
 bounds, giving $\log_{10}(\mbh/M_\odot)=8.90309^{+0.02633}_{-0.02228}$.
@@ -1067,8 +1158,8 @@ reduce compatibility when even the smallest seed grows beyond the observed mass.
 Figure~\ref{fig:seed-timing} extends the two starting redshifts in
 Figure~\ref{fig:boundaries} to $11\leq z_{\rm seed}\leq30$ for UNCOVER-20466
 and GN-z11. Later growth onset increases the required average Eddington ratio;
-larger seeds reduce it. Maps for all objects are available in the repository
-under \texttt{results/v3/parameter\_maps/seedredshift\_mass\_maps/}.
+larger seeds reduce it. Seed--onset maps for 251 objects with eligible masses,
+including all 248 in the expanded sample, are available under \texttt{results/v3/parameter\_maps/seedredshift\_mass\_maps/}.
 
 
 \marginpar{\normalfont\small\raggedright Fig.~\ref{fig:seed-timing}\\here.}
@@ -1077,10 +1168,10 @@ under \texttt{results/v3/parameter\_maps/seedredshift\_mass\_maps/}.
 \section{Earlier accretion onset for four targets}
 \label{sec:pbh-v4}
 
-We compare earlier accretion onset for CAPERS-LRD-z9, UNCOVER-20466, and
-CANUCS-LRD-z8.6, the three highest-ranked primary objects under the
-reference growth model, together with GN-z11 as an expanded-sample UV-mass
-comparison object.
+We test earlier accretion onset for the three highest-ranked primary
+objects in the reference model (CAPERS-LRD-z9, UNCOVER-20466 and
+CANUCS-LRD-z8.6) and for GN-z11, whose ultraviolet mass estimate enters
+only the expanded sample.
 We use the growth component of Eq.~(1) and Section~2 of \citet{dayal2024},
 with an optimistic accretion onset at matter--radiation equality
 ($z_{\rm acc}=3400$), and separately test delayed onset. The seed mass denotes
@@ -1136,7 +1227,7 @@ requires a seed present before equality; its formation, pre-onset growth,
 survival, gas supply, abundance, and external observational constraints remain
 outside this calculation. Section~3 of \citet{dayal2024} additionally models
 halo assembly, gas, star formation, and feedback for UHZ1 and GHZ9.
-\citet{dayal2026} compares astrophysical and primordial seeding using models
+Dayal (2026, \href{https://arxiv.org/abs/2604.20966v1}{arXiv:2604.20966v1}) compares astrophysical and primordial seeding using models
 that include gas supply, star formation, feedback, and population predictions.
 The four-target analysis here isolates the effects of seed mass, accretion
 onset, and radiative efficiency on the required growth.
@@ -1146,7 +1237,7 @@ onset, and radiative efficiency on the required growth.
 \begin{thebibliography}{}
 \expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
 \providecommand{\url}[1]{\href{#1}{#1}}
-\providecommand{\dodoi}[1]{doi:~\href{http://doi.org/#1}{\nolinkurl{#1}}}
+\providecommand{\dodoi}[1]{\url{https://doi.org/#1}}
 \providecommand{\doeprint}[1]{\href{http://ascl.net/#1}{\nolinkurl{http://ascl.net/#1}}}
 \providecommand{\doarXiv}[1]{\href{https://arxiv.org/abs/#1}{\nolinkurl{https://arxiv.org/abs/#1}}}
 
@@ -1157,6 +1248,11 @@ Akins, H.~B., Casey, C.~M., Berg, D.~A., {et~al.} 2025,
   Galactic Nucleus at $z=7$: Early Supermassive Black Hole Growth alongside
   Compact Massive Star Formation?,} ApJL, 980, L29,
   \dodoi{10.3847/2041-8213/adab76}
+
+% type= article
+\bibitem[{\'A}lvarez-M{\'a}rquez et al.(2025)]{alvarez2025}
+{\'A}lvarez-M{\'a}rquez, J., Crespo G{\'o}mez, A., Colina, L., {et~al.} 2025,
+  \bibinfo{title}{Insight into the starburst nature of Galaxy GN-z11 with JWST MIRI spectroscopy,} A\&A, 695, A250, \dodoi{10.1051/0004-6361/202451731}
 
 % type= article
 \bibitem[{Baccus \& Xu(2026)Baccus \& Xu}]{baccus2026}
@@ -1180,6 +1276,11 @@ Bogd{\'{a}}n, {\'{A}}., Goulding, A.~D., Natarajan, P., {et~al.} 2024,
   \dodoi{10.1038/s41550-023-02111-9}
 
 % type= article
+\bibitem[Brazzini et al.(2025)]{brazzini2025}
+Brazzini, M., D'Eugenio, F., Maiolino, R., {et~al.} 2025,
+  \bibinfo{title}{Ruling out dominant electron scattering in Little Red Dots’ Rosetta Stone using multiple hydrogen lines,} MNRAS, 544, L167, \dodoi{10.1093/mnrasl/slaf116}
+
+% type= article
 \bibitem[{Carnall {et~al.}(2023)Carnall, McLure, Dunlop, {et~al.}}]{carnall23}
 Carnall, A.~C., McLure, R.~J., Dunlop, J.~S., {et~al.} 2023,
   \bibinfo{title}{A massive quiescent galaxy at redshift 4.658,}
@@ -1200,23 +1301,10 @@ Chisholm, J., Berg, D.~A., Endsley, R., {et~al.} 2024, \bibinfo{title}{[Ne v]
   \dodoi{10.1093/mnras/stae2199}
 
 % type= article
-\bibitem[{Davis {et~al.}(2026)Davis, Brooks, Trump, {et~al.}}]{davis2026}
-Davis, K., Brooks, M., Trump, J.~R., {et~al.} 2026, \bibinfo{title}{Extreme
-  Emission Line Galaxies in CEERS Are Powered by Star Formation, not AGN,} ApJ,
-  submitted.
-\newblock \doarXiv{2602.23310v1}
-
-% type= article
 \bibitem[{Dayal(2024)Dayal}]{dayal2024}
 Dayal, P. 2024, \bibinfo{title}{Exploring a primordial solution for early black
   holes detected with JWST,} A\&A, 690, A182,
   \dodoi{10.1051/0004-6361/202451481}
-
-% type= article
-\bibitem[{Dayal(2026)Dayal}]{dayal2026}
-Dayal, P. 2026, \bibinfo{title}{Light, heavy, primordial: exploring the diversity
-  of black hole seeding and growth mechanisms in the JWST era,} OJA, submitted.
-\newblock \doarXiv{2604.20966v1}
 
 % type= article
 \bibitem[{Fei {et~al.}(2026)Fei, Fujimoto, Naidu, {et~al.}}]{fei2026}
@@ -1226,11 +1314,12 @@ Fei, Q., Fujimoto, S., Naidu, R.~P., {et~al.} 2026, \bibinfo{title}{A GLIMPSE
   \dodoi{10.3847/1538-4357/ae6248}
 
 % type= article
-\bibitem[{Fudamoto {et~al.}(2025)Fudamoto, {et~al.}}]{fudamoto25expansion}
-Fudamoto, Y., {et~al.} 2025, \bibinfo{title}{SAPPHIRES: A Galaxy Over-Density
-in the Heart of Cosmic Reionization at z=8.47,} preprint.
-\newblock \doarXiv{2503.15597v1}
+\bibitem[{Fudamoto {et~al.}(2026)Fudamoto, Helton, Lin, {et~al.}}]{fudamoto25expansion}
+Fudamoto, Y., Helton, J.~M., Lin, X., {et~al.} 2026,
+  \bibinfo{title}{SAPPHIRES: A Galaxy Overdensity in the Heart of Cosmic
+  Reionization at $z=8.47$,} ApJ, 1008, 217, \dodoi{10.3847/1538-4357/ae743f}
 
+% type= article
 \bibitem[{Goulding {et~al.}(2023)Goulding, Greene, Setton, {et~al.}}]{goulding2023}
 Goulding, A.~D., Greene, J.~E., Setton, D.~J., {et~al.} 2023,
   \bibinfo{title}{UNCOVER: The Growth of the First Massive Black Holes from
@@ -1248,15 +1337,15 @@ Greene, J.~E., Labbe, I., Goulding, A.~D., {et~al.} 2024,
 \bibitem[{Harikane {et~al.}(2023)Harikane, Zhang, Nakajima, {et~al.}}]{harikane2023}
 Harikane, Y., Zhang, Y., Nakajima, K., {et~al.} 2023, \bibinfo{title}{A
   JWST/NIRSpec First Census of Broad-line AGNs at z = 4--7: Detection of 10
-  Faint AGNs with M BH \ensuremath{\sim} 106--108 M \ensuremath{\odot} and Their Host Galaxy Properties,}
+  Faint AGNs with $M_{\rm BH}\sim10^6$--$10^8\,M_\odot$ and Their Host Galaxy Properties,}
   ApJ, 959, 39, \dodoi{10.3847/1538-4357/ad029e}
 
 % type= article
-\bibitem[{Hutchison {et~al.}(2025)Hutchison, Larson, Arrabal~Haro, {et~al.}}]{hutchison2025}
-Hutchison, T.~A., Larson, R.~L., Arrabal~Haro, P., {et~al.} 2025,
-  \bibinfo{title}{THRILS -- The High-(Redshift+Ionization) Line Search: Program
-  Description \& Redshift Catalog,} arXiv e-prints.
-\newblock \doarXiv{2512.12509v1}
+\bibitem[{Hviding {et~al.}(2025)Hviding, de Graaff, Miller, {et~al.}}]{hviding2025}
+Hviding, R.~E., de Graaff, A., Miller, T.~B., {et~al.} 2025,
+  \bibinfo{title}{RUBIES: A spectroscopic census of little red dots.
+  All point sources with v-shaped continua have broad lines,}
+  A\&A, 702, A57, \dodoi{10.1051/0004-6361/202555816}
 
 % type= article
 \bibitem[{Jones {et~al.}(2026)Jones, {\"U}bler, Maiolino, {et~al.}}]{jones20466}
@@ -1293,11 +1382,10 @@ Kocevski, D.~D., Finkelstein, S.~L., Barro, G., {et~al.} 2025,
   126, \dodoi{10.3847/1538-4357/adbc7d}
 
 % type= article
-\bibitem[{Kocevski {et~al.}(2026)Kocevski, Taylor, Onoue, {et~al.}}]{skyfire2026}
-Kocevski, D.~D., Taylor, A.~J., Onoue, M., {et~al.} 2026,
-  \bibinfo{title}{Skyfire: A Spectroscopic Census of Little Red Dots and
-  Broad-Line AGN in the CEERS Field,} ApJ, submitted.
-\newblock \doarXiv{2609.00112v1}
+\bibitem[{Kokorev {et~al.}(2023)Kokorev, Fujimoto, Labb\'e, {et~al.}}]{kokorev2023}
+Kokorev, V., Fujimoto, S., Labb\'e, I., {et~al.} 2023,
+  \bibinfo{title}{UNCOVER: A NIRSpec Identification of a Broad-line AGN at
+  $z=8.50$,} ApJL, 957, L7, \dodoi{10.3847/2041-8213/ad037a}
 
 % type= article
 \bibitem[{Kokubo \& Harikane(2025)}]{kokubo2025}
@@ -1307,24 +1395,11 @@ Kokubo, M., \& Harikane, Y. 2025, \bibinfo{title}{Challenging the Active Galacti
   Variability and X-Ray,} ApJ, 995, 24, \dodoi{10.3847/1538-4357/ae119e}
 
 % type= article
-\bibitem[{Kokorev {et~al.}(2023)Kokorev, Fujimoto, Labb\'e, {et~al.}}]{kokorev2023}
-Kokorev, V., Fujimoto, S., Labb\'e, I., {et~al.} 2023,
-  \bibinfo{title}{UNCOVER: A NIRSpec Identification of a Broad-line AGN at
-  $z=8.50$,} ApJL, 957, L7, \dodoi{10.3847/2041-8213/ad037a}
-
-% type= article
 \bibitem[{Larson {et~al.}(2023)Larson, Finkelstein, Kocevski, {et~al.}}]{larson2023}
 Larson, R.~L., Finkelstein, S.~L., Kocevski, D.~D., {et~al.} 2023,
   \bibinfo{title}{A CEERS Discovery of an Accreting Supermassive Black Hole 570
   Myr after the Big Bang: Identifying a Progenitor of Massive z > 6 Quasars,}
   ApJL, 953, L29, \dodoi{10.3847/2041-8213/ace619}
-
-% type= article
-\bibitem[{Leung {et~al.}(2026)Leung, Eilers, Endsley, {et~al.}}]{leung2026}
-Leung, G. C.~K., Eilers, A.-C., Endsley, R., {et~al.} 2026, \bibinfo{title}{The
-  MIRI Early Obscured-AGN Wide Survey (MEOW): A Population of Hidden AGN at $z
-  \gtrsim 5$ Revealed by JWST/MIRI Imaging,} ApJ, submitted.
-\newblock \doarXiv{2607.02666v1}
 
 % type= article
 \bibitem[{Lin {et~al.}(2026)Lin, Fan, Wang, {et~al.}}]{lin2025}
@@ -1360,12 +1435,6 @@ Marques-Chaves, R., Schaerer, D., Kuruvanthodi, A., {et~al.} 2024,
   A\&A, 681, A30, \dodoi{10.1051/0004-6361/202347411}
 
 % type= article
-\bibitem[{Mascia {et~al.}(2026)Mascia, Matthee, Torralba, {et~al.}}]{mascia2026}
-Mascia, S., Matthee, J., Torralba, A., {et~al.} 2026, \bibinfo{title}{The
-  ionizing properties of JWST's compact broad-line emitters,} A\&A, submitted.
-\newblock \doarXiv{2608.25021v1}
-
-% type= article
 \bibitem[{Matthee {et~al.}(2024)Matthee, Naidu, Brammer, {et~al.}}]{matthee2024}
 Matthee, J., Naidu, R.~P., Brammer, G., {et~al.} 2024, \bibinfo{title}{Little
   Red Dots: An Abundant Population of Faint Active Galactic Nuclei at z \ensuremath{\sim} 5
@@ -1380,11 +1449,12 @@ Mazzolari, G., Scholtz, J., Maiolino, R., {et~al.} 2025,
   \dodoi{10.1051/0004-6361/202451860}
 
 % type= article
-\bibitem[{Morishita {et~al.}(2026)Morishita, {et~al.}}]{morishita2026context}
-Morishita, T., {et~al.} 2026, \bibinfo{title}{A Nitrogen-rich AGN Powering
-a Large Ionizing Bubble at $z=8.63$,} ApJ, accepted.
-\newblock \doarXiv{2508.01372v2}
+\bibitem[{Morishita {et~al.}(2026)Morishita, Stiavelli, Mason, {et~al.}}]{morishita2026context}
+Morishita, T., Stiavelli, M., Mason, C.~A., {et~al.} 2026,
+  \bibinfo{title}{A Nitrogen-rich AGN Powering a Large Ionizing Bubble at
+  $z=8.63$,} ApJ, 998, 175, \dodoi{10.3847/1538-4357/ae3a7c}
 
+% type= article
 \bibitem[{Naidu {et~al.}(2026)Naidu, Matthee, Katz, {et~al.}}]{naidu2026}
 Naidu, R.~P., Matthee, J., Katz, H., {et~al.} 2026, \bibinfo{title}{A
   gas-enshrouded and gas-reddened black hole at cosmic dawn,} Nature, 656, 329,
@@ -1418,11 +1488,17 @@ Ren, W., Silverman, J.~D., Faisst, A.~L., {et~al.} 2025, \bibinfo{title}{The
   high-redshift galaxies,} MNRAS, 544, 211, \dodoi{10.1093/mnras/staf1709}
 
 % type= article
+\bibitem[Rusakov et al.(2026)]{rusakov2026}
+Rusakov, V., Watson, D., Nikopoulos, G.~P., {et~al.} 2026,
+  \bibinfo{title}{Little red dots as young supermassive black holes in dense ionized cocoons,} Nature, 649, 574, \dodoi{10.1038/s41586-025-09900-4}
+
+% type= article
 \bibitem[{Schindler {et~al.}(2025)Schindler, {et~al.}}]{schindler25expansion}
 Schindler, J.-T., {et~al.} 2025, \bibinfo{title}{A little red dot at z=7.3
 within a large galaxy overdensity,} Nature Astronomy, 9, 1732--1744,
 \dodoi{10.1038/s41550-025-02660-1}
 
+% type= article
 \bibitem[{Scholtz {et~al.}(2025)Scholtz, Maiolino, D'Eugenio, {et~al.}}]{scholtz2025}
 Scholtz, J., Maiolino, R., D'Eugenio, F., {et~al.} 2025, \bibinfo{title}{JADES:
   A large population of obscured, narrow-line active galactic nuclei at high
@@ -1435,11 +1511,6 @@ Shen, Y. 2013, \bibinfo{title}{The Mass of Quasars,} Bulletin of the
 \newblock \doarXiv{1302.2643v1}
 
 % type= article
-\bibitem[{Takechi {et~al.}(2026)Takechi, {et~al.}}]{takechi26expansion}
-Takechi, K., {et~al.} 2026, \bibinfo{title}{DREAMS. JWST Spectroscopy of a
-z=8.3 Galaxy with an ALMA Dust Continuum Detection,} preprint.
-\newblock \doarXiv{2605.14922v1}
-
 \bibitem[{Tang {et~al.}(2025)Tang, Stark, Plat, {et~al.}}]{tang2025}
 Tang, M., Stark, D.~P., Plat, A., {et~al.} 2025, \bibinfo{title}{JWST/NIRSpec
   Observations of High-ionization Emission Lines in Galaxies at High Redshift,}
@@ -1458,6 +1529,7 @@ Taylor, A.~J., {et~al.} 2025b, \bibinfo{title}{CAPERS-LRD-z9: A Gas Enshrouded
 Little Red Dot Hosting a Broad-line AGN at z=9.288,} ApJL, 989, L7,
 \dodoi{10.3847/2041-8213/ade789}
 
+% type= article
 \bibitem[{Treiber {et~al.}(2025)Treiber, Greene, Weaver, {et~al.}}]{treiber2025}
 Treiber, H., Greene, J.~E., Weaver, J.~R., {et~al.} 2025,
   \bibinfo{title}{UNCOVERing the High-redshift AGN Population among Extreme UV
@@ -1469,6 +1541,7 @@ Tripodi, R., {et~al.} 2025, \bibinfo{title}{Extreme properties of a compact and
 massive accreting black hole host in the first 500 Myr,} Nature Communications,
 16, 9830, \dodoi{10.1038/s41467-025-65070-x}
 
+% type= article
 \bibitem[{{\"{U}}bler {et~al.}(2024){\"{U}}bler, Maiolino, P{\'{e}}rez-Gonz{\'{a}}lez, {et~al.}}]{ubler2024}
 {\"{U}}bler, H., Maiolino, R., P{\'{e}}rez-Gonz{\'{a}}lez, P.~G., {et~al.}
   2024, \bibinfo{title}{GA-NIFS: JWST discovers an offset AGN 740 million years
@@ -1496,8 +1569,7 @@ Zhuang, M.-Y., Li, J., Shen, Y., {et~al.} 2026, \bibinfo{title}{NEXUS: A
 % type= article
 \bibitem[{Zou {et~al.}(2026)Zou, Gallo, Zuo, {et~al.}}]{zou2026}
 Zou, F., Gallo, E., Zuo, Z., {et~al.} 2026, \bibinfo{title}{Revisiting the
-  Claim for a Direct-Collapse Black Hole in UHZ1 at $z=10.05$,} ApJ, in press.
-\newblock \doarXiv{2603.24893v2}
+  Claim for a Direct-collapse Black Hole in UHZ1 at $z=10.05$,} ApJ, 1010, 164, \dodoi{10.3847/1538-4357/aea0cc}
 
 \end{thebibliography}
 
@@ -1659,7 +1731,8 @@ under identity exclusions, leaving 99 in its bar for objects without eligible ma
 \caption{Source-family inventory. Counts are catalogue measurements / growth-eligible
 measurements / primary-sample objects (M/E/P).
 The columns sum to 365/258/231; E includes alternatives, whereas P counts each
-selected object once. ``Balmer'' denotes single-epoch virial masses.
+selected object once. ``Balmer'' denotes single-epoch virial masses and
+``UV'' denotes an ultraviolet mass estimate.
 ``Context'' denotes mass estimates retained for discussion but excluded from
 growth calculations because of their method or interpretation.
 ``Upper limit'' denotes an upper bound rather than a measured central mass;
@@ -1697,14 +1770,14 @@ Numerical parameter maps & 2 & 496 \\
 Seed--accretion grid evaluations & 54,000 & 13,392,000 \\
 Seed--onset grid evaluations & 22,500 & 5,580,000 \\
 Combined grid evaluations & 76,500 & 18,972,000 \\
-Monte Carlo mass draws$^{\rm a}$ & 10,000 & 2,350,000 \\
+Reference mass draws$^{\rm a}$ & 10,000 & 2,350,000 \\
 \bottomrule
 \end{tabular}
 \par\smallskip
 \parbox{\textwidth}{\footnotesize
 The expanded sample has 248 objects, including 231 primary objects.
 The additional summary, availability, comparison, and minimum-seed tables
-in Section~\ref{sec:products} are counted separately.
+in Appendix~\ref{app:product-files} are counted separately.
 $^{\rm a}$ Only the 235 expanded-sample objects with reported mass errors are
 sampled; the other 13 enter central-mass calculations only. The primary
 sample alone contributes 17,671,500 map-grid evaluations and 2,180,000 mass
@@ -1742,15 +1815,15 @@ Object/source & $z$ & Line & Log mass & $f_0$ & $f_{16}$ & $P_0$ & $f_-$ & $P_-$
 \end{tabular}
 \par\smallskip
 \parbox{\textwidth}{\footnotesize
-$^{\rm a}$ A separate 0.5-dex calibration scale is reported for
-\mbox{RUBIES-EGS-55604} and J0910\_2028\_12910; these scales are omitted from the
-quoted errors and probabilities shown here. $^{\rm b}$ GN-38509's quoted
-mass errors already include 0.3-dex calibration scatter. $^{\rm c}$ ZS7's quoted 0.4-dex error
-already includes calibration scatter. $^{\rm d}$ J1007\_AGN has a separate
-0.43-dex calibration scale, omitted here and tested in Table~\ref{tab:calibration}.
-Unmarked rows have no separate scalar
-numerical calibration scale recorded; their quoted errors may omit other
-mass-estimator uncertainties.}
+$^{\rm a}$ The quoted errors include virial scatter of about 0.3 dex for
+UNCOVER-20466 \citep{kokorev2023} and 0.3 dex for GN-38509.
+$^{\rm b}$ The additional 0.5 dex of scatter is assumed for
+\mbox{RUBIES-EGS-55604} and reported for J0910\_2028\_12910.
+$^{\rm c}$ J1007\_AGN has a separate 0.43 dex calibration scale.
+Table~\ref{tab:calibration} shows the effect of adding the scales in notes b and c.
+$^{\rm d}$ ZS7's 0.4 dex error includes calibration scatter.
+For unmarked rows we have no separate calibration scale.
+The quoted errors may omit other mass-estimator uncertainties.}
 \endgroup
 \label{tab:top}
 \end{minipage}
@@ -1782,9 +1855,9 @@ $+0.5$ & 18 / 14 / 13 & 26 / 21 / 18 \\
 \centering
 \captionof{table}{Probability of requiring an average Eddington ratio above unity.
 Of 162 primary objects tested, the three shown have $P\geq0.95$ at zero
-offset with reported errors alone. We integrate the error models with
-and without independent Gaussian scatter of 0.5 dex for RUBIES-EGS-55604
-and J0910\_2028\_12910 and 0.43 dex for J1007\_AGN \citep{schindler25expansion}.}
+offset with reported errors alone. The added Gaussian scatter is 0.5 dex
+for RUBIES-EGS-55604 (assumed) and J0910\_2028\_12910 \citep{baccus2026},
+and 0.43 dex for J1007\_AGN \citep{schindler25expansion}.}
 \begin{tabular}{@{}lrrrr@{}}
 \toprule
 & \multicolumn{2}{c}{No mass shift} & \multicolumn{2}{c}{$-0.5$ dex shift} \\
@@ -1830,9 +1903,9 @@ Object & Mass-estimator caveat \\
 CAPERS-LRD-z9 & H$\beta$; dense gas and broad-line-region geometry, correlated dust alternatives; the 0.15 dex error includes calibration coefficients but not the full high-redshift systematic. \\[3pt]
 CANUCS-LRD-z8.6 & H$\beta$; mass already lens-corrected; alternate lens model and calibration-scatter decomposition remain caveats. \\[3pt]
 J1007\_AGN & Observed total-H$\beta$ luminosity estimator; correlated dust correction raises the mass; separate 0.43 dex calibration scale tested in Table~\ref{tab:calibration}. \\[3pt]
-UNCOVER-20466 & H$\beta$; mass depends on lens model and broad-line-region interpretation. \\[3pt]
+UNCOVER-20466 & H$\beta$ mass depends on the lens model and broad-line interpretation. Virial scatter dominates the 0.42 dex error \citep{kokorev2023}. \\[3pt]
 COSMOS3D-13852 & H$\beta$; possible scattering bias; 1--2 dex shifts tested here. \\[3pt]
-\mbox{RUBIES-EGS-55604} & H$\beta$; dust-corrected mass; separate 0.5 dex calibration scale. \\[3pt]
+\mbox{RUBIES-EGS-55604} & H$\beta$; dust-corrected mass; assumed 0.5 dex calibration scatter. \\[3pt]
 GN-38509 & H$\alpha$; quoted mass errors include 0.3 dex calibration scatter. \\[3pt]
 J0910\_2028\_12910 & H$\alpha$; 0.01 dex formal error excludes a 0.5 dex calibration scale. \\[3pt]
 CEERS-00717 & H$\alpha$; local calibration; no quantitative systematic uncertainty reported. \\[3pt]
@@ -1845,7 +1918,7 @@ ZS7 & H$\beta$; quoted 0.4 dex already includes calibration scatter. \\[3pt]
 \par\bigskip
 \noindent\begin{minipage}{\textwidth}
 \centering\small
-\captionof{table}{Effect of replacing the adopted Baccus preprint values with published measurements,
+\captionof{table}{Effect of substituting published values for the 44 matched Baccus \& Xu records,
 with unresolved identities excluded throughout. Counts denote required ratios
 above unity at the central masses, 16th percentiles above unity, and conditional $P\geq0.95$,
 respectively. The adopted catalogue values define the baseline.}

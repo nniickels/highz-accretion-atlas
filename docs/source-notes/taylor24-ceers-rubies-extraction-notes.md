@@ -66,6 +66,11 @@ are not corrected for dust.
   because of severe spatial slit loss.
 - `RUBIES-EGS-49140`: retained under the paper's BLAGN classification, with the
   alternative compact-galaxy/non-AGN broadening interpretation recorded.
+  [Kocevski et al. Table 5](https://arxiv.org/html/2404.03576v3) identifies
+  CEERS 10444 as RUBIES-CEERS 49140 (0.014 arcsec from the Taylor position).
+  [Baccus & Xu Table 1](https://doi.org/10.3847/1538-4357/ae7de7) lists
+  `RUBIES_4233_49140` at the Taylor coordinates. The [substitution test](../../results/v3/selected_samples/tables/alternative_virial_masses.csv)
+  uses these published alternatives and retains the Taylor mass for the baseline.
 - Four double-dagger Table 1 rows have explicit Halpha absorption-fit flags.
 - The text states that 11 spectra have contamination issues, but Table 1 and its
   notes do not identify the complete 11-object set. No row-level contamination

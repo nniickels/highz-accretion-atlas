@@ -83,3 +83,15 @@ roles, and review dates are also recorded in
 The subsequent [publication-version sensitivity test](mass-error-and-publication-revision-audit.md)
 compares the revised Baccus table with all 49 frozen objects. Headline growth
 counts and the top five are unchanged in both tested membership treatments.
+
+## Published spectra of RUBIES-EGS-55604
+
+The alternative-mass test uses `RUBIES_4233_55604` in
+[Baccus & Xu Table 1](https://doi.org/10.3847/1538-4357/ae7de7). The RUBIES ID
+matches and the separation from the Kocevski position is 0.030 arcsec.
+`EGS_4287_127193` (z = 6.9833, log mass 7.73) lies 0.256 arcsec from the
+Kocevski position and may be another spectrum of the same object.
+[Tang et al. Sections II and III.2](https://arxiv.org/html/2505.06359v1#S2)
+combine GO 4287 and RUBIES spectra of CEERS-7902 (RUBIES-55604) without
+identifying the GO 4287 spectrum as 127193. The test uses only the exact
+RUBIES match. The possible counterpart adds no catalogue row.

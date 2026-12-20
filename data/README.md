@@ -38,7 +38,9 @@ assigned to the same accreting system. A host groups systems assigned to the
 same host galaxy. Distinct objects can share a host. Observable tables retain
 individual reported quantities; strata tables summarize catalogue subgroups.
 
-Use `measurement_id`, `physical_object_id`, and `host_system_id` to join tables.
+Join the v3 measurement and object tables on `physical_object_id` to keep all
+365 measurements, including 12 alternatives. Match on `measurement_id` as well
+to keep only the 353 adopted records. Use `host_system_id` for host grouping.
 Display names can differ between sources. Retained legacy tables support
 regression checks and do not define additional public versions.
 
@@ -69,7 +71,7 @@ estimators interchangeable or remove their source assumptions.
 | `edd_ratio_std`, `edd_ratio_err_std`, `edd_ratio_from_mbh_lbol` | Dimensionless reported ratio/error and the independent consistency value computed from mass and luminosity. |
 | `log_edd_ratio_published`, `edd_ratio_log_residual_dex`, `edd_ratio_consistency_flag` | Source log10 ratio, logarithmic consistency residual in dex, and assessment of the source triplet. These are not required growth rates. |
 | `mbh_method`, `mstar_method`, `lbol_method`, `edd_ratio_method`, `*_interpretation_tag` | Estimator and interpretation metadata; consult the source and mass-method registry. |
-| `log_mbh_systematic_dex`, `log_mstar_systematic_dex`, `*_systematic_kind`, `*_systematic_applied_flag` | Additional method scales in dex, their interpretation, and whether applied. A recorded scale is not automatically added to reported errors. |
+| `log_mbh_systematic_dex`, `log_mstar_systematic_dex`, `*_systematic_kind`, `*_systematic_applied_flag` | Additional method scales in dex, their interpretation, and whether applied. `mbh_systematic_applied_flag=False` means the reference calculation adds no separate scatter to the reported error. Published errors can already include scatter. See `scatter_test` in the [calibration table](../results/v3/selected_samples/tables/calibration_by_object.csv). |
 | `mbh_formal_uncertainty_kind`, `mbh_statistical_uncertainty_kind` | Source-defined error semantics. The historical word `statistical` does not guarantee purely statistical errors. |
 | `lensing_mu`, `lensing_mu_err`, `lensing_status`, `lensing_mass_correction_status`, `lensing_provenance` | Dimensionless magnification/error and whether/how the adopted mass was corrected. Do not demagnify a source-corrected mass again. |
 | `object_class`, `spectroscopic_type`, `evidence_status`, `evidence_status_basis`, `detection_evidence`, `quality_flag` | Independent class, spectrum and evidence assessments with source-specific explanations. |
@@ -207,6 +209,13 @@ Publication results are compared separately against an independent baseline.
 | [poster_exports.json](poster_exports.json) | Reviewed PowerPoint/PDF pairs and their hashes. |
 
 See [setup](../README.md#getting-started) before running the workflows.
+
+The mass-method registry distinguishes `reported_systematic_dex` from
+`assumed_systematic_dex`. For six objects, [Kocevski et al. (Table 5)](https://arxiv.org/html/2404.03576v3)
+supply dust-corrected masses and errors. The atlas uses the typical 0.5 dex virial
+uncertainty discussed by [Shen (2013, p. 6)](https://arxiv.org/pdf/1302.2643#page=6)
+as an illustrative scale. Treating it as additional independent scatter is an
+assumption. The reference calculation retains the published errors alone.
 
 ## Reporting data errors
 

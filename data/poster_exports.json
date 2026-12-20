@@ -4,27 +4,27 @@
   "exports": [
     {
       "source": "posters/36x48.pptx",
-      "source_sha256": "6174548ff27939785becb627ccd99404830a43b0462ed6df0a4f0ba0e0c9ebae",
+      "source_sha256": "6e8674dc68440f826efcd0c6817d5714e518dd61488fd9d37549036b833edfca",
       "pdf": "posters/36x48.pdf",
-      "pdf_sha256": "b4bd0efc41c5faa8e4d1724d5015057b8f3f1b0a0adef2034cd2381b748522ed",
+      "pdf_sha256": "de22226ffa189b2bd8c482e7282462d400101c68e5fd61b4927f91c06d1326cd",
       "page_size_inches": [
         36,
         48
       ],
       "exported_slide": 1,
-      "exported_slide_sha256": "72ac2b1258a56c2ff73f08a99811c4a1d0f420be4811670a9b763e1befa9bca2"
+      "exported_slide_sha256": "fbc8df5ee613d5194dca1a72ee4fdb99a1d9a50fcfb4c54c8290d94eed591690"
     },
     {
       "source": "posters/48x36.pptx",
-      "source_sha256": "18bdd6f75c28e33fae89270acbdd8e26fe65568c997ee54f5a8c1f9598a596ea",
+      "source_sha256": "11bf36e45fa6d168a178800fd074e55f249e05c0bf46ca6ce9442176db440ed7",
       "pdf": "posters/48x36.pdf",
-      "pdf_sha256": "06b6e58e8dcab2f2f1cd8aa8caefc76e8c4234462ec55ae86c0f7a84b9afd841",
+      "pdf_sha256": "7d83073065a20f9a2d88cd4dc1ac793203cc1d929216c553197deec24b33349b",
       "page_size_inches": [
         48,
         36
       ],
       "exported_slide": 1,
-      "exported_slide_sha256": "8766d22244e61cda2aa5a626dfdbf75225a1e9aee1ada99136bd220c97a42b84"
+      "exported_slide_sha256": "eaad1071f7d65567a7f5be62879dba4192de8e91c34755ff6b6569aa2f45f15e"
     }
   ],
   "review_date": "2026-12-20",

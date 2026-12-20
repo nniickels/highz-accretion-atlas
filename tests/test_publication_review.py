@@ -40,6 +40,19 @@ class PublicationReviewTests(unittest.TestCase):
         self.assertEqual(shifted.iloc[0].err_minus_dex, .006)
         self.assertEqual(shifted.iloc[0].err_plus_dex, .0053)
 
+    def test_49140_substitutions_affect_only_expanded_counts(self):
+        table = self.outputs['alternative_virial_masses']
+        rows = table.loc[table.object_id.eq('RUBIES-EGS-49140')].sort_values('log_mass')
+        central = rows.loc[rows.mass_offset_dex.eq(0)]
+        shifted = rows.loc[rows.mass_offset_dex.eq(-.5)]
+        self.assertEqual(central.log_mass.tolist(), [7.73, 8.57, 9.11])
+        self.assertEqual(central.expanded_above_unity.tolist(), [16, 17, 17])
+        self.assertEqual(central.expanded_ge_095.tolist(), [10, 11, 11])
+        self.assertEqual(shifted.expanded_ge_095.tolist(), [6, 6, 7])
+        self.assertTrue(central.primary_ge_095.eq(7).all())
+        self.assertTrue(shifted.primary_ge_095.eq(5).all())
+        np.testing.assert_allclose(shifted.required_fedd, [.848781, .985499, 1.073171], atol=1e-6)
+
     def test_uncover_published_alternatives(self):
         table = self.outputs['alternative_virial_masses']
         table = table.loc[table.object_id.eq('UNCOVER-20466')]

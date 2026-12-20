@@ -55,10 +55,15 @@ def relationship_part(part):
 
 
 def paragraph_contract(document):
-    """Ignore run splits and whitespace introduced by PowerPoint restyling."""
-    return Counter(' '.join(''.join(text_content(t) for t in p.getElementsByTagNameNS(A, 't')).split())
-                   for p in document.getElementsByTagNameNS(A, 'p')
-                   if any(text_content(t).strip() for t in p.getElementsByTagNameNS(A, 't')))
+    """Treat PowerPoint line breaks as spaces, preserving words split across runs."""
+    def paragraph_text(paragraph):
+        parts = (' ' if node.localName == 'br' else text_content(node)
+                 for node in paragraph.getElementsByTagNameNS(A, '*')
+                 if node.localName in ('br', 't'))
+        return ' '.join(''.join(parts).split())
+
+    return Counter(text for p in document.getElementsByTagNameNS(A, 'p')
+                   if (text := paragraph_text(p)))
 
 
 def picture_media(data, slide_part, identity):

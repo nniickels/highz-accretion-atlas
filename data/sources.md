@@ -61,7 +61,13 @@ extraction, adopted values, identities, and source-specific caveats.
   [Table 5](https://arxiv.org/html/2404.03576v3) gives the extinction and uncorrected masses.
 - **[source_key: skyfire26_ceers_blagn] Skyfire (2026), CEERS:** 22 unique
   `z >= 4` JWST/NIRSpec broad-Halpha objects with numerical masses are admitted
-  from Table 3. The v1 preprint status and scheduled review remain explicit.
+  from [Table 3](https://arxiv.org/html/2609.00112v1). The authors use
+  broad Hα fluxes without a dust correction. Section VI reports Balmer
+  absorption in SKYFIRE-23289. Section IV describes the absorption fit and
+  requires broad-component S/N > 5. The Table 3 broad flux divided by its
+  error is 2.83 for SKYFIRE-530722 and 4.80 for SKYFIRE-534080. The authors
+  do not specify that this ratio was used for selection. Both objects remain
+  in the sample.
 - **[source_key: larson23_ceers1019] Larson et al. (2023):** CEERS-1019 enters
   the expanded sample only. Larson et al. report broad Hβ at 2.5σ.
   [Marques-Chaves et al.](https://arxiv.org/pdf/2307.04234#page=5) find

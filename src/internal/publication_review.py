@@ -66,7 +66,7 @@ def build_review_outputs(root, selection, offsets):
             source_url=obj.source_url if label=='catalogue_virial' else direct['source_url'],
             locator='Adopted catalogue row '+obj.measurement_id if label=='catalogue_virial' else direct['locator'],
             scope='Separate comparison; no replacement in primary counts'))
-    scenarios = _virial_scenarios(root, inputs['alternative_virial'], by_name, offsets)
+    scenarios = _virial_scenarios(root, inputs, by_name, offsets)
     from src.internal.calibration_sensitivity import build_calibration_sensitivity
     return {'calibration_sensitivity': build_calibration_sensitivity(tail),
             'alternative_virial_masses':pd.DataFrame(scenarios),
@@ -75,33 +75,39 @@ def build_review_outputs(root, selection, offsets):
             'external_direct_mass_comparison':pd.DataFrame(external)}
 
 
-def _virial_scenarios(root, alternative, by_name, offsets):
-    """Substitute one measurement at a time, keeping the other primary objects fixed."""
+def _virial_scenarios(root, inputs, by_name, offsets):
+    """Substitute one measurement at a time without changing either sample."""
     from src.internal.assess_baccus_revision import read_published_table
     from src.internal.calibration_sensitivity import asymmetric_probability_above_threshold
 
     scenarios = []
-    primary = offsets.loc[offsets.publication_primary_flag]
 
     def evaluate(name, method, z, mass, plus, minus, url, locator):
         for offset in (0., -.5):
             shifted = mass + offset
             margin = float(models.required_seed_mass_for_growth(shifted, 1, .1, 30, z)) - 2
             probability = asymmetric_probability_above_threshold(margin, plus, minus, 0.)
-            group = primary.loc[primary.mass_offset_dex.eq(offset)]
-            if group.object_id.eq(name).sum() != 1:
-                raise ValueError(f'Expected one primary measurement for {name}')
-            others = group.loc[group.object_id.ne(name)]
+            group = offsets.loc[offsets.mass_offset_dex.eq(offset)]
+            target = group.object_id.eq(name)
+            if target.sum() != 1:
+                raise ValueError(f'Expected one expanded-sample measurement for {name}')
+            rates = group.required_fedd.copy()
+            probabilities = group.probability_gt_1.copy()
+            rates.loc[target] = float(models.required_fedd_for_seed(2, shifted, .1, 30, z))
+            probabilities.loc[target] = probability
+            above = probabilities.ge(.95)
             scenarios.append(dict(
                 object_id=name, redshift=z, method=method, log_mass=mass,
                 sigma_dex=plus if plus == minus else None, err_plus_dex=plus, err_minus_dex=minus,
                 mass_offset_dex=offset,
-                required_fedd=float(models.required_fedd_for_seed(2, shifted, .1, 30, z)),
-                probability_gt_1=probability,
-                primary_ge_095=int(others.probability_gt_1.ge(.95).sum()) + int(probability >= .95),
+                required_fedd=rates.loc[target].item(), probability_gt_1=probability,
+                primary_ge_095=int((above & group.publication_primary_flag).sum()),
+                expanded_above_unity=int(rates.gt(1).sum()),
+                expanded_ge_095=int(above.sum()),
                 source_url=url, locator=locator))
 
     # Jones et al. already include calibration scatter in the quoted errors.
+    alternative = inputs["alternative_virial"]
     obj = by_name.loc[alternative['object_id']]
     sigma = alternative['sigma_dex']
     for method, mass in alternative['estimates'].items():
@@ -114,8 +120,18 @@ def _virial_scenarios(root, alternative, by_name, offsets):
                          ('Kocevski_Hbeta_uncorrected', source.log_mbh_no_dust)]:
         evaluate(name, method, source.redshift, mass, source.log_mbh_err_plus, source.log_mbh_err_minus,
                  'https://arxiv.org/html/2404.03576v3', 'Kocevski et al., Table 5, RUBIES-CEERS 55604')
-    published = read_published_table(root/'data/raw/baccus_published_table1.txt').loc['RUBIES_4233_55604']
-    evaluate(name, 'Baccus_Xu_Halpha', published.redshift, published.log_mbh_msun_std,
-             published.log_mbh_err_plus_std, published.log_mbh_err_minus_std,
-             'https://doi.org/10.3847/1538-4357/ae7de7', 'Baccus & Xu, Table 1, RUBIES_4233_55604')
+    comparison = inputs['rubies_49140']
+    for method, mass in comparison['estimates'].items():
+        evaluate(comparison['object_id'], method, comparison['redshift'], mass,
+                 comparison['sigma_dex'], comparison['sigma_dex'],
+                 comparison['source_url'], comparison['locator'])
+
+    # Use exact RUBIES programme/object IDs. Nearby EGS spectra have distinct IDs.
+    baccus = read_published_table(root/'data/raw/baccus_published_table1.txt')
+    for name in ('RUBIES-EGS-55604', comparison['object_id']):
+        source_id = 'RUBIES_4233_' + name.rsplit('-', 1)[1]
+        published = baccus.loc[source_id]
+        evaluate(name, 'Baccus_Xu_Halpha', published.redshift, published.log_mbh_msun_std,
+                 published.log_mbh_err_plus_std, published.log_mbh_err_minus_std,
+                 'https://doi.org/10.3847/1538-4357/ae7de7', 'Baccus & Xu, Table 1, ' + source_id)
     return scenarios

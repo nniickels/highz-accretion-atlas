@@ -19,8 +19,10 @@ Weak broad Hβ limits the precision of the dust correction.
 **GOODS-N.** [J. Zhang et al., Tables 1, 2 and 4](https://arxiv.org/html/2505.02895v2)
 report 19 emitters. Two lie below z = 4. Eight match earlier entries
 within 0.03 arcsec and Δz < 0.015. The nine remaining objects have
-broad Hα but lack a comparison [O III] width. We classify them as
-probable AGN because an outflow could contribute to the line width.
+no [O III] width for comparison. Zhang et al. favour a broad-line region
+based on the Hα widths and relative strengths of the broad and narrow
+components. We classify these objects as probable AGN because outflows
+remain possible.
 We retain the masses and propagated errors from Table 4.
 We convert bolometric luminosities and their bounds to erg/s before
 taking base-10 logarithms.

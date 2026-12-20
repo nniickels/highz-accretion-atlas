@@ -16,8 +16,8 @@ For a 100-solar-mass seed growing from $z=30$ at radiative efficiency 0.1
 without mergers, **10 of 231 primary objects** require a lifetime-average
 Eddington ratio above one at their adopted masses. Of the 218 with reported
 mass errors, seven exceed one in at least 95% of draws. Five meet that
-criterion after lowering all masses by 0.5 dex. Using either alternative mass
-for RUBIES-EGS-55604 reduces that count to four.
+criterion after lowering all masses by 0.5 dex. Using the uncorrected Hβ mass
+or the Hα mass for RUBIES-EGS-55604 reduces that count to four.
 See [tests by emission line, evidence and calibration](results/v3/selected_samples/README.md#sensitivity-results).
 
 | Find | Link |
@@ -101,4 +101,5 @@ the [identity audit](docs/source-notes/redshift-identity-audit.md).
 Reproducing stored results does not validate every mass estimator or make the
 sample statistically complete. Growth requirements depend on the adopted
 measurements and assumptions; sample counts do not establish population fractions.
-See the [scientific limits](docs/reference/science-policy.md).
+See the [scientific limits](docs/reference/science-policy.md). The MIT licence
+covers the code. The [Baccus & Xu table](data/raw/README.md) is under CC BY 4.0.

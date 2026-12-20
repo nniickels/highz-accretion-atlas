@@ -68,11 +68,14 @@ def summarize_distribution(values: np.ndarray, *, prefix: str) -> dict[str, floa
     }
 
 
-def reported_error_scope(source_key: str, has_reported_error: bool) -> str:
+def reported_error_scope(source_key: str, has_reported_error: bool, mbh_method: str = "") -> str:
     """Describe retained source errors; no statistical-only assumption is made."""
     if not has_reported_error:
         return "not_reported"
-    if source_key == "ubler24_zs7_offset_blagn":
+    if source_key == "ubler24_zs7_offset_blagn" or (source_key, mbh_method) in {
+        ("greene24_uncover_blagn", "single-epoch-virial-hbeta"),
+        ("juodzbalis25_jades_blagn", "single-epoch-virial-halpha"),
+    }:
         return "includes_source_calibration_scatter"
     if source_key == "taylor25_capers_lrd_z9":
         return "line_flux_width_and_calibration_coefficients_highz_systematic_separate"
