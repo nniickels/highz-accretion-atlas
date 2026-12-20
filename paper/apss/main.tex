@@ -682,15 +682,16 @@ to the observational inputs.
 \par\penalty0
 \section*{Data and code availability}
 
-The \href{https://github.com/nniickels/highz-accretion-atlas/tree/327c0b7e7b460c7b3a6edff7b7d0efde5c267e6c}{catalogue and analysis code}
-at commit \texttt{327c0b7e7b46} supply the reference inputs and results.
-This revision plots seeds above the target mass at zero accretion.
-It predates the RUBIES-EGS-49140 test (Appendix~\ref{app:measurement-checks})
-and the revised calibration labels. The calibration probabilities are unchanged.
-The revision includes the
-\href{https://github.com/nniickels/highz-accretion-atlas/blob/327c0b7e7b460c7b3a6edff7b7d0efde5c267e6c/src/internal/calibration_sensitivity.py}{calibration script}
-and \href{https://github.com/nniickels/highz-accretion-atlas/blob/327c0b7e7b460c7b3a6edff7b7d0efde5c267e6c/results/v3/selected_samples/tables/calibration_sensitivity.csv}{results}
-for Table~\ref{tab:calibration}. Running
+The \href{https://github.com/nniickels/highz-accretion-atlas/tree/a533e6467508c978cbdf6ab3aa4327ad0ac52ebb}{catalogue and analysis code}
+at commit \texttt{a533e6467508} include the
+\href{https://github.com/nniickels/highz-accretion-atlas/blob/a533e6467508c978cbdf6ab3aa4327ad0ac52ebb/results/v3/selected_samples/tables/alternative_virial_masses.csv}{alternative masses and growth requirements}
+for UNCOVER-20466, RUBIES-EGS-55604 and RUBIES-EGS-49140
+(Appendix~\ref{app:measurement-checks}). The
+\href{https://github.com/nniickels/highz-accretion-atlas/blob/a533e6467508c978cbdf6ab3aa4327ad0ac52ebb/src/internal/calibration_sensitivity.py}{calibration script}
+computes the \href{https://github.com/nniickels/highz-accretion-atlas/blob/a533e6467508c978cbdf6ab3aa4327ad0ac52ebb/results/v3/selected_samples/tables/calibration_sensitivity.csv}{results}
+for Table~\ref{tab:calibration}.
+
+Running
 \texttt{python -m src.internal.publication\_selection} verifies the sample
 selection and the sensitivity tests tabulated in
 \path{results/v3/selected_samples/tables/} against the catalogue inputs.
